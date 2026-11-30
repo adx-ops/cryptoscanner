@@ -513,7 +513,7 @@
         ],
         "note": "Customer referral; ended per its own text. Used here only for the description of a validated account (KYC)."
       },
-      "verification": "verified"
+      "verification": "stale"
     }
   ],
   "links": {
@@ -543,6 +543,17 @@
         "ev-ripio-referral-br"
       ],
       "actor": "claude"
+    },
+    {
+      "date": "2026-11-30T00:00:00Z",
+      "field": "evidence.ev-ripio-referral-br.verification",
+      "from": "verified",
+      "to": "stale",
+      "reason": "Evidence expired on 2025-12-31.",
+      "evidence": [
+        "ev-ripio-referral-br"
+      ],
+      "actor": "expire-promos"
     }
   ],
   "editorial": {
