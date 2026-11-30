@@ -1,0 +1,572 @@
+{
+  "schema_version": "1.0.0",
+  "id": "ripio-card",
+  "slug": "ripio-card",
+  "name": "Ripio Card (Visa prepaid, Argentina / Brazil)",
+  "brand": "Ripio",
+  "provider_id": "ripio",
+  "issuer": {
+    "name": "Argentina: offered by Ripio (Moonbird S.R.L., PSAV No. 36) and 'co-emitidas por Digipayments S.A.U.' (CUIT 30-71695178-9) and 'Pomelo Fintech Services S.A.S.' (CUIT 30-71714070-9); Digipayments 'no se encuentra autorizado a operar como entidad financiera'. Brazil: Ripio Brasil Sociedade Prestadora de Serviços de Ativos Virtuais Ltda 'em parceria com a DOCK INSTITUIÇÃO DE PAGAMENTO S.A.' ('responsável pela abertura das Contas e pela emissão dos Cartões') with 'BANCO VOTORANTIM S.A., instituição financeira'.",
+    "status": "verified",
+    "evidence": [
+      "ev-ripio-terms-ar-digipayments",
+      "ev-ripio-terms-ar-resumen",
+      "ev-ripio-terms-br"
+    ]
+  },
+  "network": "visa",
+  "category": "prepaid",
+  "record_status": "validated",
+  "product_status": "active",
+  "is_demo": false,
+  "form_factors": [
+    "virtual",
+    "physical"
+  ],
+  "custody": "custodial",
+  "funding": {
+    "mechanism": "spend_from_balance",
+    "conversion": "at_spend",
+    "supported_assets_note": "Prepaid card debited from the Ripio wallet balance: 'the amounts are immediately consumed from the balance you have in your wallet' (product page). Argentina terms: the amount results from 'la venta del activo digital seleccionado previamente' at a rate 'que no es igual a la dispuesta para compra y venta de activos digitales en la billetera de Ripio'. Brazil terms §5.8: 'Ripio cobrará ao usuário a comissão correspondente à venda do respectivo ativo digital' (rate not stated); a BRL-balance card also exists (§13.6.2). Which crypto assets can be selected is not listed on the pages read.",
+    "evidence": [
+      "ev-ripio-product-page-en",
+      "ev-ripio-terms-ar-digipayments",
+      "ev-ripio-terms-br"
+    ]
+  },
+  "variants": [
+    {
+      "id": "ripio-card-argentina",
+      "region_label": "Argentina",
+      "currency": "ARS",
+      "eligibility": {
+        "residence_allowed": [
+          "AR"
+        ],
+        "residence_excluded": [],
+        "default_for_unlisted": "ineligible",
+        "nationality_restrictions_note": "Terms (Digipayments, 'Última actualización: 2/5/2026'): available to 'cualquier Usuario de Ripio que no se encuentre suspendido por Ripio y con validación de su identidad completa'; the terms are Argentine (República Argentina, Visa network, BNA exchange rate) and the referral terms require 'residentes argentinos'; age/residence of the cardholder is not stated explicitly in the card terms.",
+        "usage_note": "Product page: 'Use your card anywhere in the world with total freedom. In your local currency or in dollars.' Terms §11: operations abroad only 'En caso de que estuviesen habilitadas las operaciones en el exterior'; withdrawals 'En ningún caso se podrán realizar extracciones dentro y fuera de la República Argentina' unless expressly enabled. Help-centre articles (hc-ar.ripio.com 'Límites y comisiones', 'Qué es Ripio Card'; help-ar.ripio.com FAQs) were unreadable (robots / empty shell) → needs_browser_read.",
+        "evidence": [
+          "ev-ripio-terms-ar-digipayments",
+          "ev-ripio-terms-ar-resumen",
+          "ev-ripio-product-page-en"
+        ],
+        "status": "verified"
+      },
+      "kyc": {
+        "initial_verification": "required",
+        "editorial_level": "standard",
+        "requirements": [
+          "id_document",
+          "other"
+        ],
+        "thresholds_note": "'validación de su identidad completa' before requesting the card; Ripio may request additional documentation 'incluso a partir de la superación de ciertos montos de transacciones' (no thresholds published); limits 'estarán establecidos en la sección correspondiente' of the platform (no figures on the pages read).",
+        "stages_note": "Full identity validation of the Ripio account → card request in the app → sworn PEP declaration and source-of-funds declaration (terms §5). Verification procedure itself not described.",
+        "evidence": [
+          "ev-ripio-terms-ar-digipayments",
+          "ev-ripio-terms-ar-resumen"
+        ],
+        "status": "verified"
+      },
+      "tiers": [
+        {
+          "id": "standard",
+          "name": "Ripio Card (Argentina)",
+          "access": {
+            "type": "free",
+            "note": "'Ripio no cobrará tarifas por obtener la Tarjeta Prepaga por primera vez y hacer uso de la Tarjeta Prepaga' (terms §2); 'Free card maintenance' (product page). Terms reserve the right to impose or update fees 'en cualquier momento', indicated on the platform.",
+            "status": "verified",
+            "evidence": [
+              "ev-ripio-terms-ar-digipayments",
+              "ev-ripio-product-page-en"
+            ]
+          },
+          "fees": [
+            {
+              "type": "issuance",
+              "kind": "none",
+              "conditions": "'Ripio no cobrará tarifas por obtener la Tarjeta Prepaga por primera vez' (terms §2). Replacement after loss/theft 'estará sujeta a las Tarifas aplicables al momento de la nueva solicitud, de corresponder' (amount not stated — see 'other').",
+              "status": "verified",
+              "evidence": [
+                "ev-ripio-terms-ar-digipayments",
+                "ev-ripio-terms-ar-resumen"
+              ]
+            },
+            {
+              "type": "delivery",
+              "kind": "none",
+              "conditions": "Product page: 'Ask for your physical card' — 'We will send it to your home. Free of charge.' The terms do not state a delivery fee.",
+              "status": "verified",
+              "evidence": [
+                "ev-ripio-product-page-en"
+              ]
+            },
+            {
+              "type": "subscription",
+              "kind": "none",
+              "period": "month",
+              "conditions": "'Virtual and physical VISA card no maintenance cost' and 'Free card maintenance' (product page). The dedicated terms state no maintenance fee but allow fees to be imposed at Ripio's discretion.",
+              "status": "verified",
+              "evidence": [
+                "ev-ripio-product-page-en",
+                "ev-ripio-terms-ar-digipayments"
+              ]
+            },
+            {
+              "type": "topup",
+              "kind": "unknown",
+              "conditions": "Funding is the Ripio wallet balance (pesos or crypto); no top-up/deposit fee statement on the pages read.",
+              "status": "unknown",
+              "evidence": [
+                "ev-ripio-product-page-en"
+              ]
+            },
+            {
+              "type": "conversion",
+              "kind": "unknown",
+              "conditions": "Paying from crypto sells the selected asset at a rate 'que no es igual a la dispuesta para compra y venta de activos digitales en la billetera de Ripio' (terms §3); the spread/commission is not quantified on the pages read.",
+              "status": "unknown",
+              "evidence": [
+                "ev-ripio-terms-ar-digipayments",
+                "ev-ripio-terms-ar-resumen"
+              ]
+            },
+            {
+              "type": "fx",
+              "kind": "percent",
+              "percent": 3,
+              "period": "per_transaction",
+              "conditions": "Terms §11 'Operaciones en el exterior': foreign-currency operations are converted at 'el tipo de cambio vendedor minorista del Banco de la Nación Argentina publicado al momento de la operación' 'multiplicado por 1,03' (= 3% over the BNA retail seller rate), plus taxes 'y costos estipulados por la normativa local e internacional'. Applies only when operations abroad are enabled for the card.",
+              "status": "verified",
+              "evidence": [
+                "ev-ripio-terms-ar-digipayments",
+                "ev-ripio-terms-ar-resumen"
+              ]
+            },
+            {
+              "type": "atm_withdrawal",
+              "kind": "unknown",
+              "conditions": "Product page advertises 'Withdrawals at cash machines, supermarkets and service stations' without a fee; terms say withdrawals are not possible 'salvo que expresamente se habiliten dichas funciones' and, if enabled, 'podrán estar sujetas a tarifas adicionales' charged by ATM operators or banks. Ripio's own ATM fee not established → unknown.",
+              "status": "unknown",
+              "evidence": [
+                "ev-ripio-product-page-en",
+                "ev-ripio-terms-ar-digipayments"
+              ]
+            },
+            {
+              "type": "other",
+              "kind": "unknown",
+              "conditions": "Card replacement 'sujeta a las Tarifas aplicables al momento de la nueva solicitud' (no amount). Inactivity: the card may be cancelled if 'no fuera utilizada por su Titular durante, al menos, un plazo de 6 (seis) meses corridos' (no fee stated).",
+              "status": "unknown",
+              "evidence": [
+                "ev-ripio-terms-ar-digipayments"
+              ]
+            }
+          ],
+          "rewards": [
+            {
+              "type": "base",
+              "percent": 2,
+              "payout": {
+                "kind": "token",
+                "code": "USDT"
+              },
+              "requires": "none",
+              "conditions": "Product page (undated): 'Paying with any crypto with your Card you will receive from 2% in BTC, ETH or USD and paying 0.5% cashback with ARS.' FAQ on the same page: 'you will receive 2% in USDT, BTC or ETH, and paying with ARS you will receive 0.5% cashback.' The 2% applies to purchases debited from a crypto balance; purchases debited from pesos earn 0.5%. Payout asset written 'USD' in one place and 'USDT' in another on the same page; modelled as USDT (user's choice among USDT, BTC, ETH). Cap, exclusions and validity dates not stated for Argentina (the Brazil terms cap cashback at R$500/month — not applicable here). Terms: 'El cashback se rige por los términos y condiciones estipulados por Ripio' (document not found).",
+              "description": "2% cashback in USDT, BTC or ETH on purchases paid from a crypto balance (0.5% when paying from pesos).",
+              "evidence": [
+                "ev-ripio-product-page-en",
+                "ev-ripio-terms-ar-digipayments"
+              ],
+              "status": "verified"
+            }
+          ],
+          "limits": [],
+          "mobile_wallets": [
+            "apple_pay",
+            "google_pay"
+          ],
+          "mobile_wallets_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ripio-card-brazil",
+      "region_label": "Brazil",
+      "currency": "BRL",
+      "eligibility": {
+        "residence_allowed": [
+          "BR"
+        ],
+        "residence_excluded": [],
+        "default_for_unlisted": "ineligible",
+        "nationality_restrictions_note": "Brazil terms ('Última atualização: 4/22/2026'): 'apenas às pessoas naturais maiores de 18 (dezoito) anos, residentes e domiciliadas no Brasil'; one card per holder.",
+        "usage_note": "Virtual card 'disponível para compras online apenas'; physical card 'sujeito à análise interna', delivery 'Até 7 dias úteis'. International purchases allowed with a 5% partner charge (§13.10). The BR product page (ripio.com/pt/produtos/cartao-cripto), the BR fee page (ripio-trade/taxas) and the BR help-centre FAQ (help-br.ripio.com, empty shell) were not readable → needs_browser_read.",
+        "evidence": [
+          "ev-ripio-terms-br"
+        ],
+        "status": "verified"
+      },
+      "kyc": {
+        "initial_verification": "required",
+        "editorial_level": "standard",
+        "requirements": [
+          "id_document",
+          "selfie",
+          "other"
+        ],
+        "thresholds_note": "Ripio and the partner 'poderão (i) solicitar esclarecimentos e documentação adicional'; no verification thresholds published. The BR referral terms describe a validated account as including 'prova de vida e validação de dados biométricos'. Card limits (terms table): e-commerce accumulated R$10.000/day, in-person accumulated R$30.000/day, per-transaction ceiling R$6.000 (e-commerce) / R$7.000 (in-person), 30 e-commerce and 20 in-person transactions per day; no minimum per transaction.",
+        "stages_note": "Validated Ripio Brasil account (Dock payment account opened by the partner) → card offered 'a critério da Ripio' → virtual immediately, physical after internal analysis.",
+        "evidence": [
+          "ev-ripio-terms-br",
+          "ev-ripio-referral-br"
+        ],
+        "status": "verified"
+      },
+      "tiers": [
+        {
+          "id": "standard",
+          "name": "Ripio Card (Brazil)",
+          "access": {
+            "type": "free",
+            "note": "'Cadastro do RipioCard: Sem custo'; 'Anuidade do cartão: Sem custo' (terms fee table).",
+            "status": "verified",
+            "evidence": [
+              "ev-ripio-terms-br"
+            ]
+          },
+          "fees": [
+            {
+              "type": "issuance",
+              "kind": "none",
+              "conditions": "'Cadastro do RipioCard: Sem custo' (terms fee table, 2026-04-22).",
+              "status": "verified",
+              "evidence": [
+                "ev-ripio-terms-br"
+              ]
+            },
+            {
+              "type": "subscription",
+              "kind": "none",
+              "period": "year",
+              "conditions": "'Anuidade do cartão: Sem custo' (terms fee table).",
+              "status": "verified",
+              "evidence": [
+                "ev-ripio-terms-br"
+              ]
+            },
+            {
+              "type": "delivery",
+              "kind": "unknown",
+              "conditions": "Delivery time 'Até 7 dias úteis' is stated; no delivery fee line in the fee table; §2.2 says the sending terms 'será oportunamente informado pela Ripio'. Not established → unknown.",
+              "status": "unknown",
+              "evidence": [
+                "ev-ripio-terms-br"
+              ]
+            },
+            {
+              "type": "topup",
+              "kind": "unknown",
+              "conditions": "Card funded from the Ripio Brasil balance (crypto or BRL); no deposit/top-up fee stated on the pages read. 'Pagamento de Contas: Sem custo' concerns bill payment, not top-up.",
+              "status": "unknown",
+              "evidence": [
+                "ev-ripio-terms-br"
+              ]
+            },
+            {
+              "type": "conversion",
+              "kind": "unknown",
+              "conditions": "§5.8: 'Ripio cobrará ao usuário a comissão correspondente à venda do respectivo ativo digital' at a rate 'que não é a mesma cotação daquela disposta na Wallet da Ripio' (§13.9); the commission percentage is not stated on the pages read (the fee page ripio-trade/taxas was unreadable).",
+              "status": "unknown",
+              "evidence": [
+                "ev-ripio-terms-br"
+              ]
+            },
+            {
+              "type": "fx",
+              "kind": "percent",
+              "percent": 5,
+              "period": "per_transaction",
+              "conditions": "§13.10: for card purchases in foreign currency 'a Parceira aplicará um custo de 5% (cinco por cento) em cima do valor da operação'. Exchange rate source not stated; Brazilian IOF tax not addressed on the page.",
+              "status": "verified",
+              "evidence": [
+                "ev-ripio-terms-br"
+              ]
+            },
+            {
+              "type": "atm_withdrawal",
+              "kind": "fixed",
+              "amount": {
+                "amount": 6.9,
+                "currency": "BRL"
+              },
+              "period": "per_transaction",
+              "conditions": "'Saque em caixa eletrônico Rede24Horas: R$6,90 por operação' (terms fee table). No free allowance; ATM limit not stated.",
+              "status": "verified",
+              "evidence": [
+                "ev-ripio-terms-br"
+              ]
+            },
+            {
+              "type": "other",
+              "kind": "fixed",
+              "amount": {
+                "amount": 9.99,
+                "currency": "BRL"
+              },
+              "period": "once",
+              "conditions": "'Taxa de reemissão do cartão (A partir da segunda): R$9,99' (terms fee table); §6.1 also allows 'tarifas adicionais' for a new card.",
+              "status": "verified",
+              "evidence": [
+                "ev-ripio-terms-br"
+              ]
+            }
+          ],
+          "rewards": [
+            {
+              "type": "base",
+              "percent": 2,
+              "payout": {
+                "kind": "token",
+                "code": "USDT"
+              },
+              "requires": "none",
+              "cap": {
+                "amount": {
+                  "amount": 500,
+                  "currency": "BRL"
+                },
+                "period": "month",
+                "basis": "reward"
+              },
+              "excluded_categories": [
+                "financiamento de carteiras digitais, exchanges ou outros comércios (§13.7, from 25/08/2022)"
+              ],
+              "conditions": "Terms §13.6.1 (from 01/09/2024 until a date to be set by Ripio): purchases with a crypto-balance card 'receberá 2% (dois por cento) da montante dessa compra' paid in 'Tether (USDT), Ethereum (ETH) ou Bitcoin (BTC), à escolha do Usuário'; §13.6.2: BRL-balance card — Ripio 'poderá aplicar um \"Cashback Reduzido\" de 0,5% (zero vírgula cinco por cento)'; §13.6.3: 'O cashback tem um limite mensal equivalente a R$500 (quinhentos reais)', credited 'dentro de 72 (setenta e duas) horas após a confirmação da transação'. Expired promotions in the same terms (4% / 1% for new cardholders until 31/12/2024; 5% on four categories 21–22/12/2024) are not modelled.",
+              "description": "2% cashback in USDT, ETH or BTC on purchases paid from a crypto balance (0.5% from a BRL balance), capped at R$500 per month.",
+              "evidence": [
+                "ev-ripio-terms-br"
+              ],
+              "status": "verified"
+            }
+          ],
+          "limits": [
+            {
+              "type": "spend",
+              "amount": {
+                "amount": 30000,
+                "currency": "BRL"
+              },
+              "period": "per_day",
+              "note": "In-person purchases accumulated R$30.000/day (per transaction R$7.000, 20 transactions); e-commerce accumulated R$10.000/day (per transaction R$6.000, 30 transactions).",
+              "status": "verified",
+              "evidence": [
+                "ev-ripio-terms-br"
+              ]
+            }
+          ],
+          "mobile_wallets": [],
+          "mobile_wallets_status": "unknown"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-ripio-product-page-en",
+      "url": "https://www.ripio.com/en/products/crypto-card",
+      "title": "Ripio Card: Crypto Card VISA 2% cashback in USDT, BTC or ETH — Ripio product page (English, undated; Argentina-oriented)",
+      "source_type": "pricing_page",
+      "excerpt": "'Virtual and physical VISA card no maintenance cost'; 'Ripio Card is a prepaid card'; 'We will send it to your home. Free of charge.'; 'Paying with any crypto with your Card you will receive from 2% in BTC, ETH or USD and paying 0.5% cashback with ARS.'; FAQ: '2% in USDT, BTC or ETH'; new users 30 days '4% paying with crypto and 1% paying with ARS'; 'Add it to Apple Pay and Google Wallet'.",
+      "accessed_at": "2026-11-30T05:50:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "AR"
+        ],
+        "currency": "ARS",
+        "note": "Marketing page; no fee figures, issuer, KYC or country list. The 30-day new-user offer (4% / 1%) has no dates and is not modelled as a promotion."
+      },
+      "verification": "verified",
+      "contradiction_note": "Cashback payout asset 'BTC, ETH or USD' (section) vs 'USDT, BTC or ETH' (FAQ) on the same page. ATM withdrawals advertised here vs terms §11 ('En ningún caso se podrán realizar extracciones' unless enabled)."
+    },
+    {
+      "id": "ev-ripio-terms-ar-digipayments",
+      "url": "https://terms.ripio.com/ar/ripio-card-digipayments",
+      "title": "Digipayments - Ripio Card | Términos y condiciones de uso de la Tarjeta Prepaga (Última actualización: 2/5/2026)",
+      "source_type": "official_terms",
+      "excerpt": "'ofrecidas por Ripio y co-emitidas por Digipayments S.A.U.'; 'Pomelo Fintech Services S.A.S.'; 'Moonbird S.R.L (\"Ripio\")'; red Visa; 'no es una tarjeta de crédito, débito o de compra'; 'Ripio no cobrará tarifas por obtener la Tarjeta Prepaga por primera vez'; FX 'tipo de cambio vendedor minorista del Banco de la Nación Argentina' 'multiplicado por 1,03'; extracciones solo si habilitadas.",
+      "accessed_at": "2026-11-30T05:50:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "AR"
+        ],
+        "currency": "ARS",
+        "note": "Date shown as '2/5/2026' — the site's Brazil pages use M/D/YYYY ('4/22/2026'), so probably 5 February 2026; left null in effective_from. Fee amounts other than the FX multiplier are not stated; 'Las Tarifas podrán, a discreción de Ripio, ser impuestas y/o actualizadas en cualquier momento'."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-ripio-terms-ar-resumen",
+      "url": "https://terms.ripio.com/ar/resumen-terminos-tarjeta-prepaga",
+      "title": "Digipayments - Resumen Ripio Card | Ripio Términos y condiciones (Última actualización: 2/5/2026)",
+      "source_type": "official_terms",
+      "excerpt": "Co-issuers 'Digipayments S.A.U.' (CUIT 30-71695178-9) and 'Pomelo Fintech Services S.A.S.' (CUIT 30-71714070-9); 'Ripio no cobrará tarifas por obtener la Tarjeta Prepaga por primera vez'; FX BNA seller rate × 1,03; 'En ningún caso se podrán realizar extracciones' unless enabled; limits in the 'Términos Correspondientes'; 'validación de su identidad completa'; PEP declaration; PSAV N° 36.",
+      "accessed_at": "2026-11-30T05:53:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "AR"
+        ],
+        "currency": "ARS"
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-ripio-terms-br",
+      "url": "https://terms.ripio.com/br/ripio-card",
+      "title": "Ripio Card | Termos e Condições Gerais de Uso — Ripio Brasil (Última atualização: 4/22/2026)",
+      "source_type": "official_terms",
+      "excerpt": "'em parceria com a DOCK INSTITUIÇÃO DE PAGAMENTO S.A.' ('emissão dos Cartões'); 'BANCO VOTORANTIM S.A.'; 'Bandeira: é a VISA'; 'Pré-pago'; 'Cadastro do RipioCard Sem custo'; 'Anuidade do cartão Sem custo'; 'Saque Rede24Horas R$6,90'; 'Taxa de reemissão (A partir da segunda) R$9,99'; FX 'custo de 5%'; limits R$10.000 / R$30.000 per day; cashback '2%' USDT/ETH/BTC, 0,5% BRL, 'limite mensal R$500'.",
+      "accessed_at": "2026-11-30T05:50:00Z",
+      "effective_from": "2026-04-22",
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "BR"
+        ],
+        "currency": "BRL",
+        "note": "Ripio entity named 'Ripio Brasil Sociedade Prestadora de Serviços de Ativos Virtuais Ltda' in the body and 'Ripio Brasil Serviços Plataforma Online De Ativos Digitais Ltda. 23.351.302/0001-00' in the footer."
+      },
+      "verification": "verified",
+      "contradiction_note": "The 2022 Brazil blog post (ev-ripio-blog-br-cashback) states 5% cashback in cREAL with a monthly cap of R$250 (body) / R$500 (footnote); the dated 2026 terms govern (2% / 0.5%, cap R$500)."
+    },
+    {
+      "id": "ev-ripio-blog-br-cashback",
+      "url": "https://launchpad-br.ripio.com/blog/como-funciona-o-cashback-do-ripio-card",
+      "title": "Como funciona o cashback do Ripio Card? — Ripio Launchpad Brasil (14/9/22)",
+      "source_type": "help_center",
+      "excerpt": "'um cartão pré-pago internacional' 'aceito em qualquer lugar que aceite a bandeira Visa'; 'sem taxas de manutenção ou anuidade'; 'um cashback de 5%* para todas as transações'; body: 'limite mensal de R$ 250,00 e ocorre até 72 horas após a compra'; footnote: 'limite mensal de R$ 500,00 e está sujeito à alterações'; payout in cREAL.",
+      "accessed_at": "2026-11-30T05:50:00Z",
+      "effective_from": "2022-09-14",
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "BR"
+        ],
+        "currency": "BRL",
+        "note": "2022 article, superseded by the 2026 terms; kept as history only."
+      },
+      "verification": "stale"
+    },
+    {
+      "id": "ev-ripio-help-ar-limites",
+      "url": "https://help-ar.ripio.com/space/HC/1524302922/L%C3%ADmites+y+comisiones+Ripio+Card",
+      "title": "Límites y comisiones Ripio Card — Help Center Argentina (empty client-rendered shell)",
+      "source_type": "help_center",
+      "excerpt": "Only the title rendered (817 characters, no body). The sibling 'FAQs Ripio Card' (help-ar.ripio.com/space/HC/1524302989) and the Brazil 'FAQ Ripio Card' (help-br.ripio.com/space/HCB/1523516483) are likewise empty shells; hc-ar.ripio.com articles 6820654 and 6820609 and launchpad-br 'como-funciona-o-ripio-card' returned a robots error. → needs_browser_read for limits, commissions and FAQ.",
+      "accessed_at": "2026-11-30T05:50:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "AR"
+        ],
+        "note": "Unreadable; does not count as a read."
+      },
+      "verification": "unknown"
+    },
+    {
+      "id": "ev-ripio-referral-ar",
+      "url": "https://terms.ripio.com/ar/ripio-promocion-referidos",
+      "title": "Ripio - Promoción Referidos 2.0 | Ripio Términos y condiciones (Última actualización: 5/6/2026)",
+      "source_type": "affiliate_program",
+      "excerpt": "'programa de referidos 2.0' by 'Moonbird S.R.L.'; individuals 18+, 'residentes argentinos', validated; link usable 'hasta 100 (cien) veces'; reward 'un saldo en USDT equivalente al 0,50% de todas las compras y ventas' for '6 (seis) meses corridos', cap 'USD 500'; validity '23 de julio de 2024 ... hasta el 31 de enero de 2026'; YouTube promo 1 May–15 June 2026. Card not mentioned.",
+      "accessed_at": "2026-11-30T05:53:00Z",
+      "effective_from": "2024-07-23",
+      "expires_at": "2026-01-31",
+      "scope": {
+        "countries": [
+          "AR"
+        ],
+        "note": "Customer referral; no publisher/affiliate programme found. Validity end (31 Jan 2026) precedes the page's own update date (5/6/2026) and the May–June 2026 promo → contradictory."
+      },
+      "verification": "contradictory"
+    },
+    {
+      "id": "ev-ripio-referral-br",
+      "url": "https://terms.ripio.com/br/ripio-programa-referidos",
+      "title": "Ripio - Programa Referidos 2.0 | Ripio Termos e Condições (Última atualização: 4/22/2026)",
+      "source_type": "affiliate_program",
+      "excerpt": "'PROGRAMA DE REFERIDOS' of Ripio Brasil; individuals 18+, 'residentes brasileiros', validated 'incluindo prova de vida e validação de dados biométricos'; link 'até 100 (cem) vezes'; reward 'um saldo em USDT (Tether) equivalente a 0,50% de todas as compras e vendas' for 6 months, cap 'USD 500'; validity '23 de julho de 2024 ... até 31 de dezembro de 2025'. Ripio Card not mentioned.",
+      "accessed_at": "2026-11-30T05:53:00Z",
+      "effective_from": "2024-07-23",
+      "expires_at": "2025-12-31",
+      "scope": {
+        "countries": [
+          "BR"
+        ],
+        "note": "Customer referral; ended per its own text. Used here only for the description of a validated account (KYC)."
+      },
+      "verification": "verified"
+    }
+  ],
+  "links": {
+    "official_url": "https://www.ripio.com/en/products/crypto-card",
+    "affiliate": {
+      "program_id": "ripio-referral",
+      "status": "identified",
+      "url": null
+    }
+  },
+  "freshness": {
+    "last_content_verified_at": "2026-11-30T05:53:00Z",
+    "last_auto_check_at": null
+  },
+  "changelog": [
+    {
+      "date": "2026-11-30T06:20:00Z",
+      "field": "*",
+      "reason": "Initial record from 8 official Ripio pages read by the unattended research run (ripio.com/en product page; Argentina card terms and summary by Digipayments, 'Última actualización 2/5/2026'; Brazil card terms 2026-04-22 with fee table; Brazil cashback blog post 2022 (stale); AR and BR referral terms) — single read; second independent read ≥ 24 h later required before publication. Two variants: Argentina (ARS; Visa prepaid co-issued by Digipayments S.A.U. and Pomelo; first card and maintenance free; FX = BNA seller rate × 1,03; 2% cashback in USDT/BTC/ETH when paying from crypto, 0.5% from pesos) and Brazil (BRL; Dock + Banco Votorantim; registration and annual fee free; ATM R$6,90; reissue R$9,99; FX 5%; 2% cashback capped at R$500/month, 0.5% from BRL). UNKNOWN: top-up fee, crypto-sale commission/spread at payment (both), AR ATM fee (withdrawals disabled by default), AR limits and cashback cap, BR delivery fee, Apple/Google Pay for Brazil, KYC thresholds. CONTRADICTIONS: payout asset 'USD' vs 'USDT' on the product page; ATM advertised vs disabled in AR terms; 2022 blog 5% cREAL vs 2026 terms; AR referral validity ended 2026-01-31 yet updated 5/6/2026. needs_browser_read: help-ar.ripio.com 'Límites y comisiones Ripio Card' and 'FAQs Ripio Card' (empty shells), hc-ar.ripio.com 6820654/6820609 (robots), help-br.ripio.com FAQ (empty shell), ripio.com/pt/produtos/cartao-cripto and ripio-trade/taxas (provenance), launchpad-br 'como-funciona-o-ripio-card' (robots). Affiliate: customer referral 2.0 only (AR ended 2026-01-31 per text, BR ended 2025-12-31) → data/affiliate/ripio-referral.json; no publisher programme found.",
+      "evidence": [
+        "ev-ripio-product-page-en",
+        "ev-ripio-terms-ar-digipayments",
+        "ev-ripio-terms-ar-resumen",
+        "ev-ripio-terms-br",
+        "ev-ripio-blog-br-cashback",
+        "ev-ripio-referral-ar",
+        "ev-ripio-referral-br"
+      ],
+      "actor": "claude"
+    }
+  ],
+  "editorial": {
+    "summary": "Prepaid Visa card of the Latin American exchange Ripio, available in Argentina (co-issued by Digipayments S.A.U. and Pomelo Fintech Services, operated by Moonbird S.R.L.) and in Brazil (issued by Dock with Banco Votorantim), virtual and physical, with no issuance or maintenance fee. Purchases debited from a crypto balance earn 2% cashback in USDT, BTC or ETH (0.5% when paying from pesos or reais); in Brazil the cashback is capped at R$500 per month. Foreign-currency purchases cost 3% over the Banco Nación rate in Argentina (when enabled) and 5% in Brazil; Brazilian ATM withdrawals cost R$6,90. The commission charged when the crypto is sold at payment, the top-up fee and the Argentine ATM terms are not published on the pages read; the help-centre fee articles could not be read this run.",
+    "good_for": [
+      "Ripio users in Argentina who want 2% cashback in USDT, BTC or ETH on everyday purchases paid from crypto, with Apple Pay / Google Wallet",
+      "Brazilian residents looking for a free prepaid Visa with a published fee table and 2% cashback (capped at R$500/month)",
+      "Anyone who wants a physical card delivered free (Argentina)"
+    ],
+    "not_for": [
+      "Residents outside Argentina and Brazil — ineligible",
+      "Frequent international spenders: 3% over the BNA rate (Argentina, only if operations abroad are enabled) or 5% (Brazil) on foreign-currency purchases",
+      "Users who need the crypto-sale commission or the Argentine ATM fee before applying — not published on the pages read",
+      "Paying from a pesos/reais balance: only 0.5% cashback"
+    ],
+    "watch_outs": [
+      "The crypto is sold at payment at a rate 'que no es igual' to the wallet rate (Argentina) / with a commission 'correspondente à venda' (Brazil) — the spread is not quantified.",
+      "Argentina terms: withdrawals and operations abroad are disabled unless expressly enabled, although the product page advertises both.",
+      "Cashback payout asset is written 'BTC, ETH or USD' and 'USDT, BTC or ETH' on the same product page; the Brazil terms say USDT, ETH or BTC at the user's choice.",
+      "Brazil: cashback capped at R$500 per month; purchases funding digital wallets or exchanges are excluded; reissue from the second card R$9,99.",
+      "Argentina terms allow Ripio to impose or update fees at any time, indicated in the platform; the help-centre 'Límites y comisiones' article was unreadable this run.",
+      "New-user offer (4% crypto / 1% ARS for 30 days) is advertised without dates on the product page; the equivalent Brazilian offer expired on 31/12/2024 per the terms.",
+      "Brazil terms name two different Ripio Brasil legal entities (body vs footer).",
+      "Ripio's referral programme 2.0 is a customer scheme whose stated validity has ended (AR 31 Jan 2026, BR 31 Dec 2025) despite 2026 page updates; no publisher programme found."
+    ]
+  }
+}

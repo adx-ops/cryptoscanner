@@ -1,5 +1,5 @@
 {
-  "_note": "Discovery list maintained by agents/discovery-run.md. Never evidence. priority = cross_listing_count×2 + 3 (official publisher affiliate programme known) + 1 (referral programme known) + 1 (no-KYC-initial claim AND operator named) − 5 (operator undisclosed); validated/published = 0. Sponsored entries on directories count as one source, like any other. regions_hint = regions as a directory describes them (not the provider's statement); the research run replaces it with `regions` from the official eligibility page. Discovery 2026-11-09: cross_listing_count increments only for a new source domain, not a new page of a known directory. Discovery 2026-11-23: priority recomputed for every entry with the header formula (+3 only when affiliate_hint names a publisher programme; +1 for referral/ambassador); +2 region bonus not applied (every region in src/lib/regions.ts already has a published card). Discovery 2026-11-26: one X article (Gronko_mania, 50 cards) counted as one source like any directory; 10 new entries, 42 existing entries cross-listed. Discovery 2026-11-30: MX/AR/VN rotation; a provider's own blog listing its own card is not a cross-listing; priority recomputed for touched entries only (three blocked entries zeroed by research runs — agora, bitpay, 1inch — left as set).",
+  "_note": "Discovery list maintained by agents/discovery-run.md. Never evidence. priority = cross_listing_count×2 + 3 (official publisher affiliate programme known) + 1 (referral programme known) + 1 (no-KYC-initial claim AND operator named) − 5 (operator undisclosed); validated/published = 0. Sponsored entries on directories count as one source, like any other. regions_hint = regions as a directory describes them (not the provider's statement); the research run replaces it with `regions` from the official eligibility page. Discovery 2026-11-09: cross_listing_count increments only for a new source domain, not a new page of a known directory. Discovery 2026-11-23: priority recomputed for every entry with the header formula (+3 only when affiliate_hint names a publisher programme; +1 for referral/ambassador); +2 region bonus not applied (every region in src/lib/regions.ts already has a published card). Discovery 2026-11-26: one X article (Gronko_mania, 50 cards) counted as one source like any directory; 10 new entries, 42 existing entries cross-listed. Discovery 2026-11-30: MX/AR/VN rotation; a provider's own blog listing its own card is not a cross-listing; priority recomputed for touched entries only (three blocked entries zeroed by research runs — agora, bitpay, 1inch — left as set). Research 2026-11-30: pionex-card and ripio-card validated (priority zeroed).",
   "updated": "2026-11-30",
   "entries": [
     {
@@ -1811,15 +1811,21 @@
       ],
       "cross_listing_count": 3,
       "no_kyc_claim": false,
-      "affiliate_hint": "unknown",
-      "status": "identified",
+      "affiliate_hint": "publisher programme (trading-fee revenue share; card not covered)",
+      "status": "validated",
       "first_seen": "2026-11-02",
       "last_seen": "2026-11-30",
-      "priority": 6,
+      "priority": 0,
       "discovery_note": "Third-party hint (X article 2026-11-21, not evidence): up to 1% Visa cashback, 5% APY advertised on eligible USDT in the Visa Card Account, 1% Visa transaction fee.",
       "regions_hint": [
         "ES (directory)"
-      ]
+      ],
+      "record": "data/cards/pionex-card.json",
+      "regions": [
+        "Global (no positive list; KYC-country exclusions published: US, CA, GB, FR, NL, JP, SG, CN, HK, IN + sanctioned)"
+      ],
+      "needs_browser_read": true,
+      "note": "2026-11-30: validated — data/cards/pionex-card.json (Visa and Mastercard variants, USD/USDT) from 16 official pages: help-centre Visa/Mastercard fee schedules (2026-10-19), Visa cashback guidelines (2026-10-23), Mastercard cashback guidelines, feature overview, how-to-apply, Mastercard article, unsupported-countries list, restricted-regions article, ultimate guide, rebate FAQ, Affiliate Program v3, Terms of Service 2024-07-09. Virtual-only USDT debit card; Visa 1% transaction fee / 1% cashback / 5% APY; Mastercard up to 3.5% / 0.1%-1%. Issuer not disclosed. needs_browser_read: pay.pionex.com (empty shell), pionex.com/en/card/introduction-common, Gold Card FAQ 16926500 (provenance), support.pionex.com apply article (client error), blog review (server error). Affiliate: data/affiliate/pionex-affiliate.json (terms_verified; 20% spot / 15% futures trading fees, card not a paid action)."
     },
     {
       "provider": "Payy",
@@ -2261,15 +2267,22 @@
       ],
       "cross_listing_count": 2,
       "no_kyc_claim": false,
-      "affiliate_hint": "unknown",
-      "status": "identified",
+      "affiliate_hint": "referral only (customer programme, validity ended per its own text)",
+      "status": "validated",
       "first_seen": "2026-11-09",
       "last_seen": "2026-11-30",
-      "priority": 4,
+      "priority": 0,
       "regions_hint": [
         "LATAM",
         "AR (directory)"
-      ]
+      ],
+      "record": "data/cards/ripio-card.json",
+      "regions": [
+        "AR",
+        "BR"
+      ],
+      "needs_browser_read": true,
+      "note": "2026-11-30: validated — data/cards/ripio-card.json (Argentina ARS + Brazil BRL variants) from ripio.com/en product page, Argentina card terms + summary (Digipayments/Pomelo, upd. 2/5/2026), Brazil card terms 2026-04-22 (Dock + Banco Votorantim, fee table), 2022 BR cashback post (stale), AR/BR referral terms. Prepaid Visa, free issuance/maintenance, 2% cashback (crypto) / 0.5% (fiat), FX BNA×1,03 (AR) / 5% (BR), ATM R$6,90 (BR). Unknown: top-up, crypto-sale commission, AR ATM/limits/cap. needs_browser_read: help-ar.ripio.com 'Límites y comisiones' + FAQs and help-br.ripio.com FAQ (empty shells), hc-ar.ripio.com 6820654/6820609 (robots), ripio.com/pt card and taxas pages (provenance). Affiliate: data/affiliate/ripio-referral.json (identified; customer referral 0,50% for 6 months, ended 2026-01-31 AR / 2025-12-31 BR per text; no publisher programme)."
     },
     {
       "provider": "EMURGO",

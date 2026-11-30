@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "is_demo": false,
+  "id": "ripio-referral",
+  "provider_id": "ripio",
+  "program_name": "Ripio 'Promoción Referidos 2.0' (Argentina) / 'Programa Referidos 2.0' (Brazil) — customer referral",
+  "legal_entity": "Argentina: Moonbird S.R.L. ('administrador de la plataforma online www.ripio.com'). Brazil: Ripio Brasil Sociedade Prestadora de Serviços de Ativos Virtuais Ltda (body) / Ripio Brasil Serviços Plataforma Online De Ativos Digitais Ltda., CNPJ 23.351.302/0001-00 (footer).",
+  "program_url": "https://terms.ripio.com/ar/ripio-promocion-referidos",
+  "type": "personal_referral",
+  "allowed_channels": [
+    "social",
+    "email",
+    "unknown"
+  ],
+  "application_conditions": "No application: registered and validated individual users aged 18+ resident in Argentina (AR terms) or Brazil (BR terms, validation 'incluindo prova de vida e validação de dados biométricos') copy a personal link from the app ('Referidos' / 'Invitar Amigos'); the link may be used up to 100 times and shared via WhatsApp, email, Twitter 'y cualquier otro canal que habilite oportunamente la EMPRESA', only to new individual users. Not open to companies, websites or publishers as written.",
+  "our_status": "identified",
+  "paid_action": "Referred user registers via the link, validates the account, sets BTC, ETH or pesos/reais as deposit currency and makes a buy or sale of at least USDC 1 within 30 days of validation. The Ripio Card is not part of the conditions or rewards on either page.",
+  "validation_conditions": "Referred user must be new, an individual, 18+, resident of the same country, registered and validated; minimum USDC 1 buy/sell within 30 days. Fraud leads to suspension and blocking of the associated name, DNI and email.",
+  "commission": {
+    "model_note": "Referrer receives 'un saldo en USDT equivalente al 0,50% de todas las compras y ventas' of the referred user for 6 consecutive months, credited every 30 days, capped at USD 500 in total per referrer (AR); same 0,50% / 6 months / USD 500 in Brazil. A YouTube-linked AR promo (1 May–15 June 2026) paid the referred user 10.000 wARS for a 30-day DeFi/automatic-yield deposit.",
+    "percent": 0.5,
+    "tiers_note": "No tiers; one rate, one cap.",
+    "status": "verified"
+  },
+  "attribution": {
+    "mechanism": "tracking_link",
+    "window_days": "unknown",
+    "status": "verified"
+  },
+  "payout": {
+    "threshold": "Not stated",
+    "method": "USDT balance credited to the Ripio account",
+    "frequency": "Every 30 days during the 6-month window",
+    "holdbacks_note": "Cap USD 500 per referrer; validity windows stated in the terms (see notes)."
+  },
+  "reporting": {
+    "dashboard": false,
+    "export": false,
+    "api": false,
+    "postback": false,
+    "status": "unknown"
+  },
+  "rules_note": "'Queda prohibida cualquier difusión de datos personales de los REFERIDOS por parte del USUARIO.' Commercial use by a comparison site is not provided for. Nobody contacted, no application made.",
+  "allowed_countries_note": "Argentina (AR terms) and Brazil (BR terms), residents only; other Ripio markets not checked.",
+  "evidence": [
+    {
+      "url": "https://terms.ripio.com/ar/ripio-promocion-referidos",
+      "title": "Ripio - Promoción Referidos 2.0 | Ripio Términos y condiciones (Última actualización: 5/6/2026)",
+      "accessed_at": "2026-11-30T05:53:00Z",
+      "excerpt": "Moonbird S.R.L.; participants individuals 18+, 'residentes argentinos', validated; link usable 'hasta 100 (cien) veces'; reward 'un saldo en USDT equivalente al 0,50% de todas las compras y ventas' for '6 (seis) meses corridos', cap 'USD 500'; validity 'desde el 23 de julio de 2024 ... hasta el 31 de enero de 2026'; YouTube promo 1 May–15 June 2026. No mention of the Ripio Card."
+    },
+    {
+      "url": "https://terms.ripio.com/br/ripio-programa-referidos",
+      "title": "Ripio - Programa Referidos 2.0 | Ripio Termos e Condições (Última atualização: 4/22/2026)",
+      "accessed_at": "2026-11-30T05:53:00Z",
+      "excerpt": "Ripio Brasil; individuals 18+, 'residentes brasileiros', validated with 'prova de vida e validação de dados biométricos'; link 'até 100 (cem) vezes'; reward 0,50% in USDT for 6 months, cap 'USD 500'; validity '23 de julho de 2024, 13:00h, até 31 de dezembro de 2025, 23:59h'. No mention of the Ripio Card."
+    }
+  ],
+  "verification": "contradictory",
+  "notes": "Customer-to-customer programme; per its own text the AR version ended on 31 January 2026 and the BR version on 31 December 2025, yet both pages were updated in April–May 2026 and the AR page adds a May–June 2026 promotion — whether the programme is still live is contradictory. No publisher/affiliate programme was found on ripio.com, terms.ripio.com or the help centres (web search 2026-11-30). The card can be listed without monetisation."
+}

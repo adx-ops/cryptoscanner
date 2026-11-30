@@ -1,5 +1,5 @@
 {
-  "_note": "Research list (brief §4). Presence here certifies nothing. status: identified | reading | validated | published | blocked | rejected. Updated 2026-11-26.",
+  "_note": "Research list (brief §4). Presence here certifies nothing. status: identified | reading | validated | published | blocked | rejected. Updated 2026-11-30.",
   "target": {
     "min": 15,
     "max": 50
@@ -441,10 +441,26 @@
       "record": "data/cards/phantom-cash-card.json",
       "needs_browser_read": true,
       "note": "Validated 2026-11-27 (single read, fetcher) from 10 official Phantom pages: help centre (Cash fees, spend article, Cash FAQ, verify identity US/EU, Understanding your Cash account, Cash Rewards FAQ, replacement-card article), phantom.com/cash, launch post 2025-09-30, learn page updated 2026-11-20. Virtual-only prepaid Visa spending a self-custodial CASH (USD stablecoin, Solana) balance; US except New York; verification (Stripe Link: SSN, ID, selfie) required for the card; issuance free, domestic purchases free; daily limit 2,000 USD then 5,000 USD; Apple/Google Wallet; no cashback (6% APY on held CASH is a separate variable programme, excluded from the calculator). Unknown: FX ('Fees may apply'), monthly fee (none stated), ATM (not supported). CONTRADICTORY issuer: Lead Bank / Bridge Ventures (legal lines, learn page 2026-11-20) vs 'moving from Bridge to Stripe as our debit card issuer' (from 2026-10-05). needs_browser_read: 'Feature availability by region' (client error), phantom.com/cash-rewards-terms. No affiliate or referral programme found."
+    },
+    {
+      "provider": "Pionex",
+      "product": "Pionex Card (Visa / Mastercard, virtual, USDT)",
+      "status": "validated",
+      "record": "data/cards/pionex-card.json",
+      "needs_browser_read": true,
+      "note": "Validated 2026-11-30 (single read, fetcher) from 16 official Pionex pages (intercom.help/pionex help centre: Visa Card Fees Schedule and MasterCard Fees Schedule dated 2026-10-19, Pionex Card Global Cashback Program Guidelines 2026-10-23, MasterCard Global Cashback Program Guidelines, fee-update announcement 2025-09-02, feature overview, how-to-apply, Pionex Mastercard, card collection index, unsupported countries/KYC list, restricted-regions article, ultimate guide, rebate FAQ, Affiliate Program v3; pionex.com Terms of Service 2024-07-09; pay.pionex.com = empty shell). Visa: 1% transaction fee, 1% cashback (no cap, payout asset not stated), ATM 2% physical only (physical closed), 5% APY on USDT balance, limits 10k/10k/50k USDT. Mastercard: up to 3.5% transaction fee, 0.1%-1% cashback, no ATM, limits 20k/20k/100k USD. Both: annual and inactivity fee free, KYC2 + unpublished asset threshold, Apple/Google Pay, KYC exclusions US, CA, GB, FR, NL, JP, SG, CN, HK + sanctioned, India new applications closed, Belarus Mastercard only. Unknown: issuer (not disclosed; issuing location contradictory), issuance fee (hypothesis none), top-up fee, FX markup, cashback payout asset, Mastercard rate rule. Contradictions: ToS prohibited list vs help-centre list; card count 1 vs unlimited; name length 25 vs 32. needs_browser_read: pay.pionex.com/en/, pionex.com/en/card/introduction-common, Gold Card FAQ (help.pionex.com 16926500), support.pionex.com article 48709256696473, pionex.com/blog/pionex-card-review. Affiliate: data/affiliate/pionex-affiliate.json (terms_verified; fixed 20% spot / 15% futures commission on invitees' trading fees, 365-day window, card not covered). Second read required before publication."
+    },
+    {
+      "provider": "Ripio",
+      "product": "Ripio Card (Visa prepaid, Argentina / Brazil)",
+      "status": "validated",
+      "record": "data/cards/ripio-card.json",
+      "needs_browser_read": true,
+      "note": "Validated 2026-11-30 (single read, fetcher) from ripio.com/en/products/crypto-card, terms.ripio.com/ar/ripio-card-digipayments and /ar/resumen-terminos-tarjeta-prepaga (upd. 2/5/2026; co-issued by Digipayments S.A.U. and Pomelo Fintech Services; Moonbird S.R.L.), terms.ripio.com/br/ripio-card (2026-04-22; Dock + Banco Votorantim; fee table), launchpad-br cashback post 2022 (stale), AR/BR referral terms. AR: first card and maintenance free, delivery free (product page), FX = BNA seller rate x 1,03 when enabled, withdrawals disabled unless enabled, 2% cashback USDT/BTC/ETH (crypto) / 0.5% (ARS), Apple Pay + Google Wallet. BR: registration and annual fee free, ATM R$6,90, reissue R$9,99, FX 5%, limits R$10k e-commerce / R$30k in-person per day, 2% cashback (crypto) / 0.5% (BRL) capped R$500/month, 18+ residents. Unknown: top-up fee, crypto-sale commission at payment (both), AR ATM fee/limits/cashback cap, BR delivery fee, BR wallet pay, KYC thresholds. Contradictions: payout 'USD' vs 'USDT' (product page); ATM advertised vs disabled (AR terms); 2022 post 5% cREAL vs 2026 terms; AR referral ended 2026-01-31 yet updated 5/6/2026. needs_browser_read: help-ar.ripio.com 'Límites y comisiones Ripio Card' and 'FAQs Ripio Card' (empty shells), hc-ar.ripio.com 6820654/6820609 and launchpad-br 'como-funciona-o-ripio-card' (robots), help-br.ripio.com FAQ (empty shell), ripio.com/pt/produtos/cartao-cripto and ripio-trade/taxas (provenance). Affiliate: data/affiliate/ripio-referral.json (identified; customer referral 0,50%/6 months cap USD 500; no publisher programme found). Second read required before publication."
     }
   ],
   "no_kyc_track": {
-    "_note": "Cards marketed as no-KYC / low-KYC. Nothing here is verified until it has a record. Inclusion rule (David, 2026-11-09 — replaces the 'issuer or operator named' condition): a card enters the catalogue when (1) the operator's own official pages publish its fees and state when identity verification is or is not required (thresholds/limits), (2) the product is active and orderable, and (3) the operator's own terms do not restrict it to one territory while forbidding solicitation elsewhere. An undisclosed issuer or operator is allowed and is shown as 'not disclosed' on the card page. Third-party claims never count. Never describe how to avoid checks.",
+    "_note": "Cards marketed as no-KYC / low-KYC. Nothing here is verified until it has a record. Inclusion rule (David, 2026-11-09 — replaces the 'issuer or operator named' condition): a card enters the catalogue when (1) the operator's own official pages publish its fees and state when identity verification is or is not required (thresholds/limits), (2) the product is active and orderable, and (3) the operator's own terms do not restrict it to one territory while forbidding solicitation elsewhere. An undisclosed issuer or operator is allowed and is shown as 'not disclosed' on the card page. Third-party claims never count. Never describe how to avoid checks. Research 2026-11-30: no no-KYC candidate taken — every remaining 'identified' entry (WaldenPay, Bing, OffGrid, Trocador, Laso, Goblin, Pinto Pay, Sovrae) carries needs_browser_read; the fetcher-only run cannot progress the track until a browser session reads them.",
     "candidates": [
       {
         "product": "WaldenPay Virtual Card",
@@ -572,5 +588,5 @@
       }
     ]
   },
-  "updated": "2026-11-28"
+  "updated": "2026-11-30"
 }

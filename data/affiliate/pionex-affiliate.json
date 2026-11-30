@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "is_demo": false,
+  "id": "pionex-affiliate",
+  "provider_id": "pionex",
+  "program_name": "Pionex Affiliate Program v3 (trading-fee commission; 'Rebate Program' for ordinary users, Partner Portal for approved KOLs/partners)",
+  "legal_entity": "Not stated on the programme pages. Platform operator per the Terms of Service (2024-07-09): Marketa Trading Inc.",
+  "program_url": "https://intercom.help/pionex/en/articles/14697724-pionex-affiliate-program-v3",
+  "type": "revenue_share",
+  "allowed_channels": [
+    "social",
+    "unknown"
+  ],
+  "application_conditions": "Any registered user gets an invitation link/code ('More → Rebate' in the app; up to 10 referral codes). KOL/partner status requires an application: 'The Partner Portal only opens after your KOL / partner application has been approved' (partner.pionex.com; BD/KOL application article 16423484 not read). No eligibility rule for websites or publishers is stated. Identity verification (Level 1) is needed to withdraw rebates.",
+  "our_status": "terms_verified",
+  "paid_action": "Trading fees paid by invited users on spot, leveraged tokens, futures and stock-token futures ('Stock Token Spot & MEME: Commission are not supported'); arbitrage bots: 'a portion of their insurance fund'. Card applications, card spending and card fees are NOT a paid action: the Pionex Card is not mentioned on either programme page.",
+  "validation_conditions": "Valid user = 'users who register and deposit 100 USDT or more'; 'Invited users must complete their first deposit and trading within 30 calendar days of registration'; registration via the invitation link or code binding after registration; non-KOL inviters earn only 'within 365 calendar days from the date the invited user successfully registers'; invitees at VIP2+ reduce the commission; futures commission only for users invited after 2023-03-01.",
+  "commission": {
+    "model_note": "'All inviters receive a fixed spot commission rate of 20% and futures commission rate of 15%' (effective 2025-07-31 16:00 UTC); part of the rate may be allocated as a rebate to the invitee; Rebate FAQ: 'up to 20% rebate based on their trading fees', rate 'fixed at the time the referral code is created'. KOL/partner rates not published.",
+    "percent": 20,
+    "tiers_note": "Fixed 20% spot / 15% futures for ordinary inviters; KOL/partner tiers not published on the pages read.",
+    "status": "verified"
+  },
+  "attribution": {
+    "mechanism": "referral_code",
+    "window_days": "unknown",
+    "status": "verified"
+  },
+  "revenue_share": {
+    "included_products": "Spot, leveraged tokens, futures, stock-token futures, arbitrage-bot insurance fund share.",
+    "duration_note": "365 calendar days from the invitee's registration for non-KOL inviters; KOL duration not stated.",
+    "exclusions": "Stock Token Spot & MEME; invitees at VIP2 or above (full rebate withdrawn); self-referral (commissions reclaimed). The Pionex Card is outside the programme's listed product types."
+  },
+  "payout": {
+    "threshold": "Not stated",
+    "method": "Rebate FAQ: distributed hourly to the inviter's Spot USDT balance; dashboard refreshed daily at 02:00 UTC (last 30 days shown)",
+    "frequency": "Hourly",
+    "holdbacks_note": "Not stated; Pionex 'reserves the right to cancel or modify the Pionex referral program or rules'."
+  },
+  "reporting": {
+    "dashboard": true,
+    "export": false,
+    "api": false,
+    "postback": false,
+    "status": "verified"
+  },
+  "rules_note": "Prohibited: social-media accounts with avatars or names similar to the Pionex brand ('Twitter, Facebook, and YouTube'), 'websites similar to Pionex to attract users', self-registration/self-invitation; violations of the Pionex User Conduct Code cancel eligibility and commissions. Paid search, brand bidding and cashback sites are not addressed. Nobody contacted, no application made.",
+  "allowed_countries_note": "Not stated. The platform's unsupported-countries list (US, CA, GB, FR, NL, JP, SG, CN, HK and sanctioned jurisdictions cannot complete KYC) limits who can become a valid invitee.",
+  "evidence": [
+    {
+      "url": "https://intercom.help/pionex/en/articles/14697724-pionex-affiliate-program-v3",
+      "title": "Pionex Affiliate Program v3 | Pionex Help Center (September 15, 2026; rules effective July 31, 2025)",
+      "accessed_at": "2026-11-30T05:48:00Z",
+      "excerpt": "'All inviters receive a fixed spot commission rate of 20% and futures commission rate of 15%.' Valid user: 'register and deposit 100 USDT or more'; 365-day commission window for non-KOL inviters; VIP2+ reduction; invitation link/code; look-alike accounts/websites and self-referral prohibited. No mention of the Pionex Card."
+    },
+    {
+      "url": "https://intercom.help/pionex/en/articles/14717737-pionex-rebate-program-faq",
+      "title": "Pionex Rebate Program FAQ | Pionex Help Center ('Updated today' on 2026-11-30)",
+      "accessed_at": "2026-11-30T05:45:00Z",
+      "excerpt": "'up to 20% rebate based on their trading fees'; max 10 referral codes; qualified referee deposit ≥ 100 USDT and first trade within 30 days; rebates paid hourly to Spot USDT; Partner Portal (partner.pionex.com) opens after KOL/partner approval. No mention of the Pionex Card."
+    }
+  ],
+  "verification": "verified",
+  "notes": "Trading revenue-share programme with published fixed rates; card activity is not commissionable, so a card comparison would only be monetised through invitees' trading fees. Partner (KOL) terms and the application form were not read. Decision for David: whether a trading-fee programme that does not cover the card is worth an application."
+}
