@@ -1,6 +1,6 @@
 {
-  "_note": "Discovery list maintained by agents/discovery-run.md. Never evidence. priority = cross_listing_count×2 + 3 (official publisher affiliate programme known) + 1 (referral programme known) + 1 (no-KYC-initial claim AND operator named) − 5 (operator undisclosed); validated/published = 0. Sponsored entries on directories count as one source, like any other. regions_hint = regions as a directory describes them (not the provider's statement); the research run replaces it with `regions` from the official eligibility page. Discovery 2026-11-09: cross_listing_count increments only for a new source domain, not a new page of a known directory. Discovery 2026-11-23: priority recomputed for every entry with the header formula (+3 only when affiliate_hint names a publisher programme; +1 for referral/ambassador); +2 region bonus not applied (every region in src/lib/regions.ts already has a published card). Discovery 2026-11-26: one X article (Gronko_mania, 50 cards) counted as one source like any directory; 10 new entries, 42 existing entries cross-listed.",
-  "updated": "2026-11-27",
+  "_note": "Discovery list maintained by agents/discovery-run.md. Never evidence. priority = cross_listing_count×2 + 3 (official publisher affiliate programme known) + 1 (referral programme known) + 1 (no-KYC-initial claim AND operator named) − 5 (operator undisclosed); validated/published = 0. Sponsored entries on directories count as one source, like any other. regions_hint = regions as a directory describes them (not the provider's statement); the research run replaces it with `regions` from the official eligibility page. Discovery 2026-11-09: cross_listing_count increments only for a new source domain, not a new page of a known directory. Discovery 2026-11-23: priority recomputed for every entry with the header formula (+3 only when affiliate_hint names a publisher programme; +1 for referral/ambassador); +2 region bonus not applied (every region in src/lib/regions.ts already has a published card). Discovery 2026-11-26: one X article (Gronko_mania, 50 cards) counted as one source like any directory; 10 new entries, 42 existing entries cross-listed. Discovery 2026-11-30: MX/AR/VN rotation; a provider's own blog listing its own card is not a cross-listing; priority recomputed for touched entries only (three blocked entries zeroed by research runs — agora, bitpay, 1inch — left as set).",
+  "updated": "2026-11-30",
   "entries": [
     {
       "provider": "Wirex",
@@ -15,22 +15,27 @@
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "defillama.com/crypto-cards/philippines 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "bleap.finance/blog/best-crypto-cards-in-mexico 2026-11-30 (provider blog, 2026-03-17; ranks its own card #1)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
-      "cross_listing_count": 8,
+      "cross_listing_count": 9,
       "no_kyc_claim": false,
       "operator_named": true,
       "affiliate_hint": "referral only",
       "status": "validated",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
         "global",
         "ZA (directory)",
         "PH (directory)",
-        "NG (directory)"
-      ]
+        "NG (directory)",
+        "MX (directory)",
+        "AR (directory)"
+      ],
+      "discovery_note": "2026-11-30: 'Wirex One Card' listed as a separate product by cryptocardhub and defillama (see wirex-one-card)."
     },
     {
       "provider": "Laso",
@@ -40,7 +45,8 @@
         "cardpilled 2026-09-23",
         "cryptoslate 2026-10-22",
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 2,
       "no_kyc_claim": true,
@@ -48,11 +54,12 @@
       "affiliate_hint": "unknown",
       "status": "blocked",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 5,
       "blocked_reason": "Blocked 2026-10-29: official pages read (laso.finance/fees, /for-llms, /international/nr, docs.laso.finance guides). Fee page and FAQ are client-rendered (no text); docs state non-reloadable USD cards $100–$1,000, 3.8% fee, 6-month expiry, balance forfeited to an unnamed \"card issuer\". Issuer, legal entity, network and countries undisclosed; no reloadable card product. Fails inclusion rule.",
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -125,20 +132,22 @@
         "defillama.com/crypto-cards/united-states 2026-11-09",
         "cryptoslate.com/crypto-cards/usa-crypto-cards 2026-11-09",
         "fasset.com/blog/best-crypto-cards-in-uae 2026-11-16",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "bleap.finance/blog/best-crypto-cards-in-mexico 2026-11-30 (provider blog, 2026-03-17; ranks its own card #1)"
       ],
-      "cross_listing_count": 7,
+      "cross_listing_count": 8,
       "no_kyc_claim": false,
       "operator_named": true,
       "affiliate_hint": "publisher programme",
       "status": "validated",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "affiliate_hint_note": "Impact (sjv.io) tracking link seen on crypto.news 2026-11-02; unverified",
       "regions_hint": [
         "US",
-        "UAE (directory)"
+        "UAE (directory)",
+        "MX (directory)"
       ]
     },
     {
@@ -148,16 +157,21 @@
       "seen_in": [
         "brief 2026-10-26",
         "spendnode.io/crypto-cards (for-europeans, no-kyc) 2026-11-02",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
-      "cross_listing_count": 3,
+      "cross_listing_count": 5,
       "no_kyc_claim": false,
       "operator_named": true,
       "affiliate_hint": "unknown",
       "status": "validated",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-26",
-      "priority": 0
+      "last_seen": "2026-11-30",
+      "priority": 0,
+      "regions_hint": [
+        "AR (directory)"
+      ]
     },
     {
       "provider": "ether.fi",
@@ -175,7 +189,12 @@
         "cryptocardhub.com/blog/best-crypto-cards-in-brazil-2026 2026-11-23",
         "defillama.com/crypto-cards/philippines 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/blog/best-crypto-cards-in-mexico-2026 2026-11-30 (editorial review 2026-08-10)",
+        "kkinvesting.io/vi/posts/best-crypto-cards-vietnam 2026-11-30 (published 2026-10-28; site-wide affiliate disclosure)",
+        "kkinvesting.io/es/posts/mejores-tarjetas-crypto-argentina 2026-11-30 (serves the Spain article; affiliate disclosure, ref= links)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
       "cross_listing_count": 9,
       "no_kyc_claim": false,
@@ -183,7 +202,7 @@
       "affiliate_hint": "publisher programme",
       "status": "validated",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "affiliate_hint_note": "Official affiliate programme at ether.fi/affiliates (pays on card activation + $100 spend), read 2026-11-02",
       "regions_hint": [
@@ -192,7 +211,10 @@
         "CA (directory)",
         "BR (directory)",
         "PH (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "MX (directory)",
+        "ES (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -208,7 +230,10 @@
         "thisdaylive.com/2026/05/17/best-crypto-cards-available-in-nigeria-in-2026 2026-11-23",
         "defillama.com/crypto-cards/philippines 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/blog/best-crypto-cards-in-mexico-2026 2026-11-30 (editorial review 2026-08-10)",
+        "kkinvesting.io/vi/posts/best-crypto-cards-vietnam 2026-11-30 (published 2026-10-28; site-wide affiliate disclosure)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 8,
       "no_kyc_claim": false,
@@ -216,14 +241,17 @@
       "affiliate_hint": "referral only",
       "status": "validated",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "affiliate_hint_note": "Site menu lists an 'Affiliate Program' and a 'Payment Partnership Program'; Europe help section has 'How to use a referral code'. Not read 2026-11-03. referral link seen on kkinvesting.io 2026-11-16",
       "regions_hint": [
         "CA (directory)",
         "ZA (directory)",
         "NG (directory)",
-        "PH (directory)"
+        "PH (directory)",
+        "MX (directory)",
+        "VN (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -236,7 +264,9 @@
         "cryptocardhub.com/blog/best-crypto-cards-in-the-united-arab-emirates-2026 2026-11-16",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/blog/best-crypto-cards-in-mexico-2026 2026-11-30 (editorial review 2026-08-10)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 5,
       "no_kyc_claim": false,
@@ -244,12 +274,14 @@
       "affiliate_hint": "referral only ($20/$10 in-app)",
       "status": "validated",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
         "UAE (directory)",
         "ZA (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "MX (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -386,7 +418,8 @@
       "seen_in": [
         "brief 2026-10-26",
         "spendnode.io/crypto-cards (for-europeans, no-kyc) 2026-11-02",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "bleap.finance/blog/best-crypto-cards-in-mexico 2026-11-30 (provider blog, 2026-03-17; ranks its own card #1)"
       ],
       "cross_listing_count": 3,
       "no_kyc_claim": false,
@@ -394,10 +427,14 @@
       "affiliate_hint": "ambassador programme page exists (unread) + in-app referral",
       "status": "validated",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "affiliate_hint_note": "bleap.finance/about/ambassador-program surfaced by search 2026-11-05 but returned a client error to the fetcher; help-centre Referrals Program documented (amounts in-app only). Record data/affiliate/bleap-ambassador.json.",
-      "needs_browser_read": true
+      "needs_browser_read": true,
+      "regions_hint": [
+        "MX (directory)"
+      ],
+      "discovery_note": "2026-11-30: Bleap's own Mexico blog (2026-03-17) says Mexico is 'expanding' in 2026, early-access sign-up only, SPEI/CLABE — provider statement, read on a blog, not on the eligibility page. Own-blog listing not counted as a cross-listing."
     },
     {
       "provider": "Oobit",
@@ -408,7 +445,8 @@
         "crypto.news/best-crypto-cards 2026-11-02",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 4,
       "no_kyc_claim": false,
@@ -416,14 +454,15 @@
       "affiliate_hint": "personal referral only (in-app code); no publisher programme found 2026-11-06",
       "status": "validated",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "record": "data/cards/oobit-crypto-card.json",
       "needs_browser_read": true,
       "validation_note": "Validated 2026-11-06 from 7 official pages; fee page, Terms of Use, Referral Terms and support country article unreadable to the fetcher (needs browser read).",
       "regions_hint": [
         "ZA (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -470,7 +509,8 @@
         "cryptocardhub.com/cards/singapore 2026-11-09",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 6,
       "no_kyc_claim": false,
@@ -478,13 +518,14 @@
       "affiliate_hint": "referral only",
       "status": "validated",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "affiliate_hint_note": "Official Rewards Addendum (2026-09-26) + help centre: personal referral programme only (0.25–1% of referred spend in XPL, $300 Platinum upgrade bonus in spend credit); no publisher programme found 2026-11-03. Record data/affiliate/plasma-one-referral.json.",
       "regions_hint": [
         "US",
         "ZA (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -495,7 +536,8 @@
         "cryptocards.so 2026-10-28 (sponsored list)",
         "cryptocardhub.com/cards/singapore 2026-11-09",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
-        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23"
+        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 2,
       "no_kyc_claim": false,
@@ -503,13 +545,14 @@
       "affiliate_hint": "unknown",
       "status": "blocked",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 4,
       "needs_browser_read": true,
       "blocked_reason": "Blocked 2026-11-12: bitmart.com returns a client error to the fetcher for the product page, the 'BitMart Card Fees and Limits' article (39825138622619), the Terms and Conditions (39454573575195), the VIP/cashback article (44876034128411) and the academy page; only the 'BitMart Card User Guide' (39936364508059) was readable — Visa, USD, USDT-funded, virtual + physical, KYC Lv.2, 'zero issuance fee (virtual)' and 'zero annual fee' flagged as promotional, ATM 'withdrawal fees may apply', restricted countries unnamed, 'functions like a credit card' vs 'debit card'. Fee schedule, T&Cs and country list unobtainable → retry with a browser session. BitMart runs an official affiliate programme (affiliate.bitmart.com), not read.",
       "regions_hint": [
         "ZA (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -521,23 +564,25 @@
         "dailycoin.com/best-5-crypto-cards-in-latin-america 2026-11-09",
         "fasset.com/blog/best-crypto-cards-in-uae 2026-11-16",
         "finder.com.au/cryptocurrency/debit-cards 2026-11-16 (affiliate 'Go to site' links)",
-        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23"
+        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
+        "bleap.finance/blog/best-crypto-cards-in-mexico 2026-11-30 (provider blog, 2026-03-17; ranks its own card #1)"
       ],
-      "cross_listing_count": 4,
+      "cross_listing_count": 5,
       "no_kyc_claim": false,
       "operator_named": null,
       "affiliate_hint": "unknown",
       "status": "rejected",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "discovery_note": "Still listed by DailyCoin; Binance announced the end of its card programmes in 2023 — check whether any Binance Card is open before research",
       "rejected_reason": "Rejected 2026-11-13: official Binance post (binance.com/en/feed/post/1439877) announces the cessation of card services in the EEA — all Binance Visa Debit Cards issued under the EEA programme unusable after 20 December 2023 00:00 UTC, replacement orders closed 6 December 2023. The only other binance.com page found (square/post/583697) is an undated educational article listing 31 European countries for a card that no longer exists. No open Binance Card programme found on binance.com by search (standard). Re-open only if an official page announces a new card.",
-      "note": "2026-11-13: product closed (see rejected_reason); still listed by DailyCoin and cryptocards.so — directory staleness.",
+      "note": "2026-11-13: product closed (see rejected_reason); still listed by DailyCoin and cryptocards.so — directory staleness. 2026-11-30: bleap.finance blog (2026-03-17) claims a Binance Card launched in Mexico 'through its Global Card Program in early 2026' (SPEI deposits) — a competitor blog, not evidence; reopen only on an official binance.com page.",
       "regions_hint": [
         "UAE (directory)",
         "AU (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "MX (directory)"
       ]
     },
     {
@@ -550,7 +595,9 @@
         "cryptocardhub.com/cards/singapore 2026-11-09",
         "defillama.com/crypto-cards/philippines 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
       "cross_listing_count": 4,
       "no_kyc_claim": false,
@@ -558,12 +605,13 @@
       "affiliate_hint": "unknown",
       "status": "blocked",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 8,
       "regions_hint": [
         "global",
         "PH (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "AR (directory)"
       ],
       "blocked_reason": "Blocked 2026-11-09: docs.solayer.org Emerald Card fee, FAQ and overview pages read. Card issuer not named ('the card provider'); application 'currently required' to be a Community Sale participant or airdrop recipient — public access 'Coming Soon' (fee page), no date; no supported-country list (only a 20-US-state + ~95-country restricted list); card type, custody and limits not stated. Fees readable (activation $10 / free for Community Sale, top-up 1%, $0.15 per USD transaction, $0.10 + 1.5% non-USD). Fails documentation rule (issuer undisclosed, product status unclear). Re-check when public applications open.",
       "discovery_note": "Third-party hint (X article 2026-11-21, not evidence): stablecoin-funded spending on Solana, multi-network deposits."
@@ -597,7 +645,9 @@
         "defillama.com/crypto-cards/united-states 2026-11-09",
         "cryptocardhub.com/cards/singapore 2026-11-09",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
       "cross_listing_count": 4,
       "no_kyc_claim": false,
@@ -605,11 +655,12 @@
       "affiliate_hint": "none found 2026-11-09 (Rewards Terms: no referral programme; no publisher programme page)",
       "status": "validated",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
         "global",
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ],
       "record": "data/cards/avalanche-card.json",
       "needs_browser_read": true,
@@ -625,7 +676,8 @@
       "slug": "xapo-bank-card",
       "seen_in": [
         "cryptocards.so 2026-10-28 (sponsored list)",
-        "cryptocardhub.com/cards/singapore 2026-11-09"
+        "cryptocardhub.com/cards/singapore 2026-11-09",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 2,
       "no_kyc_claim": false,
@@ -633,14 +685,17 @@
       "affiliate_hint": "member referral programme only ($500 in BTC each) — data/affiliate/xapo-bank-referral.json",
       "status": "validated",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "record": "data/cards/xapo-bank-card.json",
       "regions": [
         "international — 28 excluded countries incl. US; no positive list"
       ],
       "validation_note": "Validated 2026-11-10 from legal.xapobank.com/fees (2026-06-25), Company & Membership FAQ, membership-benefits page (approved 28.10.2026), card blog 2025-06-25, support article 2025-05-07, referral page. Cashback contradictory (2% vs up to 1% in BTC, allowance formula unpublished); cashback FAQ URL redirects to the help hub — browser read advisable.",
-      "needs_browser_read": true
+      "needs_browser_read": true,
+      "regions_hint": [
+        "AR (directory)"
+      ]
     },
     {
       "provider": "ZEN.COM",
@@ -713,7 +768,8 @@
         "fasset.com/blog/best-crypto-cards-in-uae 2026-11-16",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 5,
       "no_kyc_claim": false,
@@ -721,14 +777,15 @@
       "affiliate_hint": "unknown",
       "status": "blocked",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 10,
       "needs_browser_read": true,
       "blocked_reason": "Blocked 2026-11-06: operator Hardline Holding Limited (Kazakhstan, AIFC FinTech Lab AFSA-G-LA-2024-0011) and card services 'in collaboration with Signify Holdings Inc' per Terms of Use v3.0.0 (2026-07-01); card issuer bank unnamed; no card fee schedule readable (homepage gives no figures; help-centre Card Overview / Cashback Program / EUR limits / Cash Withdrawal and promo.kolo.xyz/bitcoin-cashback not reachable by the fetcher); only a restricted-country list (USD card 454905 / EUR card 442601, EUR card without ATM). Retry with a browser session; David to decide whether a Kazakhstan-licensed operator is in scope for the EEA catalogue.",
       "regions_hint": [
         "UAE (directory)",
         "ZA (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "AR (directory)"
       ],
       "discovery_note": "Third-party hint (X article 2026-11-21, not evidence): BTC cashback promotions up to 5% for eligible new users (thresholds, caps), regular 1% spending fee."
     },
@@ -820,21 +877,26 @@
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "defillama.com/crypto-cards/philippines 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "kkinvesting.io/es/posts/mejores-tarjetas-crypto-argentina 2026-11-30 (serves the Spain article; affiliate disclosure, ref= links)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
-      "cross_listing_count": 4,
+      "cross_listing_count": 5,
       "no_kyc_claim": false,
       "operator_named": true,
       "affiliate_hint": "unknown",
       "status": "blocked",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-26",
-      "priority": 8,
+      "last_seen": "2026-11-30",
+      "priority": 10,
       "regions_hint": [
         "global",
         "ZA (directory)",
         "PH (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "ES (directory)",
+        "AR (directory)"
       ],
       "needs_browser_read": true,
       "blocked_reason": "Blocked 2026-11-09: the only official documents found (Terms of Service — Avici Card, last updated 2024-12-04, and Avici Card Terms USA) are hosted on aviciii.notion.site, which is client-rendered and returns only the Notion shell to the fetcher; avici.money has no indexed product, fee or terms page. Issuer, entity, fees and countries not obtainable this run. Retry with a browser session.",
@@ -898,18 +960,20 @@
         "brief 2026-10-26",
         "spendnode.io/crypto-cards (for-europeans, no-kyc) 2026-11-02",
         "coingape.com/crypto-cards/best 2026-11-02",
-        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23"
+        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
-      "cross_listing_count": 4,
+      "cross_listing_count": 5,
       "no_kyc_claim": false,
       "operator_named": true,
       "affiliate_hint": "none seen",
       "status": "published",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
-        "NG (directory)"
+        "NG (directory)",
+        "AR (directory)"
       ],
       "discovery_note": "Discovery 2026-11-23: cryptocards.so Nigeria page states the Gnosis Pay consumer card 'closes on December 20, 2026' (notice dated 2026-09-21 per the page); WebSearch shows The Defiant, Crypto Briefing, crypto.news and spendnode reporting the same shutdown and a legacy-card data breach. NOT verified on gnosispay.com — second-read/research run must read the official notice before changing record_status of the PUBLISHED card."
     },
@@ -929,22 +993,26 @@
         "hellosafe.ca/en/investing/crypto/crypto-cards 2026-11-16 (page last modified 2023-07)",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "bleap.finance/blog/best-crypto-cards-in-mexico 2026-11-30 (provider blog, 2026-03-17; ranks its own card #1)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
-      "cross_listing_count": 11,
+      "cross_listing_count": 12,
       "no_kyc_claim": false,
       "operator_named": true,
       "affiliate_hint": "publisher programme",
       "status": "validated",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
         "UAE (directory)",
         "AU (directory)",
         "CA (directory)",
         "ZA (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "MX (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -957,16 +1025,21 @@
         "spendnode.io/crypto-cards (for-europeans, no-kyc) 2026-11-02",
         "coingape.com/crypto-cards/best 2026-11-02",
         "crypto.news/best-crypto-cards 2026-11-02",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
-      "cross_listing_count": 6,
+      "cross_listing_count": 8,
       "no_kyc_claim": false,
       "operator_named": true,
       "affiliate_hint": "publisher programme",
       "status": "validated",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-26",
-      "priority": 0
+      "last_seen": "2026-11-30",
+      "priority": 0,
+      "regions_hint": [
+        "AR (directory)"
+      ]
     },
     {
       "provider": "Bybit EU",
@@ -981,21 +1054,29 @@
         "kkinvesting.io/en/posts/best-crypto-cards-canada 2026-11-16 (referral links)",
         "thisdaylive.com/2026/05/17/best-crypto-cards-available-in-nigeria-in-2026 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "kkinvesting.io/vi/posts/best-crypto-cards-vietnam 2026-11-30 (published 2026-10-28; site-wide affiliate disclosure)",
+        "bleap.finance/blog/best-crypto-cards-in-mexico 2026-11-30 (provider blog, 2026-03-17; ranks its own card #1)",
+        "kkinvesting.io/es/posts/mejores-tarjetas-crypto-argentina 2026-11-30 (serves the Spain article; affiliate disclosure, ref= links)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
-      "cross_listing_count": 9,
+      "cross_listing_count": 12,
       "no_kyc_claim": false,
       "operator_named": true,
       "affiliate_hint": "publisher programme",
       "status": "validated",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
         "LATAM",
         "AU (directory)",
         "CA (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "MX (directory)",
+        "ES (directory)",
+        "AR (directory)"
       ],
       "discovery_note": "DailyCoin lists a LATAM programme (AR, BR, MX, PE); distinct from the EEA card"
     },
@@ -1011,7 +1092,10 @@
         "kkinvesting.io/en/posts/best-crypto-cards-canada 2026-11-16 (referral links)",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "kkinvesting.io/vi/posts/best-crypto-cards-vietnam 2026-11-30 (published 2026-10-28; site-wide affiliate disclosure)",
+        "kkinvesting.io/es/posts/mejores-tarjetas-crypto-argentina 2026-11-30 (serves the Spain article; affiliate disclosure, ref= links)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 8,
       "no_kyc_claim": false,
@@ -1019,13 +1103,15 @@
       "affiliate_hint": "referral only",
       "status": "validated",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
         "global",
         "CA (directory)",
         "ZA (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "ES (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -1040,22 +1126,28 @@
         "kkinvesting.io/en/posts/best-crypto-cards-canada 2026-11-16 (referral links)",
         "defillama.com/crypto-cards/philippines 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "kkinvesting.io/vi/posts/best-crypto-cards-vietnam 2026-11-30 (published 2026-10-28; site-wide affiliate disclosure)",
+        "kkinvesting.io/es/posts/mejores-tarjetas-crypto-argentina 2026-11-30 (serves the Spain article; affiliate disclosure, ref= links)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
-      "cross_listing_count": 8,
+      "cross_listing_count": 9,
       "no_kyc_claim": false,
       "operator_named": true,
       "affiliate_hint": "publisher programme",
       "status": "validated",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
         "UAE (directory)",
         "IN (directory)",
         "CA (directory)",
         "PH (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "ES (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -1068,7 +1160,8 @@
         "cryptoslate.com/crypto-cards/usa-crypto-cards 2026-11-09",
         "cryptocardhub.com/cards/singapore 2026-11-09",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
-        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23"
+        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 4,
       "no_kyc_claim": true,
@@ -1076,12 +1169,13 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 3,
       "regions_hint": [
         "global",
         "ZA (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "AR (directory)"
       ],
       "needs_browser_read": true,
       "note": "2026-11-11: official site not returned by web search; fetcher cannot reach it (provenance). See data/research-list.json no_kyc_track. | 2026-11-20: retried — web search still returns only directories (cryptocards.so, cryptoslate, cryptocardhub), Product Hunt/press; no official domain indexed; fetcher cannot reach the operator's pages."
@@ -1094,7 +1188,8 @@
         "cardpilled 2026-09-23",
         "cryptoslate 2026-10-22",
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 4,
       "no_kyc_claim": true,
@@ -1102,11 +1197,14 @@
       "affiliate_hint": "referral programme (deposit-fee share 5-40%, USDT) — data/affiliate/solcard-referral.json",
       "status": "validated",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "record": "data/cards/solcard.json",
       "validation_note": "Validated 2026-11-10 (no-KYC track) from solcard.cc fees/terms/referral pages.",
-      "discovery_note": "Third-party hint (X article 2026-11-21, not evidence): standard virtual card $10 issuance and 5% top-up fee (no research-list entry exists for solcard — the second read should check the official fee schedule)."
+      "discovery_note": "Third-party hint (X article 2026-11-21, not evidence): standard virtual card $10 issuance and 5% top-up fee (no research-list entry exists for solcard — the second read should check the official fee schedule).",
+      "regions_hint": [
+        "AR (directory)"
+      ]
     },
     {
       "provider": "Bing",
@@ -1116,7 +1214,8 @@
         "cardpilled 2026-09-23",
         "cryptoslate 2026-10-22",
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 3,
       "no_kyc_claim": true,
@@ -1124,12 +1223,13 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 1,
       "needs_browser_read": true,
       "note": "2026-11-12: official site (bingcard.com) not returned by web search; only a Google Sites privacy policy (operator \"GINBE LTD UK\", no fees) is indexed — fetcher cannot reach the product pages (provenance). See data/research-list.json no_kyc_track.",
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -1159,7 +1259,8 @@
         "cardpilled 2026-09-23",
         "cryptoslate 2026-10-22",
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 2,
       "no_kyc_claim": true,
@@ -1167,12 +1268,13 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": -1,
       "needs_browser_read": true,
       "note": "2026-11-11: official site not returned by web search; fetcher cannot reach it (provenance). See data/research-list.json no_kyc_track. | 2026-11-19: retried (WebSearch \"Trocador prepaid cards virtual card fees trocador.app\"): only directories (cryptocardhub, cryptocards.so, bitcoin.com) and a Substack; trocador.app not returned — fetcher cannot reach it. Browser session needed.",
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -1227,7 +1329,8 @@
         "cardpilled 2026-09-23",
         "cryptoslate 2026-10-22",
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 2,
       "no_kyc_claim": true,
@@ -1235,7 +1338,7 @@
       "affiliate_hint": "official affiliate page (home.kripicard.com/affiliate) — commission not published; referral 'Custom Fees' and ambassador pages exist",
       "status": "validated",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "needs_browser_read": false,
       "note": "2026-11-16 (research run): validated from home.kripicard.com (fees, terms 13 Jun 2026, FAQ, no-KYC pages, affiliate). $5/card, 4% + $1 per load, $0 monthly, 0% FX; $25k/day, $150k/month; operator Uweb3 Management BR (Brazil); issuer not disclosed. Email-only entry tier stated without thresholds → KYC 'unknown' (decision for David). Eligibility unknown.",
@@ -1244,7 +1347,8 @@
         "Global — no country list published; sanctions denial; USD billing"
       ],
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -1294,7 +1398,8 @@
         "cardpilled 2026-09-23",
         "cryptoslate 2026-10-22",
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 2,
       "no_kyc_claim": true,
@@ -1302,12 +1407,13 @@
       "affiliate_hint": "unknown",
       "status": "blocked",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": -1,
       "blocked_reason": "Blocked 2026-11-13 (no-KYC track, re-assessment under the 2026-11-09 rule): kardpay.gitbook.io/kardpay/about-kardpay/terms-and-conditions still returns \"does not exist\"; the Manage Cards page states only a 4% top-up fee (USDC wallet), $15 minimum top-up, virtual cards, limits shown in-app without figures, and no identity-verification stage, threshold or limit values. Fails inclusion rule (1): verification stage/limits not stated on official pages. Re-open if Kardpay publishes terms or a fee/verification page.",
       "note": "2026-11-13: re-assessed, blocked (see blocked_reason).",
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -1392,20 +1498,22 @@
         "coingape.com/crypto-cards/best 2026-11-02",
         "cryptocardhub.com/cards/singapore 2026-11-09",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
-        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23"
+        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 3,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "blocked",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 6,
       "needs_browser_read": true,
       "blocked_reason": "Blocked 2026-11-12: zypto.com and help.zypto.com return a client error to the fetcher for every page tried (Premium Physical & Virtual Cards FAQ 9630445, /personal/crypto-cards/, blog posts). Nothing readable → fees, issuer, countries and KYC unobtainable. Official referral programme pages exist (zypto.com/blog/zypto-app/zypto-referral-program/, Rewards Hub) — unread. Retry with a browser session.",
       "regions_hint": [
         "ZA (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -1435,18 +1543,21 @@
       "seen_in": [
         "spendnode.io/crypto-cards (for-europeans, no-kyc) 2026-11-02",
         "defillama.com/crypto-cards/philippines 2026-11-23",
-        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23"
+        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
+        "kkinvesting.io/vi/posts/best-crypto-cards-vietnam 2026-11-30 (published 2026-10-28; site-wide affiliate disclosure)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
-      "cross_listing_count": 3,
+      "cross_listing_count": 4,
       "no_kyc_claim": false,
       "affiliate_hint": "publisher affiliate (trading commissions; card not mentioned)",
       "status": "validated",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
         "PH (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "AR (directory)"
       ],
       "needs_browser_read": true,
       "regions": [
@@ -1524,14 +1635,16 @@
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "cryptocardhub.com/blog/best-crypto-cards-in-brazil-2026 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "kkinvesting.io/es/posts/mejores-tarjetas-crypto-argentina 2026-11-30 (serves the Spain article; affiliate disclosure, ref= links)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 6,
       "no_kyc_claim": false,
       "affiliate_hint": "Ambassador Program (help centre 2026-06-14: 20–50% direct, 10% indirect commissions on card purchase/spend) → data/affiliate/tria-ambassador.json",
       "status": "validated",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "record": "data/cards/tria-card.json",
       "needs_browser_read": true,
@@ -1547,7 +1660,9 @@
         "CA (directory)",
         "ZA (directory)",
         "BR (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "ES (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -1556,17 +1671,21 @@
       "slug": "rizon-card",
       "seen_in": [
         "spendnode.io/crypto-cards (for-europeans, no-kyc) 2026-11-02",
-        "cryptocardhub.com/cards/singapore 2026-11-09"
+        "cryptocardhub.com/cards/singapore 2026-11-09",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 2,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-11-30",
       "priority": 4,
       "needs_browser_read": true,
-      "note": "2026-11-18: research attempt — web search returns only directories (cryptocards.so, coininterestrate, opencryptocards), reviews (bitdegree, medium, G2), press (appdevelopermagazine), partner pages (rain.xyz case study 'Rizon taps Rain to launch stablecoin-backed cards', partners.circle.com) and an App Store listing; no official Rizon domain surfaced, so the fetcher cannot reach the operator's pages (provenance). Not blocked: identify the official site (operator, issuer via Rain, fees, countries, KYC, terms) in a browser session. | 2026-11-19: skipped by the research run (needs_browser_read set 2026-11-18; no new search)."
+      "note": "2026-11-18: research attempt — web search returns only directories (cryptocards.so, coininterestrate, opencryptocards), reviews (bitdegree, medium, G2), press (appdevelopermagazine), partner pages (rain.xyz case study 'Rizon taps Rain to launch stablecoin-backed cards', partners.circle.com) and an App Store listing; no official Rizon domain surfaced, so the fetcher cannot reach the operator's pages (provenance). Not blocked: identify the official site (operator, issuer via Rain, fees, countries, KYC, terms) in a browser session. | 2026-11-19: skipped by the research run (needs_browser_read set 2026-11-18; no new search).",
+      "regions_hint": [
+        "AR (directory)"
+      ]
     },
     {
       "provider": "1inch",
@@ -1603,14 +1722,16 @@
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "cryptocardhub.com/blog/best-crypto-cards-in-brazil-2026 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/blog/best-crypto-cards-in-mexico-2026 2026-11-30 (editorial review 2026-08-10)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 5,
       "no_kyc_claim": false,
       "affiliate_hint": "none found 2026-11-06 (AppsFlyer install link only)",
       "status": "validated",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "operator_named": true,
       "record": "data/cards/xplace-card.json",
@@ -1620,7 +1741,9 @@
         "UAE (directory)",
         "ZA (directory)",
         "BR (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "MX (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -1633,20 +1756,23 @@
         "cryptocardhub.com/cards/singapore 2026-11-09",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "defillama.com/crypto-cards/philippines 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
       "cross_listing_count": 4,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "blocked",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 8,
       "operator_named": true,
       "regions_hint": [
         "global",
         "ZA (directory)",
-        "PH (directory)"
+        "PH (directory)",
+        "AR (directory)"
       ],
       "needs_browser_read": true,
       "blocked_reason": "Blocked 2026-11-10: the only official pages are docs.hyperbeat.org (GitBook) — the Hyperbeat Pay page is a product overview (virtual/physical Visa card, Direct Pay or Credit mode, spend USDC/USDT or borrow against the portfolio) with no fee schedule, no terms, no issuer, no KYC statement and no country list; the docs index (llms.txt) has no fees/terms/eligibility page; the legal page could not be fetched (provenance). Ordering runs in app.hyperbeat.org/pay (client-rendered). Retry with a browser session; fees may live only in the app.",
@@ -1680,16 +1806,20 @@
       "slug": "pionex-card",
       "seen_in": [
         "spendnode.io/crypto-cards (for-europeans, no-kyc) 2026-11-02",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "kkinvesting.io/es/posts/mejores-tarjetas-crypto-argentina 2026-11-30 (serves the Spain article; affiliate disclosure, ref= links)"
       ],
-      "cross_listing_count": 2,
+      "cross_listing_count": 3,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-26",
-      "priority": 4,
-      "discovery_note": "Third-party hint (X article 2026-11-21, not evidence): up to 1% Visa cashback, 5% APY advertised on eligible USDT in the Visa Card Account, 1% Visa transaction fee."
+      "last_seen": "2026-11-30",
+      "priority": 6,
+      "discovery_note": "Third-party hint (X article 2026-11-21, not evidence): up to 1% Visa cashback, 5% APY advertised on eligible USDT in the Visa Card Account, 1% Visa transaction fee.",
+      "regions_hint": [
+        "ES (directory)"
+      ]
     },
     {
       "provider": "Payy",
@@ -1701,20 +1831,24 @@
         "cryptocardhub.com/blog/best-crypto-cards-in-the-united-arab-emirates-2026 2026-11-16",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "cryptocardhub.com/blog/best-crypto-cards-in-brazil-2026 2026-11-23",
-        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23"
+        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
+        "cryptocardhub.com/blog/best-crypto-cards-in-mexico-2026 2026-11-30 (editorial review 2026-08-10)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 3,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 6,
       "regions_hint": [
         "UAE (directory)",
         "ZA (directory)",
         "BR (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "MX (directory)",
+        "AR (directory)"
       ],
       "needs_browser_read": true,
       "note": "2026-11-18: research attempt — web search ('Payy card crypto official site fees', 'payy.link card', 'site:payy.link') returns only directories (cryptocards.so, cryptocardhub, spendnode, polymart), App Store listings (Payy Wallet, Polybase) and a Bankless article; no official Payy domain or fee/terms page surfaced, so the fetcher cannot reach the operator's pages (provenance). Not blocked: locate the official site and read fees, eligibility, KYC and terms in a browser session. | 2026-11-19: skipped by the research run (needs_browser_read set 2026-11-18; no new search)."
@@ -1742,19 +1876,22 @@
         "spendnode.io/crypto-cards (for-europeans, no-kyc) 2026-11-02",
         "defillama.com/crypto-cards/united-states 2026-11-09",
         "defillama.com/crypto-cards/philippines 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
-      "cross_listing_count": 3,
+      "cross_listing_count": 4,
       "no_kyc_claim": false,
       "affiliate_hint": "referral (ambassador programme, in-app code)",
       "status": "validated",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "operator_named": true,
       "regions_hint": [
         "global",
-        "PH (directory)"
+        "PH (directory)",
+        "AR (directory)"
       ],
       "record": "data/cards/tuyo-card.json",
       "regions": [
@@ -1772,20 +1909,26 @@
         "spendnode.io/crypto-cards (for-europeans, no-kyc) 2026-11-02",
         "defillama.com/crypto-cards/united-states 2026-11-09",
         "defillama.com/crypto-cards/philippines 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "kkinvesting.io/vi/posts/best-crypto-cards-vietnam 2026-11-30 (published 2026-10-28; site-wide affiliate disclosure)",
+        "kkinvesting.io/es/posts/mejores-tarjetas-crypto-argentina 2026-11-30 (serves the Spain article; affiliate disclosure, ref= links)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
-      "cross_listing_count": 3,
+      "cross_listing_count": 4,
       "no_kyc_claim": false,
       "affiliate_hint": "personal referral only ($10 per qualified referral); Jupiter Global Ambassador codes exist, programme not described",
       "status": "validated",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "operator_named": true,
-      "discovery_note": "Directory says issuer is Rain or DCS by country, KYC via Sumsub",
+      "discovery_note": "Directory says issuer is Rain or DCS by country, KYC via Sumsub 2026-11-30: kkinvesting VN says Vietnamese residents get DCS-issued cards (Vietnam in the supported list).",
       "priority": 0,
       "regions_hint": [
         "global",
-        "PH (directory)"
+        "PH (directory)",
+        "VN (directory)",
+        "ES (directory)",
+        "AR (directory)"
       ],
       "record": "data/cards/jupiter-global-card.json",
       "regions": [
@@ -1913,20 +2056,23 @@
         "cryptocardhub.com/cards/singapore 2026-11-09",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "defillama.com/crypto-cards/philippines 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
       "cross_listing_count": 3,
       "no_kyc_claim": false,
       "affiliate_hint": "personal referral only (10 USDC, lifetime cap 100 USDC, paid advertising prohibited)",
       "status": "validated",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "operator_named": true,
       "regions_hint": [
         "global",
         "ZA (directory)",
-        "PH (directory)"
+        "PH (directory)",
+        "AR (directory)"
       ],
       "discovery_note": "DeFiLlama lists issuer Third National, 47 countries by tier",
       "record": "data/cards/exa-card.json",
@@ -2018,18 +2164,20 @@
       "product": "VaultLeap Card",
       "slug": "vaultleap-card",
       "seen_in": [
-        "defillama.com/crypto-cards/united-states 2026-11-09"
+        "defillama.com/crypto-cards/united-states 2026-11-09",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "operator_named": true,
       "regions_hint": [
-        "global"
+        "global",
+        "AR (directory)"
       ],
       "discovery_note": "DeFiLlama lists issuer Lead Bank, 17 countries"
     },
@@ -2039,18 +2187,20 @@
       "slug": "ruvo-card",
       "seen_in": [
         "defillama.com/crypto-cards/united-states 2026-11-09",
-        "defillama.com/crypto-cards/philippines 2026-11-23"
+        "defillama.com/crypto-cards/philippines 2026-11-23",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
         "global",
-        "PH (directory)"
+        "PH (directory)",
+        "AR (directory)"
       ],
       "discovery_note": "DeFiLlama: 222 countries, issuer not named"
     },
@@ -2078,17 +2228,19 @@
       "product": "Lemon Card",
       "slug": "lemon-card",
       "seen_in": [
-        "dailycoin.com/best-5-crypto-cards-in-latin-america 2026-11-09"
+        "dailycoin.com/best-5-crypto-cards-in-latin-america 2026-11-09",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
-      "cross_listing_count": 1,
+      "cross_listing_count": 2,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "validated",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
-        "LATAM"
+        "LATAM",
+        "AR (directory)"
       ],
       "discovery_note": "Argentina, Brazil",
       "operator_named": true,
@@ -2104,17 +2256,19 @@
       "product": "Ripio Card",
       "slug": "ripio-card",
       "seen_in": [
-        "dailycoin.com/best-5-crypto-cards-in-latin-america 2026-11-09"
+        "dailycoin.com/best-5-crypto-cards-in-latin-america 2026-11-09",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
-      "cross_listing_count": 1,
+      "cross_listing_count": 2,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
-      "priority": 2,
+      "last_seen": "2026-11-30",
+      "priority": 4,
       "regions_hint": [
-        "LATAM"
+        "LATAM",
+        "AR (directory)"
       ]
     },
     {
@@ -2143,17 +2297,19 @@
       "slug": "aix-pay-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2161,15 +2317,19 @@
       "product": "Bit Store Card",
       "slug": "bit-store-card",
       "seen_in": [
-        "cryptocardhub.com/cards/singapore 2026-11-09"
+        "cryptocardhub.com/cards/singapore 2026-11-09",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
-      "priority": 2
+      "last_seen": "2026-11-30",
+      "priority": 2,
+      "regions_hint": [
+        "AR (directory)"
+      ]
     },
     {
       "provider": "CoinZoom",
@@ -2177,17 +2337,19 @@
       "slug": "coinzoom-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2211,17 +2373,19 @@
       "slug": "decaf-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2232,18 +2396,21 @@
         "cryptocardhub.com/cards/singapore 2026-11-09",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "defillama.com/crypto-cards/philippines 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
       "cross_listing_count": 3,
       "no_kyc_claim": false,
       "affiliate_hint": "referral (personal, $30 in AVAX; paid promotion prohibited — not a publisher programme)",
       "status": "validated",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
         "ZA (directory)",
-        "PH (directory)"
+        "PH (directory)",
+        "AR (directory)"
       ],
       "record": "data/cards/ethena-pay-spend-card.json",
       "regions": [
@@ -2304,17 +2471,19 @@
       "slug": "exworth-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2323,17 +2492,19 @@
       "slug": "fg-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2357,17 +2528,19 @@
       "slug": "kazepay-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2376,17 +2549,19 @@
       "slug": "kemycard",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2395,17 +2570,19 @@
       "slug": "keytom-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2429,17 +2606,19 @@
       "slug": "linkpay-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2464,17 +2643,19 @@
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
         "finder.com.au/cryptocurrency/debit-cards 2026-11-16 (affiliate 'Go to site' links)",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "kkinvesting.io/es/posts/mejores-tarjetas-crypto-argentina 2026-11-30 (serves the Spain article; affiliate disclosure, ref= links)"
       ],
-      "cross_listing_count": 3,
+      "cross_listing_count": 4,
       "no_kyc_claim": false,
       "affiliate_hint": "official OKX Affiliate Program (trading-fee rebate, default 30%; EEA article: hourly USDC settlement) — card not a paid action",
       "status": "validated",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
-        "AU (directory)"
+        "AU (directory)",
+        "ES (directory)"
       ],
       "operator_named": true,
       "record": "data/cards/okx-card.json",
@@ -2492,17 +2673,19 @@
       "slug": "oppi-wallet-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2511,17 +2694,19 @@
       "slug": "paywide-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2531,18 +2716,20 @@
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
         "dailytrust.com/best-crypto-cards-in-india-in-2026 2026-11-16",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 2,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "blocked",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 4,
       "regions_hint": [
         "IN (directory)",
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ],
       "needs_browser_read": true,
       "blocked_reason": "plasbit.com/card: Fees & Limits tables are rendered client-side (tabs) and empty for the fetcher; no separate official fee page indexed. Only official facts readable: USD/EUR cards, top-up min $10 with $0.5 fee, 53 excluded residence countries (incl. US, JP, BR, CN, HK, IL), entity PlasBit Sp z.o.o. / PlasBit Ltd (two names). plasbit.com/affiliate is a card product for media buyers, not a publisher programme.",
@@ -2576,17 +2763,19 @@
       "slug": "simple-app-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2595,17 +2784,19 @@
       "slug": "spritz-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2614,17 +2805,19 @@
       "slug": "stealths-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2632,15 +2825,19 @@
       "product": "Stella Card",
       "slug": "stella-card",
       "seen_in": [
-        "cryptocardhub.com/cards/singapore 2026-11-09"
+        "cryptocardhub.com/cards/singapore 2026-11-09",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
-      "priority": 2
+      "last_seen": "2026-11-30",
+      "priority": 2,
+      "regions_hint": [
+        "AR (directory)"
+      ]
     },
     {
       "provider": "Swissquote Debit Mastercard",
@@ -2663,15 +2860,19 @@
       "product": "Swype.fun Card",
       "slug": "swype-fun-card",
       "seen_in": [
-        "cryptocardhub.com/cards/singapore 2026-11-09"
+        "cryptocardhub.com/cards/singapore 2026-11-09",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
-      "priority": 2
+      "last_seen": "2026-11-30",
+      "priority": 2,
+      "regions_hint": [
+        "AR (directory)"
+      ]
     },
     {
       "provider": "Tangem Pay",
@@ -2681,18 +2882,20 @@
         "cryptocardhub.com/cards/singapore 2026-11-09",
         "cryptocardhub.com/cards/south-africa 2026-11-23",
         "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 3,
       "no_kyc_claim": false,
       "affiliate_hint": "referral (hardware wallets only; card not covered)",
       "status": "validated",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
         "ZA (directory)",
-        "NG (directory)"
+        "NG (directory)",
+        "AR (directory)"
       ],
       "regions": [
         "US",
@@ -2706,17 +2909,19 @@
       "slug": "thorwallet-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23"
+        "cryptocards.so/en/crypto-cards/nigeria 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 2,
       "no_kyc_claim": false,
       "affiliate_hint": "referral (in-app: up to $25 per referred signup + up to 0.2% of referred FX spend, USDC; no terms page)",
       "status": "validated",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 0,
       "regions_hint": [
-        "NG (directory)"
+        "NG (directory)",
+        "AR (directory)"
       ],
       "record": "data/cards/thorwallet-card.json",
       "regions": [
@@ -2746,17 +2951,19 @@
       "slug": "volet-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2765,17 +2972,19 @@
       "slug": "winity-life-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2784,17 +2993,19 @@
       "slug": "xhype-card",
       "seen_in": [
         "cryptocardhub.com/cards/singapore 2026-11-09",
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2802,15 +3013,19 @@
       "product": "Zebec Card",
       "slug": "zebec-card",
       "seen_in": [
-        "cryptocardhub.com/cards/singapore 2026-11-09"
+        "cryptocardhub.com/cards/singapore 2026-11-09",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
-      "priority": 2
+      "last_seen": "2026-11-30",
+      "priority": 2,
+      "regions_hint": [
+        "AR (directory)"
+      ]
     },
     {
       "provider": "CoinSpot",
@@ -2978,7 +3193,8 @@
       "product": "Clapp Card",
       "slug": "clapp-card",
       "seen_in": [
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
@@ -2986,10 +3202,11 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -2997,7 +3214,8 @@
       "product": "Girin Card",
       "slug": "girin-card",
       "seen_in": [
-        "cryptocardhub.com/cards/south-africa 2026-11-23"
+        "cryptocardhub.com/cards/south-africa 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
@@ -3005,10 +3223,11 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "ZA (directory)"
+        "ZA (directory)",
+        "AR (directory)"
       ]
     },
     {
@@ -3056,7 +3275,8 @@
       "product": "BasedApp Card",
       "slug": "basedapp-card",
       "seen_in": [
-        "cryptocardhub.com/blog/best-crypto-cards-in-brazil-2026 2026-11-23"
+        "cryptocardhub.com/blog/best-crypto-cards-in-brazil-2026 2026-11-23",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
@@ -3064,10 +3284,11 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "BR (directory)"
+        "BR (directory)",
+        "AR (directory)"
       ],
       "discovery_note": "cryptocardhub marks it Available for Brazil; no ATM withdrawals."
     },
@@ -3076,7 +3297,8 @@
       "product": "Bitunix Card",
       "slug": "bitunix-card",
       "seen_in": [
-        "defillama.com/crypto-cards/philippines 2026-11-23"
+        "defillama.com/crypto-cards/philippines 2026-11-23",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
@@ -3084,10 +3306,11 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
-        "PH (directory)"
+        "PH (directory)",
+        "AR (directory)"
       ],
       "discovery_note": "defillama PH: no-annual-fee tier."
     },
@@ -3096,7 +3319,8 @@
       "product": "PayitFast Card",
       "slug": "payitfast-card",
       "seen_in": [
-        "defillama.com/crypto-cards/philippines 2026-11-23"
+        "defillama.com/crypto-cards/philippines 2026-11-23",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
@@ -3104,7 +3328,7 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "priority": 2,
       "regions_hint": [
         "PH (directory)"
@@ -3638,18 +3862,20 @@
       "product": "Fuse virtual Visa",
       "slug": "fuse-card",
       "seen_in": [
-        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)"
+        "x.com/Gronko_mania/status/2124187879354335283 (article '50 Crypto Cards Worth Knowing in 2026', 2026-11-21; pasted by David 2026-11-26)",
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
       ],
-      "cross_listing_count": 1,
+      "cross_listing_count": 2,
       "no_kyc_claim": false,
       "operator_named": null,
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "priority": 2,
+      "last_seen": "2026-11-30",
+      "priority": 4,
       "regions_hint": [
-        "unknown"
+        "unknown",
+        "AR (directory)"
       ],
       "discovery_note": "Third-party hint (X article 2026-11-21, not evidence): Solana smart wallet with a virtual Visa for eligible USDC spending; advertised zero top-up and transaction fees; Apple Pay; no physical card, no ATM; regional issuance."
     },
@@ -3672,6 +3898,188 @@
         "unknown"
       ],
       "discovery_note": "Third-party hint (X article 2026-11-21, not evidence): Named only in a reply to the article ('50 of them and not putting @AnodosFinance is just so wrong'); product unknown."
+    },
+    {
+      "provider": "Airtm",
+      "product": "Airtm Card",
+      "slug": "airtm-card",
+      "seen_in": [
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
+      ],
+      "cross_listing_count": 1,
+      "no_kyc_claim": false,
+      "operator_named": null,
+      "affiliate_hint": "unknown",
+      "status": "identified",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "priority": 2,
+      "regions_hint": [
+        "AR (directory)"
+      ],
+      "discovery_note": "A-Z directory line only (Visa); no provider detail on the page."
+    },
+    {
+      "provider": "UGLYCASH",
+      "product": "UGLYCASH Card",
+      "slug": "uglycash-card",
+      "seen_in": [
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
+      ],
+      "cross_listing_count": 1,
+      "no_kyc_claim": false,
+      "operator_named": null,
+      "affiliate_hint": "unknown",
+      "status": "identified",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "priority": 2,
+      "regions_hint": [
+        "AR (directory)"
+      ],
+      "discovery_note": "A-Z directory line only (Visa); no provider detail on the page."
+    },
+    {
+      "provider": "Western Union",
+      "product": "Western Union Stablecard",
+      "slug": "western-union-stablecard",
+      "seen_in": [
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)"
+      ],
+      "cross_listing_count": 1,
+      "no_kyc_claim": false,
+      "operator_named": true,
+      "affiliate_hint": "unknown",
+      "status": "identified",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "priority": 2,
+      "regions_hint": [
+        "AR (directory)"
+      ],
+      "discovery_note": "A-Z directory line only (Visa); brand named in the card name, no issuer stated. Check official WU page: may not be a crypto card in the comparator's sense."
+    },
+    {
+      "provider": "Wirex",
+      "product": "Wirex One Card",
+      "slug": "wirex-one-card",
+      "seen_in": [
+        "cryptocardhub.com/cards/argentina 2026-11-30 (69 cards A-Z; country info last researched 2026-02-13)",
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
+      ],
+      "cross_listing_count": 2,
+      "no_kyc_claim": false,
+      "operator_named": true,
+      "affiliate_hint": "unknown",
+      "status": "identified",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "priority": 4,
+      "regions_hint": [
+        "AR (directory)",
+        "AR (directory)"
+      ],
+      "discovery_note": "Listed separately from 'Wirex Card' by both cryptocardhub (five membership levels, issuer varies by region) and defillama (self-custodial). Possibly a product line of the validated wirex-card record — research run to decide whether it is a variant or a distinct product."
+    },
+    {
+      "provider": "MEXC / ether.fi",
+      "product": "MEXC x ether.fi Credit Card",
+      "slug": "mexc-etherfi-credit-card",
+      "seen_in": [
+        "defillama.com/crypto-cards/argentina 2026-11-30 (20 cards, as of 2026-10-16; names from FAQ only)"
+      ],
+      "cross_listing_count": 1,
+      "no_kyc_claim": false,
+      "operator_named": null,
+      "affiliate_hint": "unknown",
+      "status": "identified",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "priority": 2,
+      "regions_hint": [
+        "AR (directory)"
+      ],
+      "discovery_note": "Name from the defillama FAQ only (row not mappable). Possibly a co-branded variant of ether-fi-cash or mexc-card — research run to decide."
+    },
+    {
+      "provider": "PokePay",
+      "product": "PokePay Crypto VISA Card",
+      "slug": "pokepay-card",
+      "seen_in": [
+        "kkinvesting.io/vi/posts/best-crypto-cards-vietnam 2026-11-30 (published 2026-10-28; site-wide affiliate disclosure)"
+      ],
+      "cross_listing_count": 1,
+      "no_kyc_claim": false,
+      "operator_named": null,
+      "affiliate_hint": "unknown",
+      "status": "identified",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "priority": 2,
+      "regions_hint": [
+        "unknown"
+      ],
+      "discovery_note": "Named only in the site's popular-posts widget on the Vietnam page (an article about this card exists on kkinvesting.io, not read). No detail."
+    },
+    {
+      "provider": "Pudgy Penguins / KAST",
+      "product": "Pengu Card",
+      "slug": "pengu-card",
+      "seen_in": [
+        "kkinvesting.io/es/posts/mejores-tarjetas-crypto-argentina 2026-11-30 (serves the Spain article; affiliate disclosure, ref= links)"
+      ],
+      "cross_listing_count": 1,
+      "no_kyc_claim": false,
+      "operator_named": null,
+      "affiliate_hint": "unknown",
+      "status": "identified",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "priority": 2,
+      "regions_hint": [
+        "unknown"
+      ],
+      "discovery_note": "Named once in the KAST section of the Spain article, no details; likely a KAST co-branded card — check against kast-card before research."
+    },
+    {
+      "provider": "Cypher",
+      "product": "Cypher Card",
+      "slug": "cypher-card",
+      "seen_in": [
+        "kkinvesting.io/vi/posts/best-crypto-cards-vietnam 2026-11-30 (published 2026-10-28; site-wide affiliate disclosure)"
+      ],
+      "cross_listing_count": 1,
+      "no_kyc_claim": false,
+      "operator_named": true,
+      "affiliate_hint": "unknown",
+      "status": "rejected",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "priority": 0,
+      "regions_hint": [
+        "unknown"
+      ],
+      "rejected_reason": "Rejected 2026-11-30 (discovery, unverified): kkinvesting.io Vietnam article marks the card discontinued and states the official page announces the end of the service on 2026-09-06 after the acquisition by Nium. Not read on an official page — a research run must confirm before this stays rejected; reopen if the official site shows an open card."
+    },
+    {
+      "provider": "Bitso",
+      "product": "Bitso Card",
+      "slug": "bitso-card",
+      "seen_in": [
+        "bleap.finance/blog/best-crypto-cards-in-mexico 2026-11-30 (provider blog, 2026-03-17; ranks its own card #1)"
+      ],
+      "cross_listing_count": 1,
+      "no_kyc_claim": false,
+      "operator_named": null,
+      "affiliate_hint": "unknown",
+      "status": "rejected",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "priority": 0,
+      "regions_hint": [
+        "MX (directory)"
+      ],
+      "rejected_reason": "Rejected 2026-11-30 (discovery, unverified): bleap.finance blog (a competitor) states the Bitso Card was discontinued on 2025-05-26. Not read on an official Bitso page — a research run must confirm; reopen if bitso.com shows an open card."
     }
   ]
 }
