@@ -1,0 +1,805 @@
+{
+  "schema_version": "1.0.0",
+  "id": "pionex-card",
+  "slug": "pionex-card",
+  "name": "Pionex Card (Visa / Mastercard)",
+  "brand": "Pionex",
+  "provider_id": "pionex",
+  "issuer": {
+    "name": "not disclosed — the Pionex Mastercard article states 'Pionex cannot provide the card's issuing country or region, BIN, or issuing institution details'; the How-to-apply article says 'Pionex Mastercard is issued out of Hong Kong or the United States. Pionex Visa Card is issued out of Singapore.' The restricted-regions article names a 'Dogpay channel (BIN 5371)' for some Mastercards. Platform operator per the Terms of Service: Marketa Trading Inc. No card issuer or BIN sponsor is named on any page read.",
+    "status": "unknown",
+    "evidence": [
+      "ev-pionex-mastercard-article",
+      "ev-pionex-how-to-apply",
+      "ev-pionex-restricted-regions",
+      "ev-pionex-tos"
+    ]
+  },
+  "network": "other",
+  "category": "debit",
+  "record_status": "validated",
+  "product_status": "active",
+  "is_demo": false,
+  "form_factors": [
+    "virtual"
+  ],
+  "custody": "custodial",
+  "funding": {
+    "mechanism": "spend_from_balance",
+    "conversion": "at_spend",
+    "supported_assets_note": "'Pionex Card currently only supports transferring and spending USDT' (How-to-apply); 'USD/USDT exchange rate is fixed at 1:1' (both fee schedules); 'fiat top-ups and IBANs are not supported' (feature overview, summary part). The card spends from a USDT Card Account funded by internal transfer from the Pionex exchange account; 'The Pionex Card is a debit card and does not support overdraft' (feature overview).",
+    "evidence": [
+      "ev-pionex-how-to-apply",
+      "ev-pionex-visa-fees",
+      "ev-pionex-feature-overview"
+    ]
+  },
+  "variants": [
+    {
+      "id": "pionex-visa-card-global",
+      "region_label": "Global — Pionex Visa Card (virtual, USDT; availability decided by KYC country)",
+      "currency": "USD",
+      "eligibility": {
+        "residence_allowed": [],
+        "residence_excluded": [
+          "IR",
+          "KP",
+          "CF",
+          "CU",
+          "LB",
+          "LY",
+          "SO",
+          "SS",
+          "SD",
+          "VE",
+          "YE",
+          "AF",
+          "CD",
+          "ZW",
+          "SG",
+          "CN",
+          "HK",
+          "GU",
+          "PR",
+          "CA",
+          "US",
+          "GB",
+          "FR",
+          "NL",
+          "JP",
+          "IN",
+          "BY"
+        ],
+        "default_for_unlisted": "to_confirm",
+        "nationality_restrictions_note": "Exclusions are modelled from the official list of unsupported countries/regions for phone number and KYC ('This restriction applies to all Pionex services, including Pionex Card (Visa/Mastercard)'): Iran, North Korea, Central African Republic, Cuba, Crimea/Donetsk/Luhansk regions, Lebanon, Libya, Somalia, South Sudan, Sudan, Venezuela, Yemen, Afghanistan, Congo DR, Zimbabwe, Singapore, China, Hong Kong, Guam, Puerto Rico, Hawaii, Canada, United States, United Kingdom, France, Netherlands, Japan. Added from the restricted-regions article: India (new card applications not approved) and Belarus (Visa applications stopped 2026-08-14; Mastercard only). Syria and Austria can complete KYC (phone binding only is blocked). The Terms of Service (2024) list Afghanistan, Cuba, Iran, North Korea, Syria and Canada as Prohibited Jurisdictions — Syria is prohibited there but KYC-eligible on the help page.",
+        "usage_note": "No positive country list is published: 'Application eligibility is decided by the country on the completed KYC, and shown on the application page'; 'Most regions get the Pionex Visa Card; where the Visa Card is not open, the Pionex Mastercard is offered instead' and 'Visa applications are currently not open in some regions, and users there can only apply for a Mastercard'. Spending: 'supported for transactions in all countries and regions worldwide' except merchants in Afghanistan, Venezuela, Russia, Myanmar, Ukraine, North Korea, Iran, Belarus.",
+        "evidence": [
+          "ev-pionex-unsupported-countries",
+          "ev-pionex-restricted-regions",
+          "ev-pionex-how-to-apply",
+          "ev-pionex-tos"
+        ],
+        "status": "verified"
+      },
+      "kyc": {
+        "initial_verification": "required",
+        "editorial_level": "standard",
+        "requirements": [
+          "id_document",
+          "other"
+        ],
+        "thresholds_note": "'Complete Level 2 Identity Verification (KYC2)' plus 'Account assets greater than the amount shown on the application page' — the asset threshold 'isn't published in advance'. 'In some countries/regions, eligibility for the Pionex Mastercard is based on your trading volume over the last 30 days'. Default Visa limits: 10,000 USDT per transaction, 10,000 USDT daily, 50,000 USDT monthly; temporary increase requires 'at least 16,000 USDT' account balance, valid 14 days, 30-day cooldown.",
+        "stages_note": "Account registration (phone/email) → KYC Level 2 → card application on the Card page (asset threshold or trading-volume condition) → review 'usually get a result within one hour'. 'For the Pionex Visa Card, address details (including House Number) are required.' What documents KYC2 involves is not described on the card pages read.",
+        "evidence": [
+          "ev-pionex-how-to-apply",
+          "ev-pionex-visa-fees"
+        ],
+        "status": "verified"
+      },
+      "tiers": [
+        {
+          "id": "standard",
+          "name": "Pionex Visa Card",
+          "access": {
+            "type": "free",
+            "note": "'Annual Fees: Free' (Visa Card Fees Schedule, 19 Oct 2026). Account-asset threshold applies at application (unpublished figure).",
+            "status": "verified",
+            "evidence": [
+              "ev-pionex-visa-fees",
+              "ev-pionex-how-to-apply"
+            ]
+          },
+          "fees": [
+            {
+              "type": "issuance",
+              "kind": "none",
+              "conditions": "'there are no application fees' and 'no issuance or annual fees' (Ultimate Guide, help centre); pay.pionex.com meta description: 'zero issuance and annual fees'. The dedicated Visa Card Fees Schedule has no issuance line (it lists annual, inactivity, transaction, ATM, small-payment and failed-payment fees only) — kept as hypothesis until the fee schedule or terms state it.",
+              "status": "hypothesis",
+              "evidence": [
+                "ev-pionex-ultimate-guide",
+                "ev-pionex-pay-page",
+                "ev-pionex-visa-fees"
+              ]
+            },
+            {
+              "type": "subscription",
+              "kind": "none",
+              "period": "year",
+              "conditions": "'Annual Fees: Free' (Visa Card Fees Schedule).",
+              "status": "verified",
+              "evidence": [
+                "ev-pionex-visa-fees"
+              ]
+            },
+            {
+              "type": "inactivity",
+              "kind": "none",
+              "period": "month",
+              "conditions": "'Account Inactivity Fees: Free' (Visa Card Fees Schedule).",
+              "status": "verified",
+              "evidence": [
+                "ev-pionex-visa-fees"
+              ]
+            },
+            {
+              "type": "topup",
+              "kind": "unknown",
+              "conditions": "The card is funded by transferring USDT from the Pionex account to the Card Account; neither fee schedule states a transfer/top-up fee ('Fiat-to-Crypto Conversion Fees: Free' refers to the fixed 1:1 USD/USDT rate at spend). Not established → unknown.",
+              "status": "unknown",
+              "evidence": [
+                "ev-pionex-visa-fees",
+                "ev-pionex-how-to-apply"
+              ]
+            },
+            {
+              "type": "conversion",
+              "kind": "percent",
+              "percent": 1,
+              "period": "per_transaction",
+              "conditions": "'Transaction Fees Rate: 1%' on every card payment; 'Local transactions in USD are subject to a 1% transaction fee' (changelog 2025-08-01); 'USD/USDT exchange rate is fixed at 1:1'. Refunded for transactions with status 'Payment Reversal'. (Visa Card Fees Schedule, 19 Oct 2026.)",
+              "status": "verified",
+              "evidence": [
+                "ev-pionex-visa-fees"
+              ]
+            },
+            {
+              "type": "fx",
+              "kind": "unknown",
+              "conditions": "The 1% transaction fee (modelled under 'conversion') applies to USD and non-USD payments alike; the Visa schedule publishes no separate cross-border fee and no rule for the exchange rate applied to non-USD transactions. Markup over the network rate not established → unknown.",
+              "status": "unknown",
+              "evidence": [
+                "ev-pionex-visa-fees"
+              ]
+            },
+            {
+              "type": "atm_withdrawal",
+              "kind": "percent",
+              "percent": 2,
+              "period": "per_transaction",
+              "conditions": "'ATM Withdrawal Fees: 2%' — 'physical card only, virtual card does not support this feature'. ATM limits: 3,000 USDT daily, 7,000 USDT monthly. No free allowance. 'Physical card applications are not currently open' (How-to-apply) and 'Pionex physical cards are rolled out in stages in the form of time-limited events' (feature overview), so the fee is currently unreachable for new applicants.",
+              "status": "verified",
+              "evidence": [
+                "ev-pionex-visa-fees",
+                "ev-pionex-how-to-apply",
+                "ev-pionex-feature-overview"
+              ]
+            },
+            {
+              "type": "other",
+              "kind": "fixed",
+              "amount": {
+                "amount": 0.2,
+                "currency": "USD"
+              },
+              "period": "per_transaction",
+              "free_allowance": {
+                "count": 1,
+                "period": "month"
+              },
+              "conditions": "Small-payment fee: '0.2 USDT per transaction for additional small payments' (payments of 5 USD or less; 'Payments > 5 USD are exempt'; first 1 per month free since 2026-02-03). Failed-payment fee: '0.5 USDT per transaction' for failures caused by unsupported merchants; other failures 'the first 1 per person each month is free'. Amounts are in USDT (1:1 USD). Dispute appeal fee 50 USDT / case; arbitration 600 USDT / case if lost.",
+              "status": "verified",
+              "evidence": [
+                "ev-pionex-visa-fees",
+                "ev-pionex-fee-announcement-2025-09"
+              ]
+            }
+          ],
+          "rewards": [
+            {
+              "type": "base",
+              "percent": 1,
+              "payout": {
+                "kind": "other"
+              },
+              "requires": "none",
+              "excluded_categories": [
+                "ATM withdrawals (0%)",
+                "Specific USD merchant categories (0%): MCC 6211 GB eToro, MCC 5817 IE TikTok, MCC 5945 IE TikTok, MCC 4829 GB Wise"
+              ],
+              "conditions": "Pionex Card Global Cashback Program Guidelines (23 Oct 2026; last rule change 2026-05-15): 'Local currency (non-USD): 1%', 'General USD transactions: 1%', 'Specific USD merchant categories: 0%', 'ATM withdrawals: 0%'. Fee schedule: 'up to 1% cashback rewards (no cap) for eligible spending'. 'Cashback is credited in real time'. Payout asset not stated on the pages read. 'Pionex reserves the right to withhold cashback on transactions suspected of cash advances, fraud, or abuse' and 'to revise, suspend, or terminate this program at its sole discretion'. No cap stated ('no cap' on the fee schedule).",
+              "description": "1% cashback on eligible purchases (USD and non-USD), no cap stated, credited in real time; payout asset not stated.",
+              "evidence": [
+                "ev-pionex-visa-cashback",
+                "ev-pionex-visa-fees"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "non_monetary",
+              "payout": {
+                "kind": "token",
+                "code": "USDT"
+              },
+              "requires": "none",
+              "conditions": "Not a card reward: 'The USDT balance in your Visa Card Account earns 5% APY', credited hourly (Visa Card Fees Schedule); Ultimate Guide: boosted 5.4% / 5.7% / 6.0% tiers for 1,000 / 5,000 / 10,000 USDT net deposit plus 500 / 2,000 / 5,000 USDT spending — 'Boosted rates apply to the Visa Black Card only'; interest accrues only while the balance is at least 0.1 USDT. Recorded so the balance yield is not mistaken for cashback; excluded from the calculator. Exclusive partner-merchant cashback (Trip.com 'up to 5% extra', Klook, Travala, TradingView) is paid after order completion at the rate shown on the day of order — not modelled.",
+              "description": "5% APY on the USDT card-account balance (variable, Pionex programme) and partner-merchant extra cashback.",
+              "evidence": [
+                "ev-pionex-visa-fees",
+                "ev-pionex-ultimate-guide"
+              ],
+              "status": "verified"
+            }
+          ],
+          "limits": [
+            {
+              "type": "spend",
+              "amount": {
+                "amount": 10000,
+                "currency": "USD"
+              },
+              "period": "per_day",
+              "note": "Default: 10,000 USDT per transaction, 10,000 USDT daily, 50,000 USDT monthly (Visa Card Fees Schedule). Temporary increase on request with ≥ 16,000 USDT balance.",
+              "status": "verified",
+              "evidence": [
+                "ev-pionex-visa-fees"
+              ]
+            },
+            {
+              "type": "atm_withdrawal",
+              "amount": {
+                "amount": 3000,
+                "currency": "USD"
+              },
+              "period": "per_day",
+              "note": "3,000 USDT daily, 7,000 USDT monthly (physical card only).",
+              "status": "verified",
+              "evidence": [
+                "ev-pionex-visa-fees"
+              ]
+            }
+          ],
+          "mobile_wallets": [
+            "apple_pay",
+            "google_pay"
+          ],
+          "mobile_wallets_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "pionex-mastercard-global",
+      "region_label": "Global — Pionex Mastercard (virtual, USDT; offered where the Visa Card is not open)",
+      "currency": "USD",
+      "eligibility": {
+        "residence_allowed": [],
+        "residence_excluded": [
+          "IR",
+          "KP",
+          "CF",
+          "CU",
+          "LB",
+          "LY",
+          "SO",
+          "SS",
+          "SD",
+          "VE",
+          "YE",
+          "AF",
+          "CD",
+          "ZW",
+          "SG",
+          "CN",
+          "HK",
+          "GU",
+          "PR",
+          "CA",
+          "US",
+          "GB",
+          "FR",
+          "NL",
+          "JP",
+          "IN"
+        ],
+        "default_for_unlisted": "to_confirm",
+        "nationality_restrictions_note": "Same KYC/phone exclusion list as the Visa variant (applies to 'Pionex Card (Visa/Mastercard)'); India excluded for new card applications. Belarus: Mastercard offered since Visa applications stopped on 2026-08-14. 'Türkiye Mastercard applications are issued as DogPay Cards and require meeting a 30-day trading volume threshold'. Mastercards issued through the Dogpay channel (BIN 5371) 'cannot currently be used to pay merchants located in South Africa (ZA)'.",
+        "usage_note": "Offered 'where the Visa Card is not open'; the regions concerned are not listed ('shown on the application page'). 'For the Pionex Mastercard, you are not required to enter an address during the application.' Spending restrictions as for Visa (merchants in AF, VE, RU, MM, UA, KP, IR, BY).",
+        "evidence": [
+          "ev-pionex-unsupported-countries",
+          "ev-pionex-restricted-regions",
+          "ev-pionex-how-to-apply"
+        ],
+        "status": "verified"
+      },
+      "kyc": {
+        "initial_verification": "required",
+        "editorial_level": "standard",
+        "requirements": [
+          "id_document",
+          "other"
+        ],
+        "thresholds_note": "'Complete Level 2 Identity Verification (KYC2)'; 'Account assets greater than the required amount shown on the application page' (figure unpublished) or, in some regions, a 30-day trading-volume condition. Limits: 'Per Transaction: 20,000 USD', 'Daily: 20,000 USD', 'Monthly: 100,000 USD'; 'Currently, MasterCard does not support limit increases.'",
+        "stages_note": "Registration → KYC2 → application (no address required) → review. 'The Mastercard has a fixed validity period of 2 years.' Card count contradictory: 'Each user can only have one Pionex Card' (Mastercard article) vs 'There is no fixed limit on the number of cards you can hold' (How-to-apply).",
+        "evidence": [
+          "ev-pionex-mastercard-article",
+          "ev-pionex-how-to-apply",
+          "ev-pionex-mc-fees"
+        ],
+        "status": "verified"
+      },
+      "tiers": [
+        {
+          "id": "standard",
+          "name": "Pionex Mastercard",
+          "access": {
+            "type": "free",
+            "note": "'Annual Fees: Free' (MasterCard Fees Schedule, 19 Oct 2026).",
+            "status": "verified",
+            "evidence": [
+              "ev-pionex-mc-fees"
+            ]
+          },
+          "fees": [
+            {
+              "type": "issuance",
+              "kind": "none",
+              "conditions": "'no issuance or annual fees' / 'there are no application fees' (Ultimate Guide); absent from the dedicated MasterCard Fees Schedule — hypothesis until stated there.",
+              "status": "hypothesis",
+              "evidence": [
+                "ev-pionex-ultimate-guide",
+                "ev-pionex-mc-fees"
+              ]
+            },
+            {
+              "type": "subscription",
+              "kind": "none",
+              "period": "year",
+              "conditions": "'Annual Fees: Free' (MasterCard Fees Schedule).",
+              "status": "verified",
+              "evidence": [
+                "ev-pionex-mc-fees"
+              ]
+            },
+            {
+              "type": "inactivity",
+              "kind": "none",
+              "period": "month",
+              "conditions": "'Account Inactivity Fees: Free' (MasterCard Fees Schedule).",
+              "status": "verified",
+              "evidence": [
+                "ev-pionex-mc-fees"
+              ]
+            },
+            {
+              "type": "topup",
+              "kind": "unknown",
+              "conditions": "USDT transfer from the Pionex account; no transfer/top-up fee stated on the fee schedule → unknown.",
+              "status": "unknown",
+              "evidence": [
+                "ev-pionex-mc-fees",
+                "ev-pionex-mastercard-article"
+              ]
+            },
+            {
+              "type": "conversion",
+              "kind": "percent",
+              "percent": 3.5,
+              "period": "per_transaction",
+              "conditions": "'Transaction Fees Rate: Up to 3.5%' (MasterCard Fees Schedule; changelog: 1% → 2% on 2026-02-03, 2% → 'Up to 3.5%' on 2026-04-29). The upper bound is modelled (least favourable); what sets the rate below 3.5% is not stated. 'USD/USDT exchange rate is fixed at 1:1'; fee refunded on 'Payment Reversal'.",
+              "status": "verified",
+              "evidence": [
+                "ev-pionex-mc-fees"
+              ]
+            },
+            {
+              "type": "fx",
+              "kind": "unknown",
+              "conditions": "'The foreign currency amount is converted by Mastercard using its applicable exchange rate at the time of the transaction' (FAQ on the fee schedule); no Pionex markup is stated beyond the 'Up to 3.5%' transaction fee (modelled under 'conversion'). Markup not established → unknown.",
+              "status": "unknown",
+              "evidence": [
+                "ev-pionex-mc-fees"
+              ]
+            },
+            {
+              "type": "atm_withdrawal",
+              "kind": "unknown",
+              "conditions": "'Not supported. The Pionex Mastercard is a virtual card only and cannot be used for ATM cash withdrawals.' No fee exists because the capability does not; left unknown rather than free.",
+              "status": "unknown",
+              "evidence": [
+                "ev-pionex-mc-fees"
+              ]
+            },
+            {
+              "type": "other",
+              "kind": "fixed",
+              "amount": {
+                "amount": 0.2,
+                "currency": "USD"
+              },
+              "period": "per_transaction",
+              "free_allowance": {
+                "count": 1,
+                "period": "month"
+              },
+              "conditions": "Small-payment fee '0.2 USDT per transaction for additional small payments' (payments ≤ 5 USD since 2026-10-19; first 1 per month free); failed-payment fee '0.5 USDT per transaction' for unsupported merchants, other failures first 1 per month free. Amounts in USDT (1:1 USD).",
+              "status": "verified",
+              "evidence": [
+                "ev-pionex-mc-fees"
+              ]
+            }
+          ],
+          "rewards": [
+            {
+              "type": "base",
+              "percent": 0.1,
+              "payout": {
+                "kind": "other"
+              },
+              "requires": "none",
+              "excluded_categories": [
+                "Specific USD merchant categories (0%): MCC 6211 GB eToro, MCC 5817 IE TikTok, MCC 5945 IE TikTok, MCC 4829 GB Wise"
+              ],
+              "conditions": "MasterCard Global Cashback Program Guidelines (last change 2026-05-29): 'Local currency (non-USD): 0.1% - 1%', 'General USD transactions: 0.1% - 1%', 'Specific USD merchant categories: 0%'. The floor of the published range is modelled as base; what determines the rate within the range is not stated. 'Cashback is credited in real time'; no cap stated ('up to 1% cashback reward on eligible transactions (with no cap)' per the fee schedule); payout asset not stated.",
+              "description": "0.1%–1% cashback on eligible purchases (floor modelled); rate rule not published.",
+              "evidence": [
+                "ev-pionex-mc-cashback",
+                "ev-pionex-mc-fees"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "conditional_max",
+              "percent": 1,
+              "payout": {
+                "kind": "other"
+              },
+              "requires": "none",
+              "conditions": "Top of the published '0.1% - 1%' range; the condition that yields 1% rather than 0.1% is not stated on the pages read.",
+              "description": "Up to 1% cashback (ceiling of the published range).",
+              "evidence": [
+                "ev-pionex-mc-cashback",
+                "ev-pionex-mc-fees"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "non_monetary",
+              "payout": {
+                "kind": "token",
+                "code": "USDT"
+              },
+              "requires": "none",
+              "conditions": "'The 5% yield on the Pionex Card only earns interest on positive balances' (MasterCard fee-schedule FAQ); Ultimate Guide: 5% annualized yield credited hourly, Mastercard yield paid to the Card Account or Primary Account. Balance yield, not cashback; excluded from the calculator.",
+              "description": "5% APY on the USDT card balance (variable programme).",
+              "evidence": [
+                "ev-pionex-mc-fees",
+                "ev-pionex-ultimate-guide"
+              ],
+              "status": "verified"
+            }
+          ],
+          "limits": [
+            {
+              "type": "spend",
+              "amount": {
+                "amount": 20000,
+                "currency": "USD"
+              },
+              "period": "per_day",
+              "note": "'Per Transaction: 20,000 USD', 'Daily: 20,000 USD', 'Monthly: 100,000 USD'; no limit increases.",
+              "status": "verified",
+              "evidence": [
+                "ev-pionex-mc-fees"
+              ]
+            }
+          ],
+          "mobile_wallets": [
+            "apple_pay",
+            "google_pay"
+          ],
+          "mobile_wallets_status": "verified"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-pionex-pay-page",
+      "url": "https://pay.pionex.com/en/",
+      "title": "Pionex Card | Spend Crypto Worldwide with Cashback & Zero Annual Fees — pay.pionex.com (client-rendered shell)",
+      "source_type": "pricing_page",
+      "excerpt": "Only head metadata and the H1 'Pionex Card' rendered (~1,474 characters, no body): 'Spend crypto worldwide with the Pionex Card.' 'Get cashback, zero issuance and annual fees, Flexible Earn benefits, and seamless global payments.' → unreadable product page, needs_browser_read.",
+      "accessed_at": "2026-11-30T05:32:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "Empty shell; used only for the 'zero issuance' marketing claim. The dedicated fee schedules do not list an issuance fee line."
+      },
+      "verification": "unknown"
+    },
+    {
+      "id": "ev-pionex-visa-fees",
+      "url": "https://intercom.help/pionex/en/articles/14616381-visa-card-fees-schedule",
+      "title": "Visa Card Fees Schedule | Pionex Help Center (October 19, 2026; changelog 2025-05-21 → 2026-02-07)",
+      "source_type": "pricing_page",
+      "excerpt": "'Annual Fees: Free'; 'Account Inactivity Fees: Free'; 'Transaction Fees Rate: 1%'; 'USD/USDT exchange rate is fixed at 1:1'; 'ATM Withdrawal Fees: 2%' (physical only); small payments ≤ 5 USD 0.2 USDT after 1 free/month; failed payment 0.5 USDT; limits 10,000 / 10,000 / 50,000 USDT; ATM 3,000 / 7,000 USDT; 'up to 1% cashback rewards (no cap)'; 'USDT balance in your Visa Card Account earns 5% APY'.",
+      "accessed_at": "2026-11-30T05:32:00Z",
+      "effective_from": "2026-10-19",
+      "expires_at": null,
+      "scope": {
+        "currency": "USD",
+        "note": "Canonical help.pionex.com/en/articles/14616381. The '≤ 5 USD' small-payment threshold in the table has no matching changelog entry (the Mastercard changelog records 1 → 5 USD on 2026-10-19)."
+      },
+      "verification": "verified",
+      "contradiction_note": "Announcement of 2 Sep 2025 (ev-pionex-fee-announcement-2025-09) gave 5 free small payments and 5 free failed payments per month and a ≤ 1 USDT threshold; the current schedule gives 1 free of each and ≤ 5 USD. The dated schedule governs."
+    },
+    {
+      "id": "ev-pionex-mc-fees",
+      "url": "https://intercom.help/pionex/en/articles/14616395-mastercard-fees-schedule",
+      "title": "MasterCard Fees Schedule | Pionex Help Center (October 19, 2026; changelog 2025-09-30 → 2026-10-19)",
+      "source_type": "pricing_page",
+      "excerpt": "'Transaction Fees Rate: Up to 3.5%' (2026-04-29; 2% from 2026-02-03, 1% before); 'Annual Fees: Free'; 'Account Inactivity Fees: Free'; ATM 'Not supported. The Pionex Mastercard is a virtual card only'; limits 20,000 USD per transaction and day, 100,000 USD monthly; 'up to 1% cashback reward on eligible transactions (with no cap)'; FX 'converted by Mastercard using its applicable exchange rate'.",
+      "accessed_at": "2026-11-30T05:32:00Z",
+      "effective_from": "2026-10-19",
+      "expires_at": null,
+      "scope": {
+        "currency": "USD"
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-pionex-fee-announcement-2025-09",
+      "url": "https://intercom.help/pionex/en/articles/14616367-announcement-on-updates-of-pionex-card-fees-schedule",
+      "title": "Announcement on Updates of Pionex Card Fees Schedule (September 2, 2025)",
+      "source_type": "pricing_page",
+      "excerpt": "'The new rules will take effect on September 2, 2025 at 16:00 UTC.' Micro-transactions 'adjusted from ≤ 50 USDT to ≤1 USDT', fee 'reduced from 0.5 USDT to 0.2 USDT', 'the first 5 micro-transactions each month will be exempt'; failed payments '0.5 USDT per transaction', 'first 5 failed payment transactions each month will be exempt'; 1% fee refunded on 'Payment Canceled'.",
+      "accessed_at": "2026-11-30T05:32:00Z",
+      "effective_from": "2025-09-02",
+      "expires_at": null,
+      "scope": {
+        "note": "Superseded by the 19 Oct 2026 schedules (free quotas now 1, threshold 5 USD). Kept as history."
+      },
+      "verification": "stale"
+    },
+    {
+      "id": "ev-pionex-feature-overview",
+      "url": "https://intercom.help/pionex/en/articles/14616373-pionex-card-feature-overview",
+      "title": "Pionex Card – Feature Overview | Pionex Help Center ('Updated this week'; ~66,750 characters, second half summarised by the fetcher)",
+      "source_type": "help_center",
+      "excerpt": "'The Pionex Card is a debit card and does not support overdraft.' 'Pionex Card (both Visa and Mastercard) is currently issued only as a virtual card.' 'Pionex physical cards are rolled out in stages in the form of time-limited events.' Wallets: Apple Pay, Google Pay, Line Pay, PayPal, Alipay, WeChat Pay; 'Samsung Pay is not supported'. Summary part: issuing bank/BIN not published.",
+      "accessed_at": "2026-11-30T05:32:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "Only the first ~39,900 characters were read verbatim; statements from the summarised remainder are flagged in the record and should be re-read in a browser."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-pionex-how-to-apply",
+      "url": "https://intercom.help/pionex/en/articles/14616377-how-to-apply-for-pionex-card",
+      "title": "How to Apply for Pionex Card | Pionex Help Center ('Updated over a week ago')",
+      "source_type": "help_center",
+      "excerpt": "'Pionex Card is now fully open for applications.' 'Complete Level 2 Identity Verification (KYC2)'; 'Account assets greater than the amount shown on the application page' ('isn't published in advance'); 'Pionex Mastercard is issued out of Hong Kong or the United States. Pionex Visa Card is issued out of Singapore.' 'cryptocurrency debit card'; 'Physical card applications are not currently open.'",
+      "accessed_at": "2026-11-30T05:32:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "Cardholder name limit 25 characters here vs 32 on the Mastercard article; 'no fixed limit on the number of cards' here vs 'only have one Pionex Card' there."
+      },
+      "verification": "verified",
+      "contradiction_note": "Issuing location ('Hong Kong or the United States' / 'Singapore') vs the Mastercard article: 'Pionex cannot provide the card's issuing country or region, BIN, or issuing institution details'. No issuer name on either page; issuer kept unknown."
+    },
+    {
+      "id": "ev-pionex-mastercard-article",
+      "url": "https://intercom.help/pionex/en/articles/14616362-pionex-mastercard",
+      "title": "Pionex Mastercard | Pionex Help Center ('Updated over a week ago')",
+      "source_type": "help_center",
+      "excerpt": "'fully supports major third-party payment channels, including Apple Pay and Google Pay'; 'Complete Level 2 Identity Verification (KYC2)'; 'a cryptocurrency debit card'; 'Each user can only have one Pionex Card.'; 'fixed validity period of 2 years'; 'issued as a virtual card only'; 'Pionex cannot provide the card's issuing country or region, BIN, or issuing institution details'.",
+      "accessed_at": "2026-11-30T05:32:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "Mastercard variant."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-pionex-card-collection",
+      "url": "https://intercom.help/pionex/en/collections/19449957-pionex-card",
+      "title": "Pionex Card — help-centre collection index (21 articles)",
+      "source_type": "help_center",
+      "excerpt": "Lists 21 articles: restricted regions; Pionex Mastercard; Global Cashback Program Guidelines (Visa, MasterCard); Feature Overview; How to Apply; Visa and Mastercard Fees Schedules; Digital Wallet Setup; Ultimate Guide; Non-Authorized Transactions guidelines; 'Will I receive a physical Visa card after applying?'; Restricted Merchants Notices. Index only.",
+      "accessed_at": "2026-11-30T05:32:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "Index; Restricted Merchants Notices and 'Will I receive a physical Visa card' not read this run."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-pionex-mc-cashback",
+      "url": "https://intercom.help/pionex/en/articles/15418063-mastercard-global-cashback-program-guidelines",
+      "title": "MasterCard Global Cashback Program Guidelines | Pionex Help Center ('Updated over 2 weeks ago'; changelog 2025-09-30, 2026-03-20, 2026-05-29)",
+      "source_type": "pricing_page",
+      "excerpt": "Table: Local currency (non-USD) '0.1% - 1%'; General USD transactions '0.1% - 1%'; Specific USD merchant categories '0%'. 'Cashback is credited in real time'. Exclusions by MCC + country: 6211 GB eToro, 5817 IE TikTok, 5945 IE TikTok, 4829 GB Wise. Changelog 2026-05-29: 'adjusted to 0.1% to 1%'. Pionex may withhold cashback on 'cash advances, fraud, or abuse'.",
+      "accessed_at": "2026-11-30T05:40:00Z",
+      "effective_from": "2026-05-29",
+      "expires_at": null,
+      "scope": {
+        "currency": "USD",
+        "note": "Payout asset, cap and the rule deciding the rate within 0.1%–1% are not stated."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-pionex-unsupported-countries",
+      "url": "https://intercom.help/pionex/en/articles/14607876-list-of-unsupported-countries-regions-phone-numbers-kyc-verification",
+      "title": "List of Unsupported Countries'/Regions' Phone Numbers & KYC Verification | Pionex Help Center ('Updated this week')",
+      "source_type": "eligibility_page",
+      "excerpt": "'This restriction applies to all Pionex services, including Pionex Card (Visa/Mastercard)'. Cannot complete KYC: Iran, North Korea, Central African Rep., Cuba, Crimea, Donetsk, Luhansk, Lebanon, Libya, Somalia, South Sudan, Sudan, Venezuela, Yemen, Afghanistan, Congo DR, Zimbabwe, Singapore, China, Hong Kong, Guam, Puerto Rico, Hawaii, Canada, USA, UK, France, Netherlands, Japan.",
+      "accessed_at": "2026-11-30T05:40:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "Account-level list applied to the card. Russia, Ukraine, Belarus are not on it (they appear only as merchant-side restrictions)."
+      },
+      "verification": "verified",
+      "contradiction_note": "Terms of Service (effective 2024-07-09) list Syria and Canada among Prohibited Jurisdictions; this page allows Syria to complete KYC. The FAQ on this page discusses KYC-Level-2 holders in Hong Kong or Japan although both are listed as unable to complete KYC."
+    },
+    {
+      "id": "ev-pionex-restricted-regions",
+      "url": "https://intercom.help/pionex/en/articles/14616359",
+      "title": "Why is Pionex Card Usage Restricted in Certain Regions? | Pionex Help Center ('Updated over a week ago')",
+      "source_type": "eligibility_page",
+      "excerpt": "'Pionex Card is supported for transactions in all countries and regions worldwide' except merchants in Afghanistan, Venezuela, Russia, Myanmar, Ukraine, North Korea, Iran, Belarus. Dogpay-channel Mastercards (BIN 5371) cannot pay merchants in South Africa. Eligibility 'decided by the country on the completed KYC'; Visa in most regions, else Mastercard; Belarus Visa stopped 2026-08-14; India closed",
+      "accessed_at": "2026-11-30T05:40:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "Canonical help.pionex.com/en/articles/14616359-why-is-pionex-card-usage-restricted-in-certain-regions. Positive country list not published."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-pionex-tos",
+      "url": "https://www.pionex.com/blog/pionex-terms-of-service/",
+      "title": "Pionex Terms of Service (effective July 9, 2024; ~62,500 characters, second part summarised by the fetcher)",
+      "source_type": "official_terms",
+      "excerpt": "'Pionex Operator: shall mean Marketa Trading Inc.'; 'neither Pionex Pte. Ltd. nor Pionex Inc. is a Pionex Operator.' Prohibited Jurisdictions: Afghanistan, Cuba, Iran, North Korea, Syria, Canada; age 18+; 'You must complete any verification procedures requested by us before you are permitted to use the Services.' 'All fees will be clearly displayed and payable in digital assets.'",
+      "accessed_at": "2026-11-30T05:40:00Z",
+      "effective_from": "2024-07-09",
+      "expires_at": null,
+      "scope": {
+        "note": "Platform terms, not a card agreement. No card cardholder agreement was found on the pages read."
+      },
+      "verification": "verified",
+      "contradiction_note": "Prohibited Jurisdictions (AF, CU, IR, KP, SY, CA) differ from the help-centre KYC exclusion list (which adds US, GB, FR, NL, JP, SG, CN, HK… and allows SY) and from the 8-country merchant list. The help-centre list is the dated-by-update, dedicated page and is modelled."
+    },
+    {
+      "id": "ev-pionex-visa-cashback",
+      "url": "https://intercom.help/pionex/en/articles/14616369-pionex-card-global-cashback-program-guidelines",
+      "title": "Pionex Card Global Cashback Program Guidelines | Pionex Help Center (October 23, 2026; changelog 2025-05-21 → 2026-05-15)",
+      "source_type": "pricing_page",
+      "excerpt": "'Latest Cashback Rules': Local currency (non-USD) 1%; General USD transactions 1%; Specific USD merchant categories 0%; ATM withdrawals 0%. 'Cashback is credited in real time'. Exclusions: MCC 6211 GB eToro, 5817 IE TikTok, 5945 IE TikTok, 4829 GB Wise. Changelog 2026-05-15: 'General USD transactions cashback rate adjusted to 1%' (0.1% from 2026-03-20).",
+      "accessed_at": "2026-11-30T05:45:00Z",
+      "effective_from": "2026-05-15",
+      "expires_at": null,
+      "scope": {
+        "currency": "USD",
+        "note": "Visa variant. Payout asset and cap not stated (fee schedule: 'no cap'). Changelog says 'Added MCCs: 6211, 5817, 5943' while the table lists 5945."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-pionex-ultimate-guide",
+      "url": "https://intercom.help/pionex/en/articles/14616392-pionex-card-ultimate-guide-spending-crypto-assets-in-the-real-world",
+      "title": "Pionex Card Ultimate Guide: Spending Crypto Assets in the Real World | Pionex Help Center ('Updated this week')",
+      "source_type": "help_center",
+      "excerpt": "'up to 1% cashback per purchase'; '5% annualized yield' credited hourly, boosted 5.4% / 5.7% / 6.0% for 1,000+500 / 5,000+2,000 / 10,000+5,000 USDT — 'Boosted rates apply to the Visa Black Card only'; Trip.com 'up to 5% extra cashback'; 'there are no application fees', 'no issuance or annual fees'; 'fully supports binding to Apple Pay, Google Pay, and other methods'.",
+      "accessed_at": "2026-11-30T05:45:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "Promotional help article; fee figures deferred to the fee schedules. 'Visa Black Card' tier not described on any other page read."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-pionex-rebate-faq",
+      "url": "https://intercom.help/pionex/en/articles/14717737-pionex-rebate-program-faq",
+      "title": "Pionex Rebate Program FAQ | Pionex Help Center ('Updated today')",
+      "source_type": "affiliate_program",
+      "excerpt": "'you can receive up to 20% rebate based on their trading fees'; 'The cashback rate is fixed at the time the referral code is created'; max 10 referral codes; qualified referee: deposit ≥ 100 USDT and first trade within 30 days; VIP 2+ invitees reduce the rebate; paid hourly to Spot USDT; Partner Portal 'only opens after your KOL / partner application has been approved.' Card not mentioned.",
+      "accessed_at": "2026-11-30T05:45:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "Trading referral programme; card spending is not a paid action."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-pionex-affiliate-v3",
+      "url": "https://intercom.help/pionex/en/articles/14697724-pionex-affiliate-program-v3",
+      "title": "Pionex Affiliate Program v3 | Pionex Help Center (September 15, 2026; rules effective July 31, 2025 16:00 UTC)",
+      "source_type": "affiliate_program",
+      "excerpt": "'All inviters receive a fixed spot commission rate of 20% and futures commission rate of 15%.' Valid user = 'register and deposit 100 USDT or more'; commission 'within 365 calendar days from the date the invited user successfully registers' (non-KOL); VIP2+ invitees reduce it; 'exclusive invitation link'; look-alike accounts/websites and self-referral prohibited. Card not mentioned.",
+      "accessed_at": "2026-11-30T05:48:00Z",
+      "effective_from": "2025-07-31",
+      "expires_at": null,
+      "scope": {
+        "note": "Recorded in data/affiliate/pionex-affiliate.json. Card activity is not a commissionable action on the page."
+      },
+      "verification": "verified"
+    }
+  ],
+  "links": {
+    "official_url": "https://pay.pionex.com/en/",
+    "affiliate": {
+      "program_id": "pionex-affiliate",
+      "status": "identified",
+      "url": null
+    }
+  },
+  "freshness": {
+    "last_content_verified_at": "2026-11-30T05:48:00Z",
+    "last_auto_check_at": null
+  },
+  "changelog": [
+    {
+      "date": "2026-11-30T06:10:00Z",
+      "field": "*",
+      "reason": "Initial record from 16 official Pionex pages read by the unattended research run (help-centre: Visa and Mastercard fee schedules dated 2026-10-19, Visa cashback guidelines 2026-10-23, Mastercard cashback guidelines, fee-update announcement 2025-09-02, feature overview, how-to-apply, Pionex Mastercard article, card collection index, unsupported-countries list, restricted-regions article, ultimate guide, rebate FAQ, affiliate programme v3; pionex.com Terms of Service 2024-07-09; pay.pionex.com product page = empty shell) — single read; second independent read ≥ 24 h later required before publication. Two variants: Visa (1% transaction fee, 1% cashback, ATM 2% physical only, 5% APY on USDT) and Mastercard (up to 3.5% transaction fee, 0.1%–1% cashback, no ATM). Both virtual-only USDT debit cards, KYC2 + unpublished asset threshold, Apple/Google Pay. UNKNOWN: issuer (not disclosed; issuing location contradictory), issuance fee (marketing 'zero' vs silent fee schedules → hypothesis), top-up fee, FX markup, cashback payout asset, Mastercard rate rule within 0.1%–1%, positive country list, Visa Black Card tier, Gold Card (separate invitation-only product, page unread). CONTRADICTIONS recorded: ToS Prohibited Jurisdictions vs help-centre exclusion list; card count 1 vs unlimited; name length 25 vs 32; superseded 2025 fee announcement. needs_browser_read: pay.pionex.com/en/, pionex.com/en/card/introduction-common, Gold Card FAQ (16926500), support.pionex.com apply article (client error), pionex.com/blog/pionex-card-review (server error), help.pionex.com canonical URLs (provenance). Affiliate: Pionex Affiliate Program v3 (trading-fee revenue share 20% spot / 15% futures, card not covered) → data/affiliate/pionex-affiliate.json.",
+      "evidence": [
+        "ev-pionex-visa-fees",
+        "ev-pionex-mc-fees",
+        "ev-pionex-visa-cashback",
+        "ev-pionex-mc-cashback",
+        "ev-pionex-unsupported-countries",
+        "ev-pionex-restricted-regions",
+        "ev-pionex-how-to-apply",
+        "ev-pionex-mastercard-article",
+        "ev-pionex-feature-overview",
+        "ev-pionex-ultimate-guide",
+        "ev-pionex-tos",
+        "ev-pionex-affiliate-v3"
+      ],
+      "actor": "claude"
+    }
+  ],
+  "editorial": {
+    "summary": "Virtual USDT debit card of the Pionex exchange (operator Marketa Trading Inc.), issued as a Visa Card in most regions and as a Mastercard where the Visa Card is not open; the card issuer is not disclosed. No annual or inactivity fee; the Visa Card charges a 1% transaction fee on every payment and pays 1% cashback (no cap stated, payout asset not stated) plus 5% APY on the USDT card balance; the Mastercard charges 'up to 3.5%' per transaction and pays 0.1%–1% cashback. Apple Pay and Google Pay are supported; ATM withdrawals exist only for the physical Visa card (2%), whose applications are closed. Level-2 KYC and an unpublished account-asset threshold are required; residents of the United States, Canada, the United Kingdom, France, the Netherlands, Japan, Singapore, Hong Kong, China and the sanctioned countries on Pionex's list cannot complete KYC.",
+    "good_for": [
+      "Pionex traders outside the excluded countries who want to spend USDT with Apple Pay / Google Pay and earn 1% cashback (Visa)",
+      "Users who value a 5% APY on the idle USDT card balance alongside spending",
+      "No annual fee and no inactivity fee on either network"
+    ],
+    "not_for": [
+      "Residents of the US, Canada, UK, France, Netherlands, Japan, Singapore, Hong Kong, China, India (new applications) and the listed sanctioned jurisdictions — KYC cannot be completed",
+      "Anyone who needs cash: no ATM on the Mastercard, and the physical Visa card is not open for applications",
+      "Users who need the issuer, the exact application asset threshold or the FX markup before applying — none is published",
+      "Regions served only by the Mastercard: 'up to 3.5%' per transaction with a 0.1% cashback floor"
+    ],
+    "watch_outs": [
+      "A 1% (Visa) or up to 3.5% (Mastercard) fee applies to every card payment, including USD payments; the cashback is paid on top but its payout asset is not stated.",
+      "Card issuer not disclosed: one article says the Visa is 'issued out of Singapore' and the Mastercard 'out of Hong Kong or the United States', another says Pionex cannot provide the issuing institution.",
+      "The account-asset threshold for the application is only shown on the application page; some regions use a 30-day trading-volume condition instead.",
+      "Small payments (≤ 5 USD) cost 0.2 USDT each after the first per month; failed payments at unsupported merchants cost 0.5 USDT.",
+      "Fees changed repeatedly in 2026 (Mastercard 1% → 2% → up to 3.5%; small-payment threshold 1 → 5 USD): re-check the dated fee schedules.",
+      "The 5% APY is a variable Pionex programme, not a card reward; 'Visa Black Card' boosted tiers are mentioned only in a promotional guide.",
+      "Help-centre pages disagree on card count (one vs unlimited) and name length (25 vs 32 characters); the Terms of Service prohibited-jurisdiction list differs from the help-centre exclusion list.",
+      "Pionex also markets an invitation-only Gold Card and partner-channel 'DogPay' Mastercards (Türkiye) — not modelled; their pages were not readable this run."
+    ]
+  }
+}
