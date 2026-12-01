@@ -1,6 +1,6 @@
 {
   "_note": "Discovery list maintained by agents/discovery-run.md. Never evidence. priority = cross_listing_count×2 + 3 (official publisher affiliate programme known) + 1 (referral programme known) + 1 (no-KYC-initial claim AND operator named) − 5 (operator undisclosed); validated/published = 0. Sponsored entries on directories count as one source, like any other. regions_hint = regions as a directory describes them (not the provider's statement); the research run replaces it with `regions` from the official eligibility page. Discovery 2026-11-09: cross_listing_count increments only for a new source domain, not a new page of a known directory. Discovery 2026-11-23: priority recomputed for every entry with the header formula (+3 only when affiliate_hint names a publisher programme; +1 for referral/ambassador); +2 region bonus not applied (every region in src/lib/regions.ts already has a published card). Discovery 2026-11-26: one X article (Gronko_mania, 50 cards) counted as one source like any directory; 10 new entries, 42 existing entries cross-listed. Discovery 2026-11-30: MX/AR/VN rotation; a provider's own blog listing its own card is not a cross-listing; priority recomputed for touched entries only (three blocked entries zeroed by research runs — agora, bitpay, 1inch — left as set). Research 2026-11-30: pionex-card and ripio-card validated (priority zeroed).",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "entries": [
     {
       "provider": "Wirex",
@@ -2043,15 +2043,19 @@
       "cross_listing_count": 2,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
-      "status": "identified",
+      "status": "validated",
       "first_seen": "2026-11-09",
       "last_seen": "2026-11-26",
-      "priority": 4,
+      "priority": 0,
       "operator_named": true,
       "regions_hint": [
         "US"
       ],
-      "discovery_note": "DeFiLlama lists issuer Third National, US only Third-party hint (X article 2026-11-21, not evidence): Telegram-based Visa Signature; virtual card 5 USDT issuance; 1.5% spending fee."
+      "discovery_note": "DeFiLlama lists issuer Third National, US only Third-party hint (X article 2026-11-21, not evidence): Telegram-based Visa Signature; virtual card 5 USDT issuance; 1.5% spending fee.",
+      "note": "2026-12-01: validated by the research run → data/cards/karta-card.json. Official sources: Karta Personal help centre (intercom.help/karta-personal) and legal.karta.io/b2c-card-terms. DeFiLlama hint confirmed: issuer Third National (Puerto Rico); but the product is for people OUTSIDE the US (US on the unsupported list, US citizens excluded by the terms) — regions_hint \"US\" was wrong. A separate \"Karta consumer card\" at conkarta.com (US credit product, Third National) surfaced in search and was not read — discovery run to decide whether it is a distinct candidate.",
+      "regions": [
+        "worldwide except 35 unsupported countries (incl. US, IN, NG, ZA, TR, UA, VN); US citizens excluded"
+      ]
     },
     {
       "provider": "Exactly (exactly.app)",
@@ -3539,16 +3543,24 @@
       ],
       "cross_listing_count": 2,
       "no_kyc_claim": false,
-      "operator_named": null,
-      "affiliate_hint": "unknown",
-      "status": "identified",
+      "operator_named": true,
+      "affiliate_hint": "official affiliate programme (trading-fee revenue share, approval required) + in-app card referral (1 USDC)",
+      "status": "validated",
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-26",
-      "priority": 4,
+      "priority": 0,
       "regions_hint": [
         "NG (directory)"
       ],
-      "discovery_note": "cryptocards.so routes every provider link through /go/<slug> and discloses commissions (affiliate route exists, programme unknown). Third-party hint (X article 2026-11-21, not evidence): up to 10% BTC cashback on selected categories, programme-dependent."
+      "discovery_note": "cryptocards.so routes every provider link through /go/<slug> and discloses commissions (affiliate route exists, programme unknown). Third-party hint (X article 2026-11-21, not evidence): up to 10% BTC cashback on selected categories, programme-dependent.",
+      "note": "2026-12-01: validated by the research run → data/cards/whitebit-nova-card.json from 8 help.whitebit.com articles. Issuer Wallester AS (Estonia). The X-article hint \"up to 10% BTC cashback\" is not on any official page: cashback is category-based, rate shown only in the app, capped at 25 EUR/month. Affiliate: data/affiliate/whitebit-affiliate.json.",
+      "regions": [
+        "EU-27",
+        "NO",
+        "IS",
+        "LI",
+        "UA"
+      ]
     },
     {
       "provider": "Brahma",
@@ -3992,7 +4004,8 @@
         "AR (directory)",
         "AR (directory)"
       ],
-      "discovery_note": "Listed separately from 'Wirex Card' by both cryptocardhub (five membership levels, issuer varies by region) and defillama (self-custodial). Possibly a product line of the validated wirex-card record — research run to decide whether it is a variant or a distinct product."
+      "discovery_note": "Listed separately from 'Wirex Card' by both cryptocardhub (five membership levels, issuer varies by region) and defillama (self-custodial). Possibly a product line of the validated wirex-card record — research run to decide whether it is a variant or a distinct product.",
+      "note": "2026-12-01: skipped by the research run — provider Wirex already has data/cards/wirex-card.json (run rule: skip providers with an existing file). Decision for David / second-read run: treat \"Wirex One\" as a variant of the existing Wirex record or as a distinct product."
     },
     {
       "provider": "MEXC / ether.fi",

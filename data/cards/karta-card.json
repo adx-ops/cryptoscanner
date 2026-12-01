@@ -1,0 +1,404 @@
+{
+  "schema_version": "1.0.0",
+  "id": "karta-card",
+  "slug": "karta-card",
+  "name": "Karta Personal Card",
+  "brand": "Karta",
+  "provider_id": "karta",
+  "issuer": {
+    "name": "Third National (Third National Bank), Puerto Rico (USA)",
+    "status": "verified",
+    "evidence": [
+      "ev-karta-card-terms",
+      "ev-karta-managing-card"
+    ]
+  },
+  "network": "visa",
+  "category": "crypto_backed_credit",
+  "record_status": "validated",
+  "product_status": "active",
+  "is_demo": false,
+  "form_factors": [
+    "virtual",
+    "physical"
+  ],
+  "custody": "custodial",
+  "funding": {
+    "mechanism": "unknown",
+    "conversion": "unknown",
+    "supported_assets_note": "The help centre describes a prefunded model ('the amount will be deducted directly from your Personal account balance'; 'Fund your account with crypto or fiat'; fees quoted in USDT), while the Karta Spend Card Terms (effective 2026-05-05) describe a zero-interest credit account with collateral, periodic statements and a minimum payment, and list 'Supported Blockchains' (Ethereum, Polygon, Optimism, Arbitrum). Which assets fund the card, at what rate they are converted and when, is not stated on any page read → mechanism and conversion unknown.",
+    "evidence": [
+      "ev-karta-card-terms",
+      "ev-karta-how-to-use",
+      "ev-karta-what-is"
+    ]
+  },
+  "credit_terms": {
+    "apr_percent": 0,
+    "ltv_percent": "unknown",
+    "liquidation_risk": "Terms: 'Zero [0%] interest on all purchases' (Karta reserves the right to introduce interest for new purchases later); 'Liquidation penalty: up to $35' and 'Collateral' are defined but no loan-to-value, margin or liquidation trigger is published. Late payment up to $40, returned payment up to $29 (section 6.1(b) also prints '$00.00').",
+    "evidence": [
+      "ev-karta-card-terms"
+    ]
+  },
+  "variants": [
+    {
+      "id": "karta-card-international",
+      "region_label": "International (outside the United States; 35 countries excluded)",
+      "currency": "USD",
+      "eligibility": {
+        "residence_allowed": [],
+        "residence_excluded": [
+          "AO",
+          "BY",
+          "BF",
+          "CM",
+          "CN",
+          "CD",
+          "CU",
+          "HT",
+          "IN",
+          "ID",
+          "IR",
+          "IQ",
+          "IL",
+          "ML",
+          "MZ",
+          "MM",
+          "NA",
+          "NP",
+          "NI",
+          "NG",
+          "KP",
+          "PS",
+          "RU",
+          "ZA",
+          "SS",
+          "LK",
+          "SY",
+          "TZ",
+          "TR",
+          "UA",
+          "US",
+          "VE",
+          "VN",
+          "YE",
+          "ZW"
+        ],
+        "default_for_unlisted": "to_confirm",
+        "nationality_restrictions_note": "Card terms require the cardholder to represent that they are 'not a United States citizen'; the card is 'intended for those outside of the United States'. Minimum age 18 (help centre).",
+        "usage_note": "No positive country list is published: the help centre says the card is 'available to citizens and residents of most countries, with the exception of those listed in our unsupported countries list' (35 countries, undated, 'Updated this week' on 2026-12-01). The list does not say whether it applies to residence or citizenship. A separate 7-country list (SY, IR, CU, KP, RU, UA, VE) covers where issued cards cannot be used. Unlisted countries are to be confirmed, never assumed eligible.",
+        "evidence": [
+          "ev-karta-unsupported-countries",
+          "ev-karta-who-can-get",
+          "ev-karta-countries-no-use",
+          "ev-karta-card-terms"
+        ],
+        "status": "verified"
+      },
+      "kyc": {
+        "initial_verification": "required",
+        "editorial_level": "standard",
+        "requirements": [
+          "id_document"
+        ],
+        "stages_note": "Sign-up in a Telegram bot ('Open the Telegram bot' → 'Start the app inside the bot' → 'Complete the verification' → 'Get your card'); the card is issued only 'once your verification for card issuing is approved'. Accepted documents: passport, ID card, driver's licence, residence permit (Sumsub). Selfie and proof of address are not mentioned on the pages read; the billing address is taken from the KYC process.",
+        "evidence": [
+          "ev-karta-how-to-get",
+          "ev-karta-kyc-documents",
+          "ev-karta-managing-card"
+        ],
+        "status": "verified"
+      },
+      "tiers": [
+        {
+          "id": "standard",
+          "name": "Karta Personal",
+          "access": {
+            "type": "free",
+            "note": "'No monthly fees. No annual fees. No inactivity fees.' (help centre). The card terms reserve the right to add periodic or service fees on 30 days' notice.",
+            "status": "verified",
+            "evidence": [
+              "ev-karta-fees"
+            ]
+          },
+          "fees": [
+            {
+              "type": "issuance",
+              "kind": "fixed",
+              "amount": {
+                "amount": 5,
+                "currency": "USD"
+              },
+              "conditions": "Virtual card issuance '5 USDT instead of 30' (undated discount framing; amount recorded in USD at the 1:1 USDT quotation used by the page). Virtual reissuance 15 USDT; plastic card issuance 99 USDT; metal card issuance 299 (no unit printed).",
+              "status": "verified",
+              "evidence": [
+                "ev-karta-fees"
+              ]
+            },
+            {
+              "type": "delivery",
+              "kind": "unknown",
+              "status": "unknown"
+            },
+            {
+              "type": "subscription",
+              "kind": "none",
+              "period": "month",
+              "conditions": "'No monthly fees. No annual fees. No inactivity fees.' (help centre fee article, 'Updated this week' on 2026-12-01).",
+              "status": "verified",
+              "evidence": [
+                "ev-karta-fees"
+              ]
+            },
+            {
+              "type": "conversion",
+              "kind": "percent",
+              "percent": 1.5,
+              "period": "per_transaction",
+              "conditions": "'Card payments: 1.5%' on every card payment (help centre fee table). The card terms do not mention a per-payment fee.",
+              "status": "verified",
+              "evidence": [
+                "ev-karta-fees"
+              ]
+            },
+            {
+              "type": "fx",
+              "kind": "percent",
+              "percent": 3,
+              "period": "per_transaction",
+              "conditions": "Modelled from the governing dated terms: 'Foreign Exchange Fee (non USD): up to 3%' plus 'Cross Border Fee: up to 3%' ('Foreign Transaction Fees up to 3%'). The help centre fee article instead states only that 'Visa applies an additional 1% international transaction fee' for non-USD payments and withdrawals. Recorded as 3% (least favourable, terms-based); see contradiction note.",
+              "status": "contradictory",
+              "evidence": [
+                "ev-karta-card-terms",
+                "ev-karta-fees"
+              ]
+            },
+            {
+              "type": "atm_withdrawal",
+              "kind": "fixed_plus_percent",
+              "amount": {
+                "amount": 1,
+                "currency": "USD"
+              },
+              "percent": 2.5,
+              "period": "per_transaction",
+              "conditions": "'ATM withdrawal (successful): $1 + 2.5%'; declined withdrawal $1. 'ATM operators may charge their own additional fee.' The terms state that cash advances are 'not available' — see contradiction note.",
+              "status": "contradictory",
+              "evidence": [
+                "ev-karta-fees",
+                "ev-karta-card-terms"
+              ]
+            },
+            {
+              "type": "topup",
+              "kind": "unknown",
+              "status": "unknown"
+            }
+          ],
+          "rewards": [],
+          "limits": [],
+          "mobile_wallets": [
+            "apple_pay",
+            "google_pay"
+          ],
+          "mobile_wallets_status": "verified"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-karta-fees",
+      "url": "https://intercom.help/karta-personal/en/articles/10495289-are-there-any-fees-for-spending",
+      "title": "Are there any fees for spending? | Karta Personal Help Center ('Updated this week' on 2026-12-01)",
+      "source_type": "pricing_page",
+      "excerpt": "'No monthly fees. No annual fees. No inactivity fees.' Table: Virtual Card Issuance '5 USDT instead of 30'; Virtual Card Reissuance 15 USDT; Plastic Card Issuance 99 USDT; Metal 299; Card payments 1.5%; ATM withdrawal (successful) $1 + 2.5%; ATM withdrawal (declined) $1. 'Visa applies an additional 1% international transaction fee' for non-USD payments. No top-up fee stated.",
+      "accessed_at": "2026-12-01T05:31:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "currency": "USD",
+        "note": "Amounts quoted in USDT; recorded 1:1 in USD."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-karta-card-terms",
+      "url": "https://legal.karta.io/b2c-card-terms",
+      "title": "Karta Spend Card Terms — Karta Legal Documents (effective 2026-05-05; fee table 'accurate as of February 20, 2025')",
+      "source_type": "official_terms",
+      "excerpt": "'Karta Finance Inc'; 'The issuer for this card program is Third National'; cardholder 'not a United States citizen', card 'intended for those outside of the United States'. 'Zero [0%] interest on all purchases'; FX fee (non USD) up to 3%; cross-border fee up to 3%; late payment up to $40; returned payment up to $29; liquidation penalty up to $35; cash advances not available. Law: Puerto Rico.",
+      "accessed_at": "2026-12-01T05:36:00Z",
+      "effective_from": "2026-05-05",
+      "expires_at": null,
+      "scope": {},
+      "verification": "contradictory",
+      "contradiction_note": "The terms describe a credit account (creditor, collateral, statements, minimum payment, 0% interest) and say cash advances are not available, while the help centre describes spending 'deducted directly from your Personal account balance' and prices ATM withdrawals. The terms price FX at up to 3% + up to 3% cross-border; the help centre mentions only Visa's 1% international fee. The dated terms govern; the help-centre values are recorded as the operator's own description."
+    },
+    {
+      "id": "ev-karta-managing-card",
+      "url": "https://intercom.help/karta-personal/en/articles/10429189-managing-your-card",
+      "title": "Managing Your Card | Karta Personal Help Center",
+      "source_type": "help_center",
+      "excerpt": "Issuing country 'Puerto Rico (USA)'; issuing bank 'Third National Bank'; main currency USD; 'Currency conversion fees will be applied automatically' (no amount); 3D Secure via one-time code; billing address taken from the KYC process; card shown as 'Visa Virtual'.",
+      "accessed_at": "2026-12-01T05:36:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-karta-unsupported-countries",
+      "url": "https://intercom.help/karta-personal/en/articles/10473275-unsupported-countries-list-and-other-limits",
+      "title": "Unsupported Countries List and Other Limits | Karta Personal Help Center ('Updated this week' on 2026-12-01)",
+      "source_type": "eligibility_page",
+      "excerpt": "'we do not support issuing cards in the following countries' — 35 named: AO, BY, BF, CM, CN (mainland), CD, CU, HT, IN, ID, IR, IQ, IL, ML, MZ, MM, NA, NP, NI, NG, KP, PS, RU, ZA, SS, LK, SY, TZ, TR, UA, US, VE, VN, YE, ZW (ISO mapping ours). 'The minimum age to get the card is 18 years old.' No spend/ATM limits despite the title.",
+      "accessed_at": "2026-12-01T05:40:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-karta-who-can-get",
+      "url": "https://intercom.help/karta-personal/en/articles/10531752-who-can-get-a-karta-personal-card",
+      "title": "Who Can Get a Karta Personal Card? | Karta Personal Help Center (updated 2025-10-20)",
+      "source_type": "eligibility_page",
+      "excerpt": "'available to citizens and residents of most countries, with the exception of those listed in our unsupported countries list' — the list itself is not on this page ('contact our Support Team').",
+      "accessed_at": "2026-12-01T05:34:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-karta-countries-no-use",
+      "url": "https://intercom.help/karta-personal/en/articles/12741031-countries-where-the-card-doesn-t-work",
+      "title": "Countries Where the Card Doesn't Work | Karta Personal Help Center (updated 2025-11-04)",
+      "source_type": "eligibility_page",
+      "excerpt": "'countries where Karta cards cannot be used, even if they were successfully issued elsewhere': Syria, Iran, Cuba, North Korea (DPRK), Russia, Ukraine, Venezuela — all payments and ATM withdrawals 'automatically declined'.",
+      "accessed_at": "2026-12-01T05:40:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-karta-how-to-get",
+      "url": "https://intercom.help/karta-personal/en/articles/10552167-how-to-get-a-karta-personal-card",
+      "title": "How to Get a Karta Personal Card | Karta Personal Help Center (updated 2025-11-10)",
+      "source_type": "help_center",
+      "excerpt": "Steps: 'Open the Telegram bot', 'Start the app inside the bot', 'Complete the verification', 'Get your card'. 'Once your verification for card issuing is approved, your card will be automatically issued in your account!'",
+      "accessed_at": "2026-12-01T05:31:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-karta-kyc-documents",
+      "url": "https://intercom.help/karta-personal/en/articles/10476379-which-documents-are-accepted-for-identity-verification",
+      "title": "Which Documents Are Accepted for Identity Verification? | Karta Personal Help Center (updated 2025-09-24)",
+      "source_type": "help_center",
+      "excerpt": "Accepted: Passport, ID card, Driver's license, Residence permit; refers to the verification provider's (Sumsub) supported-documents list. Selfie / proof of address not mentioned.",
+      "accessed_at": "2026-12-01T05:34:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-karta-what-is",
+      "url": "https://intercom.help/karta-personal/en/articles/10419626-what-is-karta-personal",
+      "title": "What is Karta Personal? | Karta Personal Help Center (updated 2026-04-17)",
+      "source_type": "help_center",
+      "excerpt": "'an app that lets you manage digital assets, fund your card, and make payments in one place'; 'Karta Visa Card' usable online or in-store and linkable to Apple Pay or Google Pay; 'Fund your account with crypto or fiat'; Telegram integration. No fees, assets or issuer named.",
+      "accessed_at": "2026-12-01T05:34:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-karta-how-to-use",
+      "url": "https://intercom.help/karta-personal/en/articles/10540145-how-do-i-use-the-karta-personal-card",
+      "title": "How do I use the Karta Personal Card? | Karta Personal Help Center (updated 2025-02-28)",
+      "source_type": "help_center",
+      "excerpt": "'Just make a purchase, either online or through Apple Pay or Google Pay, and the amount will be deducted directly from your Personal account balance.'",
+      "accessed_at": "2026-12-01T05:34:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-karta-not-a-bank",
+      "url": "https://intercom.help/karta-personal/en/articles/10460871-is-karta-personal-a-bank",
+      "title": "Is Karta Personal a bank? | Karta Personal Help Center (updated 2025-02-28)",
+      "source_type": "help_center",
+      "excerpt": "'We're a financial technology company' — not a bank; no legal entity, licence or issuer named on this page.",
+      "accessed_at": "2026-12-01T05:34:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-karta-referral-how",
+      "url": "https://intercom.help/karta-personal/en/articles/11961429-how-the-referral-program-works",
+      "title": "How the Referral Program Works | Karta Personal Help Center (updated 2025-11-26)",
+      "source_type": "affiliate_program",
+      "excerpt": "Reward currency 'Karat' ('1 Karat = 0.01 USDT'); 'One-time bonus: 500 Karat ($5) for each friend who joins and issues their virtual card'; 'Ongoing bonus: 25% in Karat every time your friend spends' (examples: $100 spent → 25 Karat; $2,000/month → 500 Karat); claimable 'usually within ~3 days'. Referee reward not stated.",
+      "accessed_at": "2026-12-01T05:40:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    }
+  ],
+  "links": {
+    "official_url": "https://karta.io/",
+    "affiliate": {
+      "program_id": "karta-referral",
+      "status": "identified",
+      "url": null
+    }
+  },
+  "freshness": {
+    "last_content_verified_at": "2026-12-01T05:40:00Z",
+    "last_auto_check_at": null
+  },
+  "changelog": [
+    {
+      "date": "2026-12-01T05:50:00Z",
+      "field": "*",
+      "reason": "Initial record from 12 official Karta pages read by the unattended research run (Karta Personal help centre on intercom.help: fees, unsupported-countries list, countries where the card doesn't work, who can get the card, how to get it, accepted KYC documents, what is Karta Personal, how to use the card, is Karta a bank, managing your card, referral programme ×3; legal.karta.io Karta Spend Card Terms effective 2026-05-05) — single read; second independent read ≥ 24 h later required before publication. Telegram-bot-issued Visa card, operator Karta Finance Inc, issuer Third National (Puerto Rico), USD. Fees: virtual issuance 5 USDT ('instead of 30'), card payments 1.5%, ATM $1 + 2.5%, no monthly/annual/inactivity fee. UNKNOWN: delivery fee, top-up fee, funding mechanism and conversion, spend/ATM limits, LTV/collateral rules, whether the 35-country list is residence- or citizenship-based, legal entity jurisdiction/registration. CONTRADICTIONS recorded: credit-account terms vs balance-deduction help centre; FX up to 3% + 3% (terms) vs Visa 1% (help centre); cash advances 'not available' (terms) vs priced ATM withdrawals (help centre); terms effective 2026-05-05 but fee table 'accurate as of February 20, 2025'. Not read: legal.karta.io/b2c-legal-agreements (prohibited activities), the User Agreement and Privacy Policy (named without URL), the Rain 'Dashboard Agreement' linked from the terms. A separate 'Karta consumer card' (conkarta.com, card-member agreements naming Third National, US credit product) surfaced in search and was not read — possibly a distinct product of the same group.",
+      "evidence": [
+        "ev-karta-fees",
+        "ev-karta-card-terms",
+        "ev-karta-unsupported-countries"
+      ],
+      "actor": "claude"
+    }
+  ],
+  "editorial": {
+    "summary": "Telegram-based Visa card from Karta Finance Inc, issued by Third National (Puerto Rico) for people outside the United States, priced in USD/USDT: 5 USDT virtual issuance, 1.5% on every card payment, $1 + 2.5% at ATMs, no monthly fee. The dated card terms describe a zero-interest credit account with collateral rather than a prepaid balance, and price foreign-currency spending at up to 3% (+ up to 3% cross-border) where the help centre mentions only Visa's 1%.",
+    "good_for": [
+      "Users outside the 35 excluded countries who want a USD Visa card issued through Telegram with Apple Pay / Google Pay",
+      "People who value a published, simple fee table (1.5% per payment, no monthly fee)"
+    ],
+    "not_for": [
+      "US citizens (excluded by the terms) and residents of the 35 unsupported countries, including India, Nigeria, South Africa, Turkey, Ukraine and Vietnam",
+      "Anyone expecting cashback (none documented)",
+      "Frequent non-USD spending: up to 3% FX + up to 3% cross-border per the terms"
+    ],
+    "watch_outs": [
+      "The Karta Spend Card Terms (effective 2026-05-05) define a credit relationship (Karta is the creditor, collateral, statements, liquidation penalty up to $35, late fee up to $40) — the help centre presents the product as a prefunded balance. We model the governing terms.",
+      "The '5 USDT instead of 30' issuance price is framed as a discount with no end date.",
+      "Top-up/funding fees and conversion mechanics are not published — treated as unknown, not free.",
+      "No positive country list exists; only an exclusion list that does not say whether it applies to residence or citizenship.",
+      "Fee table in the terms is 'accurate as of February 20, 2025' although the terms are effective 2026-05-05."
+    ]
+  }
+}
