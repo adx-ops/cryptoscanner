@@ -16,7 +16,7 @@
   "paid_action": "Share of fee revenue: trading fees, credit interest/loan volume, yield, futures; 'Nexo Card transactions' listed without a rate.",
   "validation_conditions": "Not stated.",
   "commission": {
-    "model_note": "Up to 50% of fee revenue ecosystem-wide: up to 50% of trading fees (Exchange), up to 50% of interest revenue or up to 4% of loan volume originated (credit), up to 10% of yield accrued, up to 50% of futures trading fees; private-client commissions \"tailored\". Nexo Card: \"Earn with every transaction your clients make with the Nexo Card\" — no rate. Rates \"subject to change\", vary by region and loyalty tier, maximums may depend on additional criteria. Page data \"as of Q2 2026\".",
+    "model_note": "Up to 50% of fee revenue ecosystem-wide: up to 50% of trading fees (Exchange), up to 50% of interest revenue or up to 4% of loan volume originated (credit), up to 10% of yield accrued, up to 50% of futures trading fees; private-client commissions \"tailored\". Nexo Card: \"Earn with every transaction your clients make with the Nexo Card\" — no rate. Rates \"subject to change\", vary by region and loyalty tier, maximums may depend on additional criteria. Page data \"as of Q3 2026\" (was Q2 2026 on 2026-11-10).",
     "status": "verified"
   },
   "attribution": {
@@ -42,7 +42,7 @@
     "postback": false,
     "status": "hypothesis"
   },
-  "rules_note": "Affiliate track on Impact; Business track on Nexo Partner Portal. Some products cannot be advertised freely; no channel rules published.",
+  "rules_note": "Affiliate track on Impact; Business track on Nexo Partner Portal. Some products cannot be advertised freely; no channel rules published; no affiliate terms link on either page. EEA page (nexo.com/eea/affiliate, read 2026-12-01): same affiliate text; adds that in the EEA custody, trading and futures are provided by Tangany and DLT Securities GmbH under MiCA/MiFID II and that the Nexo Card is issued by DiPocket UAB (Bank of Lithuania licence 75); the only terms link is the MiCA product disclosures, not affiliate terms.",
   "allowed_countries_note": "Not stated; product availability varies by jurisdiction.",
   "evidence": [
     {
@@ -56,8 +56,20 @@
       "title": "Nexo Affiliate Program page + FAQ (re-read 2026-11-10; \"Latest available data as of Q2 2026\")",
       "accessed_at": "2026-11-10T04:55:00Z",
       "excerpt": "Two tracks (Impact / Partner Portal); up to 50% of trading fees, up to 50% of interest or 4% of loan volume, up to 10% of yield, up to 50% of futures fees; Nexo Card transactions commissionable without a stated rate; bank transfer or crypto, withdrawals typically once every 30 days; no country list, no prohibited-methods list, no attribution window. All previously recorded values confirmed."
+    },
+    {
+      "url": "https://nexo.com/affiliate",
+      "title": "Nexo Affiliate Program page + FAQ (third read 2026-12-01; \"Latest available data as of Q3 2026\")",
+      "accessed_at": "2026-12-01T04:30:00Z",
+      "excerpt": "Confirmed: Business track (Partner Portal) and Affiliate track (Impact); up to 50 % of trading fees, up to 50 % of interest or 4 % of loan volume, up to 10 % of yield, up to 50 % of futures fees; Nexo Card transactions commissionable without a rate; bank transfer or crypto, withdrawals every 30 days; reply within one business day; data now as of Q3 2026; no country list or terms link."
+    },
+    {
+      "url": "https://nexo.com/eea/affiliate",
+      "title": "Nexo Affiliate Program — EEA page (first read 2026-12-01)",
+      "accessed_at": "2026-12-01T04:30:00Z",
+      "excerpt": "Identical affiliate text and rates; adds EEA regulatory wording: custody/trading/futures by Tangany and DLT Securities GmbH under MiCA and MiFID II; Nexo Card issued by DiPocket UAB (Bank of Lithuania licence 75); links the MiCA legal disclosures (nexo.com/terms?id=terms-and-disclosures-mica), no affiliate terms."
     }
   ],
   "verification": "verified",
-  "notes": "Card eligibility itself needs >$5,000 portfolio for cashback; commission depends on referred users' fee-generating activity. 2026-11-10: second read — every recorded value confirmed; the card rate is still unpublished."
+  "notes": "Card eligibility itself needs >$5,000 portfolio for cashback; commission depends on referred users' fee-generating activity. 2026-11-10: second read — every recorded value confirmed; the card rate is still unpublished. 2026-12-01: third read, unchanged apart from the data date (Q3 2026); EEA page read for the first time (same programme, EEA issuer/provider wording)."
 }

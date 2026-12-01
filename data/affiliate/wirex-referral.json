@@ -36,7 +36,7 @@
     "postback": false,
     "status": "hypothesis"
   },
-  "rules_note": "Two distinct schemes now documented: (a) a publisher Affiliates Program on Impact (help-centre FAQ, no T&C link, no last-updated date, ©2026) and (b) the personal Earn Bitcoin referral requiring an active card (recorded 2026-10-26). Commission figures for (a) are not public. Separate refer-a-friend promotions have their own T&C pages (help centre articles 1454, 1534, 1323).",
+  "rules_note": "Three distinct schemes now documented: (a) a publisher Affiliates Program on Impact (help-centre FAQ 1325, no T&C link, no last-updated date, ©2026; re-read 2026-12-01 unchanged), (b) the personal Earn Bitcoin referral requiring an active card (recorded 2026-10-26; wirexapp.com/affiliate not readable on 2026-11-10 and 2026-12-01), and (c) the consumer Refer-a-Friend scheme (help-centre FAQ 1324, read 2026-12-01): referrer and referee each earn $10 when the referee deposits over $100 into an X-Account Plus and $30 for deposits over $500, paid instantly, valid Wirex account required, no referral limit. Separate refer-a-friend promotions have their own T&C pages (help centre articles 1454, 1534, 1323).",
   "allowed_countries_note": "Not stated.",
   "evidence": [
     {
@@ -56,8 +56,26 @@
       "title": "Introducing the Wirex Affiliates Program (official blog, undated — press release dated April 2023)",
       "accessed_at": "2026-11-10T04:55:00Z",
       "excerpt": "'up to $50 per customer' for every user that signs up and uses Multiply, X-Accounts or DUO or makes a debit-card transaction; unified dashboard; sign-up at wirexapp.com/affiliate. Context only — figures possibly outdated."
+    },
+    {
+      "url": "https://help.wirexapp.com/article/wirex-affiliate-faq-1325",
+      "title": "Wirex affiliate FAQ (help centre; re-read 2026-12-01, unchanged)",
+      "accessed_at": "2026-12-01T04:30:00Z",
+      "excerpt": "Confirmed: individual and business affiliates; same terms for all regardless of size; Impact (Create a Link); approval typically within five business days; Offline and Other partner types not accepted; actions within 72 h, fee revenue by the 15th, payments processed 14 days later on the 29th; same device/browser, Brave/Tor incompatible; no rates, payout method, T&C link or date."
+    },
+    {
+      "url": "https://blog.wirexapp.com/help/article/wirex-refer-a-friend-faq-1324",
+      "title": "Wirex refer-a-friend FAQ (help centre mirror on blog.wirexapp.com, undated, page possibly truncated)",
+      "accessed_at": "2026-12-01T04:30:00Z",
+      "excerpt": "Consumer scheme, not the affiliate programme: 'The referrer and the referree will earn $10 for every referree that deposits over $100 in an X-Account Plus, and $30 for every referree who deposits more than $500'; paid instantly on the eligible event; valid Wirex account required; no limit on referrals; no card requirement, no T&C link, no date."
+    },
+    {
+      "url": "https://wirexapp.com/blog/post/introducing-the-wirex-affiliates-program-0735",
+      "title": "Introducing the Wirex Affiliates Program (official blog, undated; re-read 2026-12-01, unchanged)",
+      "accessed_at": "2026-12-01T04:30:00Z",
+      "excerpt": "'Earn up to $50 per customer' for every user that signs up and uses Multiply, X-Accounts or DUO or makes a debit-card transaction; 'unlimited rewards'; 'commissions for every active client you refer' (active undefined); sign-up at wirexapp.com/affiliate (unreadable). Context only — figures possibly outdated."
     }
   ],
   "verification": "contradictory",
-  "notes": "Personal referral, not a publisher programme: requires David to be a Wirex customer. Decision needed before any use. 2026-11-10: the help centre documents a publisher Affiliates Program on Impact open to individuals and businesses — a publisher route exists after all (status stays identified; no application made). Commission terms are not public: they must be read inside Impact after acceptance. The Earn Bitcoin page (wirexapp.com/affiliate) could not be re-fetched this run."
+  "notes": "Personal referral, not a publisher programme: requires David to be a Wirex customer. Decision needed before any use. 2026-11-10: the help centre documents a publisher Affiliates Program on Impact open to individuals and businesses — a publisher route exists after all (status stays identified; no application made). Commission terms are not public: they must be read inside Impact after acceptance. 2026-12-01: affiliate FAQ and launch post re-read, every recorded value confirmed; refer-a-friend FAQ ($10 / $30 on X-Account Plus deposits) read for the first time — a third, consumer scheme; wirexapp.com/affiliate (Earn Bitcoin page) still not readable (fetcher permission), so the 10 % / 5 % figures remain unverified since 2026-10-26 → contradictory kept."
 }

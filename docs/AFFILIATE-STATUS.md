@@ -2,25 +2,27 @@
 
 Maintained by the unattended affiliate run (prompt: scheduled task "affiliate run"; the prompt file `agents/affiliate-run.md` does not exist yet — the run follows the hard rules embedded in the task). Source of truth is `data/affiliate/*.json`; this page is a derived summary: the block between the `affiliate-status:generated` markers is rewritten by `npm run affiliate-status` (`scripts/affiliate-status.ts`, no network), the rest is written by the run. Commissions never touch ranking (CLAUDE.md). The run never applies, never creates accounts, never contacts anyone, never accepts terms, never invents codes or links, never changes `our_status`.
 
-Last run: 2026-11-24 (branch `agent/affiliate-2026-11-24`).
+Last run: 2026-12-01 (branch `agent/affiliate-2026-12-01`).
 
 ## Matrix
 
 <!-- affiliate-status:generated -->
-Matrix generated on 2026-11-24 from `data/affiliate/*.json` and `data/cards/*.json` (37 programmes) by `npm run affiliate-status`.
+Matrix generated on 2026-12-01 from `data/affiliate/*.json` and `data/cards/*.json` (47 programmes) by `npm run affiliate-status`.
 
 | Programme | Provider | Type | our_status | Commission status | Last official read | Linked card(s) |
 |---|---|---|---|---|---|---|
-| bitget-wallet-affiliate | bitget-wallet | hybrid | identified | hypothesis | 2026-11-10 | bitget-wallet-card (validated) |
-| bitpanda-affiliate | bitpanda | hybrid | identified | unknown | 2026-11-10 | bitpanda-card (published) |
+| bitget-wallet-affiliate | bitget-wallet | hybrid | identified | hypothesis | 2026-12-01 | bitget-wallet-card (validated) |
+| bitpanda-affiliate | bitpanda | hybrid | identified | contradictory | 2026-12-01 | bitpanda-card (published) |
 | bleap-ambassador | bleap | unknown | identified | unknown | 2026-11-24 | bleap-card (validated) |
-| bybit-affiliate | bybit | revenue_share | terms_verified | verified | 2026-11-10 | bybit-card-eu (validated) |
+| bybit-affiliate | bybit | revenue_share | terms_verified | verified | 2026-12-01 | bybit-card-eu (validated) |
 | coca-referral | coca | personal_referral | identified | verified | 2026-11-24 | coca-card (published) |
 | coinbase-affiliate | coinbase | revenue_share | identified | verified | 2026-11-17 | coinbase-card (needs_review) |
 | coinjar-affiliate | coinjar | revenue_share | identified | verified | 2026-11-19 | coinjar-card (published) |
 | coinspot-affiliate | coinspot | revenue_share | identified | verified | 2026-11-20 | coinspot-card (needs_review) |
-| crypto-com-affiliate | crypto-com | hybrid | terms_verified | verified | 2026-11-10 | crypto-com-visa-card (validated), crypto-com-visa-credit-card-us (published) |
+| crypto-com-affiliate | crypto-com | hybrid | terms_verified | verified | 2026-12-01 | crypto-com-visa-card (validated), crypto-com-visa-credit-card-us (published) |
 | cryptomus-affiliate | cryptomus | revenue_share | identified | verified | 2026-11-18 | — |
+| deblock-referral | deblock | personal_referral | identified | verified | 2026-11-27 | deblock-card (validated) |
+| ethena-pay-referral | ethena-pay | personal_referral | identified | verified | 2026-11-24 | ethena-pay-spend-card (validated) |
 | ether-fi-affiliate | ether-fi | hybrid | accepted | verified | 2026-11-17 | ether-fi-cash (published) |
 | exactly-referral | exactly | personal_referral | identified | verified | 2026-11-11 | exa-card (needs_review) |
 | fold-affiliate | fold | cpa | identified | hypothesis | 2026-11-19 | fold-bitcoin-credit-card (validated) |
@@ -32,21 +34,29 @@ Matrix generated on 2026-11-24 from `data/affiliate/*.json` and `data/cards/*.js
 | kraken-affiliate | kraken | hybrid | identified | verified | 2026-11-24 | krak-card (validated) |
 | kripicard-affiliate | kripicard | unknown | identified | unknown | 2026-11-16 | kripicard (validated) |
 | kucoin-affiliate | kucoin | revenue_share | identified | hypothesis | 2026-11-16 | kucard (validated) |
+| ledger-affiliate | crypto-life | publisher_affiliate | identified | unknown | 2026-11-25 | ledger-cl-card (validated) |
+| lemon-referral | lemon | personal_referral | identified | unknown | 2026-11-26 | lemon-card (validated) |
+| maxswap-affiliate | maxswap | unknown | identified | unknown | 2026-11-27 | maxswap-virtual-card (validated) |
 | mexc-affiliate | mexc | revenue_share | identified | hypothesis | 2026-11-23 | mexc-card (validated) |
 | netcoins-affiliate | netcoins | cpa | identified | verified | 2026-11-20 | netcoins-prepaid-mastercard (validated) |
-| nexo-affiliate | nexo | revenue_share | terms_verified | verified | 2026-11-10 | nexo-card (published) |
+| nexo-affiliate | nexo | revenue_share | terms_verified | verified | 2026-12-01 | nexo-card (published) |
 | okx-affiliate | okx | revenue_share | terms_verified | verified | 2026-11-16 | okx-card (validated) |
 | oobit-referral | oobit | personal_referral | identified | contradictory | 2026-11-24 | oobit-crypto-card (validated) |
+| phantom-referral | phantom | hybrid | identified | unknown | 2026-12-01 | phantom-cash-card (validated) |
+| pionex-affiliate | pionex | revenue_share | terms_verified | verified | 2026-11-30 | pionex-card (validated) |
 | plasma-one-referral | plasma | personal_referral | accepted | contradictory | 2026-11-24 | plasma-one-card (published) |
 | redotpay-affiliate | redotpay | hybrid | terms_verified | hypothesis | 2026-11-17 | redotpay-card (published) |
 | revolut-affiliate | revolut | publisher_affiliate | identified | unknown | 2026-11-13 | revolut-crypto-card (needs_review) |
+| ripio-referral | ripio | personal_referral | identified | verified | 2026-11-30 | ripio-card (validated) |
+| safepal-affiliate | safepal | publisher_affiliate | identified | verified | 2026-11-25 | safepal-card (validated) |
 | shakepay-referral | shakepay | personal_referral | identified | verified | 2026-11-17 | shakepay-card (published) |
 | solcard-referral | solcard | revenue_share | identified | verified | 2026-11-10 | solcard (published) |
 | tangem-referral | tangem | hybrid | identified | unknown | 2026-11-23 | tangem-pay-card (validated) |
+| thorwallet-referral | thorwallet | hybrid | identified | hypothesis | 2026-11-24 | thorwallet-card (validated) |
 | tria-ambassador | tria | hybrid | identified | hypothesis | 2026-11-24 | tria-card (validated) |
 | tuyo-ambassador | tuyo | personal_referral | identified | hypothesis | 2026-11-12 | tuyo-card (validated) |
 | uphold-affiliate | uphold | publisher_affiliate | identified | unknown | 2026-11-17 | uphold-card (validated) |
-| wirex-referral | wirex | publisher_affiliate | identified | contradictory | 2026-11-10 | wirex-card (published) |
+| wirex-referral | wirex | publisher_affiliate | identified | contradictory | 2026-12-01 | wirex-card (published) |
 | xapo-bank-referral | xapo-bank | personal_referral | identified | verified | 2026-11-10 | xapo-bank-card (validated) |
 
 Monetised links live (status `accepted`, URL present): ether-fi-cash, plasma-one-card. All other cards route to the official site, labelled "not an affiliate link".
@@ -56,9 +66,22 @@ Published or validated cards without any programme record: avalanche-card (valid
 
 ## Programmes that pay on card activity (relevant to a card comparator)
 
-ether.fi (accepted, live; official Affiliate Program Terms effective 2026-04-23 read on 2026-11-17 — paid ads need authorisation, 90-day link window, > $1 monthly threshold), RedotPay (terms_verified; card-order commission + payment commission + 10 % secondary, rates still only in images), KAST (identified 2026-11-17: an approval-based Affiliate Program now exists under official terms effective 2026-05-08; rates on product pages after approval; the personal Referral Program pays $50 + $50 on $600 / +$1,000 spend milestones within 45 days, $100 Premium / $1,000 Private), Bitget Wallet (identified: 2–5 USDT per first card payment, 20–50 % physical-card activation, 0.10–0.30 % of card spend), Tria (identified; portal read 2026-11-24: card sales + card spend + futures fees, stablecoin payouts weekly/monthly, Season-3 Silver-1 tier = 25 % on membership sales + 0.10 % on card spend + 10 % of futures fees, other tiers in images; help centre says second-level 10 %, the Season-3 article says direct only), Nexo (card transactions commissionable, rate unpublished), Plasma One (personal referral, live; Addendum now at plasma.org/plasma-one-rewards, tiers marketed as Standard/Premium/Platinum while the Addendum says Lite/Core/Platinum), Solcard, Xapo Bank, Exactly, Jupiter, Tuyo, COCA ($20 + $10, but mass distribution via public forums or paid ads prohibited), Oobit (new Referral Terms effective 2026-11-08: USD 15 per qualified invitee, cap USD 1,500, personal and non-commercial — 'Authorized Partners' only under a separate written agreement, no public route), Bleap (Referrals T&Cs 2026-05-25: no commercial referral activity without express permission; Ambassador page moved to old.bleap.finance, still unread) — personal referral records, see matrix. Crypto.com, Bybit, Coinbase (50 % of trading fees for 3 months; EU/EEA MiFID traffic "different commission structures" by arrangement), Kraken (Krak card still 'coming soon' for commissions on 2026-11-24; Affiliate Agreement: Payward, Inc., clawbacks, no cookie window), KuCoin, OKX pay on trading activity, not on cards. Gemini pays $25 per trading account and explicitly excludes marketing affiliates from its credit-card referral offer. Uphold's personal Referral Program (US/LatAm only, "Not available in Europe") pays on funding + conversion, not on the card; its Affiliate Program page is still unreadable to the fetcher. Wirex's publisher programme (Impact) pays "up to $50 per customer" per the 2023 launch post — current figures not public.
+ether.fi (accepted, live; official Affiliate Program Terms effective 2026-04-23 read on 2026-11-17 — paid ads need authorisation, 90-day link window, > $1 monthly threshold), RedotPay (terms_verified; card-order commission + payment commission + 10 % secondary, rates still only in images), KAST (identified 2026-11-17: an approval-based Affiliate Program now exists under official terms effective 2026-05-08; rates on product pages after approval; the personal Referral Program pays $50 + $50 on $600 / +$1,000 spend milestones within 45 days, $100 Premium / $1,000 Private), Bitget Wallet (identified; affiliate tiers re-confirmed 2026-12-01: 2–5 USDT per first card payment, 20–50 % physical-card activation = 9.8–24.5 USDT, 0.10–0.30 % of card spend, +10 % secondary; the separate in-app Card Referral Program pays 2–4 USDC + 0.10–0.20 %), Tria (identified; portal read 2026-11-24: card sales + card spend + futures fees, stablecoin payouts weekly/monthly, Season-3 Silver-1 tier = 25 % on membership sales + 0.10 % on card spend + 10 % of futures fees, other tiers in images; help centre says second-level 10 %, the Season-3 article says direct only), Nexo (card transactions commissionable, rate unpublished; page data now 'as of Q3 2026'), Plasma One (personal referral, live; Addendum now at plasma.org/plasma-one-rewards, tiers marketed as Standard/Premium/Platinum while the Addendum says Lite/Core/Platinum), Solcard, Xapo Bank, Exactly, Jupiter, Tuyo, COCA ($20 + $10, but mass distribution via public forums or paid ads prohibited), Oobit (new Referral Terms effective 2026-11-08: USD 15 per qualified invitee, cap USD 1,500, personal and non-commercial — 'Authorized Partners' only under a separate written agreement, no public route), Bleap (Referrals T&Cs 2026-05-25: no commercial referral activity without express permission; Ambassador page moved to old.bleap.finance, still unread) — personal referral records, see matrix. Phantom (identified 2026-12-01: in-app Referral Program Terms of 2026-08-19 pay a share of referred users' trading fees in $CASH, not on the Phantom Cash card; rates only in the app; a 'Creator Tier' for creators/affiliates exists under a private Creator Agreement). Bybit's personal Card Referral Program (20 USDT / 10 USDT after 100 USDT spend, help centre 2026-11-14) excludes all EEA customers and so does not apply to bybit-card-eu. Crypto.com (App programme via Impact, page unreadable on 2026-12-01; a distinct Exchange Affiliate Programme pays up to 50 % of trading fees in USDC daily), Bybit, Coinbase (50 % of trading fees for 3 months; EU/EEA MiFID traffic "different commission structures" by arrangement), Kraken (Krak card still 'coming soon' for commissions on 2026-11-24; Affiliate Agreement: Payward, Inc., clawbacks, no cookie window), KuCoin, OKX pay on trading activity, not on cards. Gemini pays $25 per trading account and explicitly excludes marketing affiliates from its credit-card referral offer. Uphold's personal Referral Program (US/LatAm only, "Not available in Europe") pays on funding + conversion, not on the card; its Affiliate Program page is still unreadable to the fetcher. Wirex's publisher programme (Impact) pays "up to $50 per customer" per the 2023 launch post — current figures not public (FAQ re-confirmed 2026-12-01; the Earn Bitcoin page is still unreadable). Bitpanda's support centre advertises 'up to 20 % revenue share' and a 30-day cookie while the May-2024 T&C keep rates inside Impact — contradictory since 2026-12-01; whether the Bitpanda Card is commissionable still hides in the unextracted Annex I.
 
 ## Run log
+
+### 2026-12-01
+- `agents/affiliate-run.md` still does not exist; the run followed the hard rules embedded in the scheduled task.
+- Re-read (search-first, official pages only) of six of the seven programmes whose last official read was 2026-11-10: Bitget Wallet, Bitpanda, Bybit, Crypto.com, Nexo, Wirex. Gnosis Pay (`not_applicable`, same date) was left for the next run so that a programme with a linked card took the sixth slot.
+- **Bitget Wallet**: affiliate page re-read, every tier value confirmed (article still dated 2026-08-12; physical-card activation commission also shown as 9.8 / 14.7 / 19.6 / 24.5 USDT). The in-app *Card Referral Program* article (2025-09-29) read for the first time: a separate personal scheme (2–4 USDC activation bonus, 0.10–0.20 % spend, second level 10 %), not a contradiction. web3.bitget.com/en/affiliate returned a client error.
+- **Bitpanda**: T&C for Affiliates (May 2024) re-read, unchanged. Two support-centre articles (undated) read for the first time: 'up to 20 % revenue share', 30-day cookie, commission paid to the default Bitpanda fiat wallet before the end of the following month, PPC not allowed, German affiliates may only refer non-German residents, Tell-a-Friend (EUR 2 + EUR 2) mutually exclusive. Payout destination contradicts the T&C (Impact) → verification `contradictory`, dated T&C govern. The programme page was not readable (fetcher permission). Annex I 'Bitpanda Card' column still not extracted.
+- **Bybit**: Affiliate FAQ third read, unchanged (still dated 2026-10-29). *Bybit Card Referral Program* FAQ (2026-11-14) read for the first time: personal, 20 USDT referrer / 10 USDT referee after 100 USDT spend within 30 days, 'All European Economic Area customer participation is strictly prohibited' → irrelevant to bybit-card-eu. Learn page server error; /en/cards/referral is an empty shell.
+- **Crypto.com**: crypto.com/en/affiliate/ not readable (fetcher permission) — App/Impact values NOT re-confirmed this run. Help-centre *Exchange Affiliate Programme* (2026-07-20) and *Sub-affiliate Programme* (2025-10-17) read for the first time: a distinct Exchange-side programme (up to 50 % of referees' trading fees, USDC, daily payouts, form application, no Impact, brokers ineligible) recorded as context; the Visa card is not mentioned anywhere.
+- **Nexo**: third read, every value confirmed; data date now 'as of Q3 2026'. EEA page read for the first time: same programme, adds Tangany / DLT Securities GmbH (MiCA/MiFID II) and the Nexo Card issuer DiPocket UAB; still no affiliate terms link.
+- **Wirex**: affiliate FAQ 1325 and launch post re-read, unchanged. Refer-a-friend FAQ 1324 read for the first time ($10 / $30 for X-Account Plus deposits over $100 / $500) — a third, consumer scheme. wirexapp.com/affiliate (Earn Bitcoin page) still not readable (fetcher permission) → `contradictory` kept.
+- New: `data/affiliate/phantom-referral.json` (identified) from the official Phantom Referral Program Terms (Last Updated 2026-08-19; Phantom Global, Inc.): referrer fee share = % of net trading fees from the referee's Qualifying Trades (rate and window only in the app), referee rebate for 3 months, paid in $CASH to Phantom Cash; the card is not a rewarded action; §7 Creator Tier for 'eligible creators and affiliates' under a separate Creator Agreement, no public route; §12 bans paid search, sponsored posts and other paid ads without authorisation. phantom-cash-card now references the programme (metadata only, no URL).
+- Not done again: the two live affiliate URLs (ether.fi `/@6fe89e3c`, plasma.org `/download/RPQNUY`) were refused by the unattended fetcher (permission not answered) — their resolution was NOT verified (fifth consecutive run).
+- Not searched again: avalanche-card, utorg-card, xplace-card (no hint since 2026-11-24). gnosis-pay-card (published) still has no `program_id` although `gnosis-pay-referral` (`not_applicable`) exists — left as is (card schema has no `not_applicable` link status).
 
 ### 2026-11-24
 - Re-read (search-first, official pages only) of the six programmes with the oldest *last official read*: Plasma One (2026-11-03), COCA (2026-11-04), Kraken (2026-11-04), Bleap (2026-11-05), Oobit (2026-11-06), Tria (2026-11-09). Ordering by last read rather than by oldest evidence entry, otherwise the 2026-10-26 group (already re-read on 2026-11-10) would be selected every week.

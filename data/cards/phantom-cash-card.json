@@ -356,8 +356,8 @@
   "links": {
     "official_url": "https://phantom.com/cash",
     "affiliate": {
-      "program_id": null,
-      "status": "none",
+      "program_id": "phantom-referral",
+      "status": "identified",
       "url": null
     }
   },
