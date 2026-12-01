@@ -15,7 +15,7 @@
   "paid_action": "Card: one-time bonus on a referred user's first qualifying (\"effective\", region-dependent) card payment, a commission on physical-card activation, and an ongoing commission on card spending. Also 60% of swap trading fees (selected pairs) and 20% of perps trading fees from referred users, no minimum volume. Secondary commission: +10% of the Card commissions earned by affiliates one refers.",
   "validation_conditions": "A user counts as a referral if they apply through the affiliate's link or enter the referral code within 7 days of opening their card. Definition of an effective new card payment varies by region. On-page terms allow programme changes.",
   "commission": {
-    "model_note": "Card tiers: Tier 1 (default) 2 USDT per new card payment, 20% physical-card activation commission, 0.10% of card spend; Tier 2 (≥ 5 card referrals) 3 USDT / 20% / 0.15%; Tier 3 (≥ 20) 4 USDT / 20% / 0.20%; VIP 1–3 (invite only, ≥ 100 card referrals to apply) 5 USDT / 30–50% / 0.20–0.30%. Tiers 1–3 upgrade automatically. Swaps 60% and perps 20% of trading fees. Base of the 20–50% \"physical card activation\" commission (card price?) not defined on the page.",
+    "model_note": "Affiliate Program page (re-read 2026-12-01, article date 2026-08-12 unchanged): Card tiers — Tier 1 (default) 2 USDT per first card payment, 20 % physical-card activation commission (shown as 9.8 USDT), 0.10 % of card spend; Tier 2 (≥ 5 card referrals) 3 USDT / 20 % (9.8 USDT) / 0.15 %; Tier 3 (≥ 20) 4 USDT / 20 % (9.8 USDT) / 0.20 %; VIP 1–3 (invite only, apply from 100 card referrals) 5 USDT / 30–50 % (14.7 / 19.6 / 24.5 USDT) / 0.20–0.30 %. Swaps 60 % of eligible trading fees (selected pairs), perps 20 %. The separate in-app Card Referral Program article (2025-09-29, read 2026-12-01) shows other figures — 2–4 USDC activation bonus (20 / 30 / 40 % tiers), 0.10–0.20 % spend, physical card 20 % at every tier, 'Exclusive' tier (≥ 100 referrals) 'contact us' — it is the personal referral scheme, not the affiliate programme.",
     "amount": 2,
     "currency": "USDT",
     "tiers_note": "amount = Tier 1 new-card-payment bonus; tier thresholds by number of card referrals (5 / 20 / 100 for VIP application).",
@@ -33,8 +33,8 @@
   },
   "payout": {
     "threshold": "not stated",
-    "method": "Credited to the in-app Reward Account (Home > Reward(s) Account); withdrawable from the app; currency beyond USDT bonuses not stated",
-    "frequency": "Distributed to the Reward Account the following day"
+    "method": "Credited to the in-app Rewards Account (Home > Rewards Account); withdrawable from the app; bonuses denominated in USDT on the affiliate page and USDC on the card-referral article",
+    "frequency": "Affiliate page: eligible card rewards credited to the Rewards Account 'the next day'. Card Referral article: activation bonuses within 24 hours of card approval, spending commissions T+1."
   },
   "reporting": {
     "dashboard": true,
@@ -43,16 +43,28 @@
     "postback": false,
     "status": "hypothesis"
   },
-  "rules_note": "Blog-article programme page with an on-page Terms section (changes, eligibility, conditions, distribution); no separate affiliate agreement linked; date 2026-08-12 shown near the end of the article (not labelled). Legal entity not stated (footer © 2018-2024 Bitget Wallet). Two-level structure (10% secondary commission) to be weighed against editorial independence. Related official pages surfaced but not read: card-referral-program blog, Global Payment Partner Program, help centre article 513 (invite friends).",
+  "rules_note": "Blog-article programme page with an on-page Terms section (programme changes, eligibility, programme conditions, reward distribution); no separate affiliate agreement linked; date 2026-08-12 shown near the end of the article (not labelled; unchanged on 2026-12-01). Legal entity not stated (footer © 2018-2024 Bitget Wallet). Two-level structure (10 % secondary commission) to be weighed against editorial independence. Two distinct schemes: the Affiliate Program (application at web3.bitget.com/affiliate/application) and the in-app Card Referral Program (More > Referrals > Card, article 2025-09-29) whose 'Exclusive' tier form is web3.bitget.com/affiliate (client error on 2026-12-01). Related official pages still not read: Global Payment Partner Program, help centre article 513 (invite friends).",
   "allowed_countries_note": "'May not be available in certain regions' — no list. Card itself: EEA+UK per the card record.",
   "evidence": [
     {
       "url": "https://web3.bitget.com/en/blog/articles/affiliate-program",
       "title": "Bitget Wallet Affiliate Program (official blog article; date 2026-08-12 shown in the article)",
       "accessed_at": "2026-11-10T04:55:00Z",
-      "excerpt": "Apply with any social account/community (web3.bitget.com/affiliate/application). Card commissions by tier: 2/3/4/5 USDT per new card payment, 20–50% physical-card activation, 0.10–0.30% of card spend; swaps 60%, perps 20% of fees; +10% secondary commission; referral = link or code within 7 days of opening the card; rewards to in-app Reward Account next day; no country list."
+      "excerpt": "First read 2026-11-10. Apply with any social account/community (web3.bitget.com/affiliate/application). Card commissions by tier: 2/3/4/5 USDT per new card payment, 20–50% physical-card activation, 0.10–0.30% of card spend; swaps 60%, perps 20% of fees; +10% secondary commission; referral = link or code within 7 days of opening the card; rewards to in-app Reward Account next day; no country list."
+    },
+    {
+      "url": "https://web3.bitget.com/en/blog/articles/affiliate-program",
+      "title": "Bitget Wallet Affiliate Program (official blog article; re-read 2026-12-01, article date 2026-08-12 unchanged)",
+      "accessed_at": "2026-12-01T04:30:00Z",
+      "excerpt": "Every recorded value confirmed (article still dated 2026-08-12): Tier 1/2/3 = 2/3/4 USDT first card payment, 20 % physical-card activation (9.8 USDT), 0.10/0.15/0.20 % card spend; VIP 1–3 = 5 USDT, 30/40/50 % (14.7/19.6/24.5 USDT), 0.20–0.30 %; VIP from 100 card referrals; swaps 60 %, perps 20 %; +10 % secondary; code within 7 days; Rewards Account next day; no country list, no legal entity."
+    },
+    {
+      "url": "https://web3.bitget.com/en/blog/articles/card-referral-program",
+      "title": "Bitget Wallet Card: Refer Friends, Get Bonuses and Lifetime Commissions (official blog article, date 2025-09-29 shown)",
+      "accessed_at": "2026-12-01T04:30:00Z",
+      "excerpt": "In-app personal Card Referral Program (More > Referrals > Card): 2–4 USDC activation bonus (20/30/40 % tiers at default / ≥ 5 / ≥ 20 referrals), 0.10/0.15/0.20 % of referral card spend, physical-card commission 20 % every tier, second level fixed 10 %; Exclusive tier ≥ 100 referrals via web3.bitget.com/affiliate; code within 7 days; bonuses within 24 h, spend T+1. No swap/perps, no terms link."
     }
   ],
   "verification": "hypothesis",
-  "notes": "Identified 2026-11-10 by the affiliate run. Pays on card activation and card spend — relevant to the comparator. Payout lands in an in-app Bitget Wallet Reward Account (requires holding a Bitget Wallet; payout-destination decision for David). No application made, nobody contacted, nothing accepted."
+  "notes": "Identified 2026-11-10 by the affiliate run. Pays on card activation and card spend — relevant to the comparator. Payout lands in an in-app Bitget Wallet Rewards Account (requires holding a Bitget Wallet; payout-destination decision for David). 2026-12-01: affiliate page re-read, every recorded value confirmed (article still dated 2026-08-12); the in-app Card Referral Program article (2025-09-29) read for the first time — a separate personal scheme with lower figures (2–4 USDC, 0.10–0.20 %), not a contradiction of the affiliate tiers. web3.bitget.com/en/affiliate (application / exclusive-tier form) returned a client error. No application made, nobody contacted, nothing accepted."
 }

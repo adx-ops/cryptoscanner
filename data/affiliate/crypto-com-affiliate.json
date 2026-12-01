@@ -43,7 +43,7 @@
     "postback": false,
     "status": "hypothesis"
   },
-  "rules_note": "Cannot be based in or promote to countries where affiliate marketing is prohibited or the app is unavailable (list in contract). Brand bidding and email rules not stated.",
+  "rules_note": "App/Impact programme: cannot be based in or promote to countries where affiliate marketing is prohibited or the app is unavailable (list in contract). Brand bidding and email rules not stated. A distinct Crypto.com Exchange Affiliate Programme runs outside Impact (help centre 2026-07-20): form at crypto.com/exchange/affiliate, 'up to a 50% commission on referees' trading fees' perpetually, Total Commission = Σ[(gross trading fee − fee rebate) × rate] per Commission Package, affiliates paid in USDC daily (tally 03:00 UTC, payout 06:00 UTC) into the Exchange account, referees get fee rebates in CRO for 12 months, Broker Programme members ineligible; a Sub-affiliate programme (2025-10-17) adds up to three levels, up to 200 sub-affiliates, up to 50 % share. Neither mentions the Visa card.",
   "allowed_countries_note": "List in contract; not public.",
   "evidence": [
     {
@@ -57,8 +57,20 @@
       "title": "Crypto.com Affiliate Program page + FAQ (re-read 2026-11-10; crypto.com/affiliate now served at /en/affiliate/)",
       "accessed_at": "2026-11-10T04:55:00Z",
       "excerpt": "Up to 50% commission; Impact.com application, review ~1 week; monthly payouts; validation period per action; earnings window generally 180–365 days after KYC; country list in contract; new-customer incentives only as communicated; Visa card not mentioned as commissionable; no brand-bidding or email rules on the page. All previously recorded values confirmed."
+    },
+    {
+      "url": "https://help.crypto.com/en/articles/6124767-crypto-com-exchange-affiliate-programme",
+      "title": "Crypto.com Exchange Affiliate Programme (help centre, dated 2026-07-20)",
+      "accessed_at": "2026-12-01T04:30:00Z",
+      "excerpt": "Separate Exchange programme: up to a 50% commission on referees trading fees, perpetual; Total Commission = Σ[(gross fee − fee rebate) × rate] per Commission Package (rates not stated); daily tally 03:00 UTC, payout 06:00 UTC in USDC, referees get CRO rebates for 12 months; form at crypto.com/exchange/affiliate; creators/KOLs; brokers ineligible; Visa card and Impact not mentioned."
+    },
+    {
+      "url": "https://help.crypto.com/en/articles/12442009-crypto-com-exchange-sub-affiliate-programme",
+      "title": "Crypto.com Exchange Sub-affiliate Programme (help centre, dated 2025-10-17)",
+      "accessed_at": "2026-12-01T04:30:00Z",
+      "excerpt": "Up to three sub-affiliate levels, up to 200 sub-affiliates, sub-affiliates 'can receive up to a 50% commission share' set per sub-affiliate; eligibility: active Exchange account, eligible jurisdiction (list not given), not a broker; commissions tallied daily 03:00 UTC and paid 06:00 UTC in USDC; invitation expires after 30 days; removal forfeits entitlements. Card not mentioned."
     }
   ],
   "verification": "verified",
-  "notes": "Card-specific commission unknown: revenue share is driven by trading activity, not card orders. Do not count a card order as revenue. 2026-11-10: second read of the programme page — every recorded value confirmed; payout method and currency still not public."
+  "notes": "Card-specific commission unknown: revenue share is driven by trading activity, not card orders. Do not count a card order as revenue. 2026-11-10: second read of the programme page — every recorded value confirmed; payout method and currency still not public. 2026-12-01: crypto.com/en/affiliate/ not readable (fetcher permission) — the App/Impact values were NOT re-confirmed this run; the help-centre Exchange Affiliate Programme (2026-07-20) and Sub-affiliate Programme (2025-10-17) read for the first time: a distinct Exchange-side programme (USDC, daily payouts, form application, no Impact) — recorded as context, not merged into the App programme values. Verification kept at verified on the 2026-11-10 read."
 }

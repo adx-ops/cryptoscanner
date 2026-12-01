@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "is_demo": false,
+  "id": "phantom-referral",
+  "provider_id": "phantom",
+  "program_name": "Phantom Referral Program (in-app, personal; Creator Tier by separate Creator Agreement)",
+  "program_url": "https://phantom.com/referral-program-terms",
+  "legal_entity": "Phantom Global, Inc. (\"PGI\") offers the Program and pays all Program Payments; Phantom Technologies, Inc. (\"PTI\") provides the software (Terms §1, §8)",
+  "type": "hybrid",
+  "allowed_channels": [
+    "unknown"
+  ],
+  "application_conditions": "No application for the standard tier: eligible Phantom account holders located in a jurisdiction where the Program and the applicable payments are available receive a Referral Link and Referral Code (§3–4); codes may be entered only at sign-up. §7 'Creator Tier': 'eligible creators and affiliates' may be offered enhanced terms at Phantom's discretion under a separate 'Creator Agreement' with Phantom or its designated partner(s) — no public page, form or contact found.",
+  "our_status": "identified",
+  "paid_action": "Referrer Fee Share (§6): paid once a Referee funds their wallet and completes a first 'Qualifying Trade' (a trade executed through the Phantom software on certain networks, §2); the share is a percentage of the net trading fees Phantom actually realises from the Referee's Qualifying Trades during a per-Referee earning window — percentage and window not stated in the Terms (shown in the app). Referee Rebate (§5): a percentage of the Referee's own qualifying trading fees for three months from activation, percentage 'displayed in Phantom's user interface'. The Phantom Cash debit card, sign-up, Cash account opening and card spend are not rewarded actions.",
+  "validation_conditions": "Referee must sign up within the Attribution Window using the link/code (§4); identity verification (KYC) and US tax forms (W-9/W-8, 1099 reporting, backup withholding) may be required (§9–10); a Minimum Payout Threshold set by Phantom (amount not stated); payments may be withheld, delayed, adjusted, reversed or reclaimed, and offset for error or ineligible activity (§8); disqualification and termination without notice for prohibited conduct, decision 'final and unappealable' (§11).",
+  "commission": {
+    "model_note": "Percentage of net trading fees from the Referee's Qualifying Trades (swaps/trades in the wallet), not of card spend; rate and earning window not stated in the Terms — displayed in the app only. Credited as $CASH stablecoin to the referrer's Phantom Cash balance (§8). Not a publisher commission; Creator Tier terms are private.",
+    "status": "unknown"
+  },
+  "attribution": {
+    "mechanism": "referral_code",
+    "window_days": "unknown",
+    "status": "hypothesis"
+  },
+  "payout": {
+    "threshold": "Minimum Payout Threshold set by Phantom, amount not stated (§8)",
+    "method": "Credited to the participant's Phantom Cash balance as $CASH stablecoin (USD-denominated); personal and non-transferable (§8)",
+    "frequency": "'on the schedule determined by Phantom' (§8)",
+    "cancellation_note": "Phantom may change or end the Program at any time, with or without notice; participation creates no vested right (§14); revisions effective when posted."
+  },
+  "reporting": {
+    "dashboard": false,
+    "export": false,
+    "api": false,
+    "postback": false,
+    "status": "unknown"
+  },
+  "rules_note": "Terms 'Last Updated: Aug 19, 2026'. §12: no paid search marketing or keyword bidding on 'Phantom', no social-media advertising or sponsored posts except as permitted in a Creator Agreement, no other paid advertising without written authorisation, no use of Phantom names/logos/trademarks without authorisation, consent required before referral messages, no spam or unsolicited bulk messages, disclosure of material connection where required by law; §11: no spam, deceptive, misleading or unlawful means. No explicit 'personal, non-commercial' clause and no coupon-site rule. Eligible jurisdictions by reference to the Terms of Use prohibited/restricted list; Phantom may exclude jurisdictions (§3). Aggregate liability cap US$100 (§15).",
+  "allowed_countries_note": "Not listed: participants must be 'located in a jurisdiction in which the Program and the applicable Program Payments are available' (§3); Phantom Cash itself is US-only per the card record. Tax clauses are US-oriented (W-9/W-8, 1099).",
+  "evidence": [
+    {
+      "url": "https://phantom.com/referral-program-terms",
+      "title": "Phantom Referral Program Terms & Conditions (Last Updated Aug 19, 2026)",
+      "accessed_at": "2026-12-01T04:30:00Z",
+      "excerpt": "Offered by Phantom Global, Inc.; Referral Link + Code, code only at sign-up, Attribution Window; Referee Rebate = % of own trading fees for 3 months; Referrer Fee Share = % of net trading fees from the Referee Qualifying Trades, paid after funding + first trade; percentages in the app only; paid as $CASH to Phantom Cash; §7 Creator Tier under separate Creator Agreement; card not mentioned."
+    }
+  ],
+  "verification": "hypothesis",
+  "notes": "Identified 2026-12-01 by the affiliate run (search-first: phantom.com/referral-program-terms surfaced by WebSearch). Personal in-app referral paying on referred users' trading fees, not on the Phantom Cash card; rates live in the app UI only. The Creator Tier (§7) is the only commercial route and has no public page — a Creator Agreement would be a contract for David to review. Referral landing pages of the form phantom.com/r/<name> exist for other users (search results) and were not opened. No application made, nobody contacted, nothing accepted."
+}
