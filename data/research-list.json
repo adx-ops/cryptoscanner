@@ -1,5 +1,5 @@
 {
-  "_note": "Research list (brief §4). Presence here certifies nothing. status: identified | reading | validated | published | blocked | rejected. Updated 2026-11-30.",
+  "_note": "Research list (brief §4). Presence here certifies nothing. status: identified | reading | validated | published | blocked | rejected. Updated 2026-12-01.",
   "target": {
     "min": 15,
     "max": 50
@@ -457,10 +457,26 @@
       "record": "data/cards/ripio-card.json",
       "needs_browser_read": true,
       "note": "Validated 2026-11-30 (single read, fetcher) from ripio.com/en/products/crypto-card, terms.ripio.com/ar/ripio-card-digipayments and /ar/resumen-terminos-tarjeta-prepaga (upd. 2/5/2026; co-issued by Digipayments S.A.U. and Pomelo Fintech Services; Moonbird S.R.L.), terms.ripio.com/br/ripio-card (2026-04-22; Dock + Banco Votorantim; fee table), launchpad-br cashback post 2022 (stale), AR/BR referral terms. AR: first card and maintenance free, delivery free (product page), FX = BNA seller rate x 1,03 when enabled, withdrawals disabled unless enabled, 2% cashback USDT/BTC/ETH (crypto) / 0.5% (ARS), Apple Pay + Google Wallet. BR: registration and annual fee free, ATM R$6,90, reissue R$9,99, FX 5%, limits R$10k e-commerce / R$30k in-person per day, 2% cashback (crypto) / 0.5% (BRL) capped R$500/month, 18+ residents. Unknown: top-up fee, crypto-sale commission at payment (both), AR ATM fee/limits/cashback cap, BR delivery fee, BR wallet pay, KYC thresholds. Contradictions: payout 'USD' vs 'USDT' (product page); ATM advertised vs disabled (AR terms); 2022 post 5% cREAL vs 2026 terms; AR referral ended 2026-01-31 yet updated 5/6/2026. needs_browser_read: help-ar.ripio.com 'Límites y comisiones Ripio Card' and 'FAQs Ripio Card' (empty shells), hc-ar.ripio.com 6820654/6820609 and launchpad-br 'como-funciona-o-ripio-card' (robots), help-br.ripio.com FAQ (empty shell), ripio.com/pt/produtos/cartao-cripto and ripio-trade/taxas (provenance). Affiliate: data/affiliate/ripio-referral.json (identified; customer referral 0,50%/6 months cap USD 500; no publisher programme found). Second read required before publication."
+    },
+    {
+      "provider": "Karta",
+      "product": "Karta Personal Card (Visa, Telegram app, USD/USDT)",
+      "status": "validated",
+      "record": "data/cards/karta-card.json",
+      "needs_browser_read": false,
+      "note": "Validated 2026-12-01 (single read, fetcher) from 11 Karta Personal help-centre articles (intercom.help/karta-personal: fees, unsupported-countries list, countries where the card doesn't work, who can get the card, how to get it, KYC documents, what is Karta Personal, how to use, is Karta a bank, managing your card, referral ×3) and legal.karta.io/b2c-card-terms (Karta Spend Card Terms effective 2026-05-05). Operator Karta Finance Inc, issuer Third National (Puerto Rico), Visa, USD; virtual issuance 5 USDT ('instead of 30'), plastic 99, metal 299; card payments 1.5%; ATM $1 + 2.5%; no monthly/annual/inactivity fee; 35 unsupported countries (incl. US, IN, NG, ZA, TR, UA, VN), US citizens excluded by the terms, age 18; KYC via Sumsub (passport/ID/licence/residence permit); Apple/Google Pay. Modelled as crypto_backed_credit because the dated terms define a 0% credit account with collateral (liquidation penalty up to $35, late fee up to $40) while the help centre describes balance deduction — contradiction recorded. Unknown: delivery fee, top-up fee, funding/conversion mechanics, limits, LTV. Contradictions: FX up to 3% + 3% (terms) vs Visa 1% (help); cash advances 'not available' (terms) vs priced ATM (help). Not read: legal.karta.io/b2c-legal-agreements, User Agreement, Privacy Policy, Rain Dashboard Agreement; conkarta.com 'Karta consumer card' (US credit product, Third National) surfaced in search — possibly distinct, for discovery. Affiliate: personal referral only → data/affiliate/karta-referral.json (identified; 500 Karat = $5 per friend + ongoing Karat bonus whose '25%' wording conflicts with its 0.25%-of-spend examples). Second read required before publication."
+    },
+    {
+      "provider": "WhiteBIT",
+      "product": "WhiteBIT Nóva Card (Visa debit, EUR, EEA + Ukraine)",
+      "status": "validated",
+      "record": "data/cards/whitebit-nova-card.json",
+      "needs_browser_read": false,
+      "note": "Validated 2026-12-01 (single read, fetcher) from 8 help.whitebit.com articles (fees/limits/restricted MCCs 35509838215197, Quick FAQ, settings and security, issuer and terms, cashback categories and MCC list, what is the Nóva card, Nova debit card long-form 23273438576925, Nóva limits) + 3 affiliate articles. Issuer Wallester AS (Estonia, Finantsinspektsioon, card reg. 11812882), Visa; 31 countries (EU-27 + NO, IS, LI + UA), non-EEA waiting list; KYC Level 3 (Level 2 for EU users) + proof of address + phone; free to apply, delivery 12/20/40 EUR, monthly 0, transaction fee up to 1%, ATM 3 EUR EEA / 3 EUR + 2.2% non-EEA (physical only), balance top-up crypto 0% / bank 0.1%; limits 10k/25k EUR spend, 1k/3k ATM; cashback capped 25 EUR/month, 3 user-chosen MCC categories, rate NOT published ('can change dynamically'), payout BTC or WBT, min 5 USDC; 5 EUR reactivation after 3 months' inactivity vs 'inactivity fee 0 EUR' (contradiction recorded); 3% reissuance bonus for Ukrainian PoA holders from 2026-03-23 (end date not stated — not modelled). Unknown: cashback rate, FX markup, Apple/Google Pay provisioning, WhiteBIT contracting entity, terms PDF (cdn.whitebit.com/card/tos.pdf not read). Third-party 'up to 10% cashback' not confirmed. Affiliate: data/affiliate/whitebit-affiliate.json (terms_verified; trading-fee share 45%–60% by invited volume, approval + professional-level KYC for EU users, card not a paid action; US/UK/CA residents cannot be referred). Second read required before publication."
     }
   ],
   "no_kyc_track": {
-    "_note": "Cards marketed as no-KYC / low-KYC. Nothing here is verified until it has a record. Inclusion rule (David, 2026-11-09 — replaces the 'issuer or operator named' condition): a card enters the catalogue when (1) the operator's own official pages publish its fees and state when identity verification is or is not required (thresholds/limits), (2) the product is active and orderable, and (3) the operator's own terms do not restrict it to one territory while forbidding solicitation elsewhere. An undisclosed issuer or operator is allowed and is shown as 'not disclosed' on the card page. Third-party claims never count. Never describe how to avoid checks. Research 2026-11-30: no no-KYC candidate taken — every remaining 'identified' entry (WaldenPay, Bing, OffGrid, Trocador, Laso, Goblin, Pinto Pay, Sovrae) carries needs_browser_read; the fetcher-only run cannot progress the track until a browser session reads them.",
+    "_note": "Cards marketed as no-KYC / low-KYC. Nothing here is verified until it has a record. Inclusion rule (David, 2026-11-09 — replaces the 'issuer or operator named' condition): a card enters the catalogue when (1) the operator's own official pages publish its fees and state when identity verification is or is not required (thresholds/limits), (2) the product is active and orderable, and (3) the operator's own terms do not restrict it to one territory while forbidding solicitation elsewhere. An undisclosed issuer or operator is allowed and is shown as 'not disclosed' on the card page. Third-party claims never count. Never describe how to avoid checks. Research 2026-12-01 and 2026-11-30: no no-KYC candidate taken — every remaining 'identified' entry (WaldenPay, Bing, OffGrid, Trocador, Laso, Goblin, Pinto Pay, Sovrae) carries needs_browser_read; the fetcher-only run cannot progress the track until a browser session reads them.",
     "candidates": [
       {
         "product": "WaldenPay Virtual Card",
@@ -588,5 +604,5 @@
       }
     ]
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }

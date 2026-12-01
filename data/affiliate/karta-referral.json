@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "is_demo": false,
+  "id": "karta-referral",
+  "provider_id": "karta",
+  "program_name": "Karta Personal Referral Program ('Karat' rewards)",
+  "legal_entity": "Not stated on the referral pages. Operator per the Karta Spend Card Terms (effective 2026-05-05): Karta Finance Inc.",
+  "program_url": "https://intercom.help/karta-personal/en/articles/11961429-how-the-referral-program-works",
+  "type": "personal_referral",
+  "allowed_channels": [
+    "social",
+    "unknown"
+  ],
+  "application_conditions": "No application: any Karta Personal user shares an invite link from the 'Karat' section of the app (Telegram share or copied link). 'Both you and your friend must have Karta accounts in good standing.' No eligibility rule for websites or publishers is stated; the pages address individual users only.",
+  "our_status": "identified",
+  "paid_action": "Referee creates an account, passes verification, tops up their balance and issues a virtual card → 'One-time bonus: 500 Karat ($5)'. Then 'Ongoing bonus: 25% in Karat every time your friend spends with their card' (examples on the page: $100 spent → 25 Karat = $0.25; $2,000 in a month → 500 Karat = $5 — i.e. the examples work out to 0.25% of spend, not 25%; the wording is recorded as published).",
+  "validation_conditions": "Friend must 'Create an account & pass verification' and 'Top up their balance and issue a virtual card'. Rewards claimable 'usually within ~3 days' of the friend's transaction; conversion to USDT only above 2,000 Karat ($20) in the Karat balance. 'If suspicious activity is detected, Karta may cancel pending rewards and block participation in the program.'",
+  "commission": {
+    "model_note": "Reward currency 'Karat': '1 Karat = 0.01 USDT — and you can convert it to real money'. 500 Karat ($5) per referred friend who issues a virtual card, plus an ongoing bonus on the friend's card spending (page says '25% in Karat'; worked examples equal 0.25% of spend). 'No time limit', 'No monthly cap', 'Number of referrals: Unlimited'.",
+    "amount": 5,
+    "currency": "USD",
+    "tiers_note": "amount = one-time bonus per referred friend (500 Karat). No tiers.",
+    "status": "verified"
+  },
+  "attribution": {
+    "mechanism": "tracking_link",
+    "window_days": "unknown",
+    "status": "verified"
+  },
+  "revenue_share": {
+    "included_products": "Referred friend's card spending (ongoing Karat bonus).",
+    "duration_note": "'Ongoing bonus: No time limit'.",
+    "exclusions": "Not stated beyond the suspicious-activity clause. The referee's own reward is not stated on any page."
+  },
+  "payout": {
+    "threshold": "More than 2,000 Karat (= $20) to convert to USDT",
+    "method": "Claim in the Karat section; USDT credited to the Karta balance",
+    "frequency": "On claim; rewards appear 'usually within ~3 days' of the friend's transaction",
+    "holdbacks_note": "Pending rewards may be cancelled on suspicious activity; no other holdback stated."
+  },
+  "reporting": {
+    "dashboard": true,
+    "export": false,
+    "api": false,
+    "postback": false,
+    "status": "verified"
+  },
+  "rules_note": "Personal referral programme inside the Telegram app; no publisher/affiliate track, no mention of websites, paid ads, brand bidding or self-referral. Nobody contacted, no application made, no link generated.",
+  "allowed_countries_note": "Not stated. The card's 35-country unsupported list (incl. US, IN, NG, ZA, TR, UA, VN) limits who can become a referee.",
+  "evidence": [
+    {
+      "url": "https://intercom.help/karta-personal/en/articles/11961429-how-the-referral-program-works",
+      "title": "How the Referral Program Works | Karta Personal Help Center (updated 2025-11-26)",
+      "accessed_at": "2026-12-01T05:40:00Z",
+      "excerpt": "'1 Karat = 0.01 USDT'; 'One-time bonus: 500 Karat ($5) for each friend who joins and issues their virtual card'; 'Ongoing bonus: 25% in Karat every time your friend spends with their card'; examples $100 → 25 Karat ($0.25), $2,000/month → 500 Karat ($5); claimable 'usually within ~3 days'."
+    },
+    {
+      "url": "https://intercom.help/karta-personal/en/articles/11968179-referral-rewards-amounts-limits-and-conditions",
+      "title": "Referral Rewards: Amounts, Limits, and Conditions | Karta Personal Help Center (updated 2025-11-26)",
+      "accessed_at": "2026-12-01T05:40:00Z",
+      "excerpt": "'Ongoing bonus: No time limit'; 'No monthly cap'; 'Number of referrals: Unlimited'; 'Both you and your friend must have Karta accounts in good standing'; suspicious activity → cancelled rewards and blocked participation."
+    },
+    {
+      "url": "https://intercom.help/karta-personal/en/articles/11961033-how-to-invite-a-friend-and-claim-your-rewards",
+      "title": "How to Invite a Friend and Claim Your Rewards | Karta Personal Help Center (updated 2025-11-26)",
+      "accessed_at": "2026-12-01T05:40:00Z",
+      "excerpt": "Invite from the Karat section (Telegram share or copy link); friend must 'Create an account & pass verification' and 'Top up their balance and issue a virtual card'; 'you need to have more than 2000 KARAT in your balance to claim'."
+    }
+  ],
+  "verification": "verified",
+  "notes": "2026-12-01: personal referral programme only — no publisher/affiliate programme found on the help centre or in search. Decision for David: a personal Karta account (Telegram, KYC) would be needed to obtain a link; the ongoing bonus wording ('25%') and its worked examples (0.25% of spend) disagree — ask Karta before relying on either."
+}

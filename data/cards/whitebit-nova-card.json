@@ -1,0 +1,400 @@
+{
+  "schema_version": "1.0.0",
+  "id": "whitebit-nova-card",
+  "slug": "whitebit-nova-card",
+  "name": "WhiteBIT Nóva Card",
+  "brand": "WhiteBIT",
+  "provider_id": "whitebit",
+  "issuer": {
+    "name": "Wallester AS (payment institution, Estonia; supervised by Finantsinspektsioon)",
+    "status": "verified",
+    "evidence": [
+      "ev-whitebit-nova-issuer"
+    ]
+  },
+  "network": "visa",
+  "category": "debit",
+  "record_status": "validated",
+  "product_status": "active",
+  "is_demo": false,
+  "form_factors": [
+    "virtual",
+    "physical"
+  ],
+  "custody": "custodial",
+  "funding": {
+    "mechanism": "spend_from_balance",
+    "conversion": "at_spend",
+    "supported_assets_note": "No separate card balance: 'there is no option to top up the card directly'; payments are debited from the exchange Main balance, shown in EUR. Spendable assets: USDC, BTC, ETH, XRP, SOL, NEAR, ADA, AVAX, WBT, DOGE, EURI, EURR, in a user-set priority order; USDT is routed USDT → USDC → EUR. Conversion rate/markup at spend is not published beyond 'Transaction fees — up to 1%'.",
+    "evidence": [
+      "ev-whitebit-nova-debit-card",
+      "ev-whitebit-nova-faq"
+    ]
+  },
+  "credit_terms": null,
+  "variants": [
+    {
+      "id": "whitebit-nova-card-eea-ua",
+      "region_label": "EEA + Ukraine",
+      "currency": "EUR",
+      "eligibility": {
+        "residence_allowed": [
+          "AT",
+          "BE",
+          "BG",
+          "HR",
+          "CY",
+          "CZ",
+          "DK",
+          "EE",
+          "FI",
+          "FR",
+          "DE",
+          "GR",
+          "HU",
+          "IE",
+          "IT",
+          "LV",
+          "LT",
+          "LU",
+          "MT",
+          "NL",
+          "PL",
+          "PT",
+          "RO",
+          "SK",
+          "SI",
+          "ES",
+          "SE",
+          "NO",
+          "IS",
+          "LI",
+          "UA"
+        ],
+        "residence_excluded": [],
+        "default_for_unlisted": "to_confirm",
+        "usage_note": "31 countries listed by name on the Quick FAQ and the 'Nova debit card' article (mapping to ISO codes is ours); the pages do not say 'EEA' and do not distinguish residence from nationality, but ordering requires a proof of address from an eligible country. Non-EEA residents are placed on a waiting list ('currently, there is no waiting period'). The card cannot be used in a separate list of forbidden countries/territories (incl. Belarus, Russia, Myanmar, Iran, Nigeria, Pakistan, Iraq, Lebanon, Uganda); cashback is not credited for transactions in restricted territories (incl. US, UK, Canada, Russia, Belarus, occupied territories of Ukraine).",
+        "evidence": [
+          "ev-whitebit-nova-faq",
+          "ev-whitebit-nova-debit-card",
+          "ev-whitebit-nova-what-is"
+        ],
+        "status": "verified"
+      },
+      "kyc": {
+        "initial_verification": "required",
+        "editorial_level": "standard",
+        "requirements": [
+          "id_document",
+          "proof_of_address",
+          "phone"
+        ],
+        "stages_note": "'Only registered WhiteBIT users who have successfully completed Level 3 (Advanced/WhiteBIT Nova) identity verification (or Level 2 for users from EU countries) can apply for a card.' Proof of address from an eligible country and an SMS-confirmed phone number are required; physical cards also need a full postal address. Documents accepted for the identity levels are not listed on the card pages. Virtual card activates on first purchase; physical card on first PIN purchase or ATM operation.",
+        "evidence": [
+          "ev-whitebit-nova-debit-card"
+        ],
+        "status": "verified"
+      },
+      "tiers": [
+        {
+          "id": "standard",
+          "name": "Nóva Card",
+          "access": {
+            "type": "free",
+            "note": "'Applying for a card is free of charge.' Monthly payment 0 EUR, inactivity fee 0 EUR, card cancellation fee 0 EUR.",
+            "status": "verified",
+            "evidence": [
+              "ev-whitebit-nova-debit-card",
+              "ev-whitebit-nova-fees"
+            ]
+          },
+          "fees": [
+            {
+              "type": "issuance",
+              "kind": "none",
+              "conditions": "'Applying for a card is free of charge.' (virtual and physical; the physical card carries a delivery fee).",
+              "status": "verified",
+              "evidence": [
+                "ev-whitebit-nova-debit-card"
+              ]
+            },
+            {
+              "type": "delivery",
+              "kind": "fixed",
+              "amount": {
+                "amount": 12,
+                "currency": "EUR"
+              },
+              "conditions": "Physical card only. Standard mail 12 EUR (up to 45 working days, no tracking); DHL Standard 20 EUR (7–14 days); DHL Express 40 EUR (2–4 business days). Cheapest option recorded. Virtual card: no delivery.",
+              "status": "verified",
+              "evidence": [
+                "ev-whitebit-nova-debit-card",
+                "ev-whitebit-nova-faq"
+              ]
+            },
+            {
+              "type": "subscription",
+              "kind": "none",
+              "period": "month",
+              "conditions": "'Monthly payment: 0 EUR' (fees article and 'Card Benefits and Limits' table).",
+              "status": "verified",
+              "evidence": [
+                "ev-whitebit-nova-fees",
+                "ev-whitebit-nova-debit-card"
+              ]
+            },
+            {
+              "type": "conversion",
+              "kind": "percent",
+              "percent": 1,
+              "period": "per_transaction",
+              "conditions": "'Transaction fees — up to 1%' on card payments (no split between EUR and foreign-currency payments; the exact rate is not stated — modelled at the maximum). MCC 6012 (financial institutions): 'up to 3% fee on transactions within this category'.",
+              "status": "verified",
+              "evidence": [
+                "ev-whitebit-nova-fees",
+                "ev-whitebit-nova-cashback"
+              ]
+            },
+            {
+              "type": "fx",
+              "kind": "unknown",
+              "status": "unknown"
+            },
+            {
+              "type": "atm_withdrawal",
+              "kind": "fixed",
+              "amount": {
+                "amount": 3,
+                "currency": "EUR"
+              },
+              "period": "per_transaction",
+              "conditions": "'ATM cash withdrawal fee (EEA): 3 EUR'; non-EEA: 3 EUR + 2.2%; ATM balance inquiry 1 EUR. Physical cards only (contact method). No free allowance.",
+              "status": "verified",
+              "evidence": [
+                "ev-whitebit-nova-fees"
+              ]
+            },
+            {
+              "type": "topup",
+              "kind": "percent",
+              "percent": 0.1,
+              "period": "per_transaction",
+              "conditions": "The card itself cannot be topped up; the exchange Main balance it spends from is funded by crypto deposit ('Fee: 0%'), bank transfer ('Fee: 0.1%'), Apple/Google Pay card top-up (fee not stated) or 'Convert to Spending' (fee not stated). Least favourable stated method recorded.",
+              "status": "verified",
+              "evidence": [
+                "ev-whitebit-nova-debit-card"
+              ]
+            },
+            {
+              "type": "other",
+              "kind": "fixed",
+              "amount": {
+                "amount": 5,
+                "currency": "EUR"
+              },
+              "period": "once",
+              "conditions": "Reactivation fee of 5 EUR after automatic closure of a card unused for 3 months (paid from Main balance, Google Pay or Apple Pay). The fee table lists 'Inactivity fee: 0 EUR' — see contradiction note on the settings article.",
+              "status": "verified",
+              "evidence": [
+                "ev-whitebit-nova-settings",
+                "ev-whitebit-nova-debit-card"
+              ]
+            }
+          ],
+          "rewards": [
+            {
+              "type": "non_monetary",
+              "payout": {
+                "kind": "other"
+              },
+              "requires": "none",
+              "conditions": "10% discount on Juventus membership and home match tickets after the first purchase in EUR (partnership mentioned on the Quick FAQ).",
+              "description": "Juventus partnership discount",
+              "status": "verified",
+              "evidence": [
+                "ev-whitebit-nova-faq"
+              ]
+            }
+          ],
+          "limits": [
+            {
+              "type": "spend",
+              "amount": {
+                "amount": 10000,
+                "currency": "EUR"
+              },
+              "period": "per_day",
+              "note": "Max monthly spend 25,000 EUR; virtual and physical cards share the limits; user-set online-purchase daily limit 0–10,000 EUR. Daily limits reset 00:00:01 UTC, monthly on the 1st.",
+              "status": "verified",
+              "evidence": [
+                "ev-whitebit-nova-fees",
+                "ev-whitebit-nova-limits"
+              ]
+            },
+            {
+              "type": "atm_withdrawal",
+              "amount": {
+                "amount": 1000,
+                "currency": "EUR"
+              },
+              "period": "per_day",
+              "note": "Monthly ATM limit 3,000 EUR equivalent; physical cards only.",
+              "status": "verified",
+              "evidence": [
+                "ev-whitebit-nova-fees",
+                "ev-whitebit-nova-limits"
+              ]
+            }
+          ],
+          "mobile_wallets": [],
+          "mobile_wallets_status": "unknown"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-whitebit-nova-fees",
+      "url": "https://help.whitebit.com/hc/en-gb/articles/35509838215197",
+      "title": "Nóva Card Fees, Limits, and Restricted MCCs (WhiteBIT help centre, undated)",
+      "source_type": "pricing_page",
+      "excerpt": "Inactivity fee 0 EUR; card cancellation 0 EUR; monthly payment 0 EUR; 'Transaction fees: up to 1%'; ATM balance inquiry 1 EUR; ATM withdrawal (EEA) 3 EUR, (non-EEA) 3 EUR + 2.2%. Daily spend 10,000 EUR, monthly 25,000 EUR; ATM 1,000 EUR/day, 3,000 EUR/month (physical only); max cashback 25 EUR/month, min request 5 USDC. Restricted MCCs 6211, 7273, 7297, 7995, 4829, 7800, 7801, 7802.",
+      "accessed_at": "2026-12-01T05:42:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "currency": "EUR"
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-whitebit-nova-faq",
+      "url": "https://help.whitebit.com/hc/en-gb/articles/35510447111965-N%C3%B3va-Card-Quick-FAQ",
+      "title": "Nóva Card – Quick FAQ (WhiteBIT help centre, undated)",
+      "source_type": "help_center",
+      "excerpt": "31 named countries (EU-27, Norway, Iceland, Liechtenstein, Ukraine); physical or virtual; delivery by DHL Standard, DHL Express or standard mail; 'there is no option to top up the card directly' — payments debit the exchange account, shown in EUR; cashback max 25 EUR/month, min 5 USDC, 3 active categories changeable every 7 days, shown in BTC or WBT; Juventus 10% discount.",
+      "accessed_at": "2026-12-01T05:42:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-whitebit-nova-settings",
+      "url": "https://help.whitebit.com/hc/en-gb/articles/35509903978013-N%C3%B3va-Card-Settings-and-Security",
+      "title": "Nóva Card Settings and Security (WhiteBIT help centre)",
+      "source_type": "help_center",
+      "excerpt": "Card auto-closed after 3 months without use; cashback balance kept; 'Reactivation fee: 5 EUR' payable from Main Balance, Google Pay or Apple Pay. Freeze/unfreeze, PIN change (plastic only), 3D Secure confirmation. 'Starting March 23, 2026, the reissuance process for WhiteBIT Nova cards will begin for users with a verified Ukrainian address' with '3% cashback on all transactions for one month'.",
+      "accessed_at": "2026-12-01T05:42:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "contradictory",
+      "contradiction_note": "The fee table states 'Inactivity fee: 0 EUR' while this article charges 5 EUR to reactivate a card closed after 3 months of inactivity. Both recorded: no periodic inactivity fee, one-off reactivation fee."
+    },
+    {
+      "id": "ev-whitebit-nova-issuer",
+      "url": "https://help.whitebit.com/hc/en-gb/articles/35509978322845-N%C3%B3va-Card-Issuer-and-Terms",
+      "title": "Nóva Card Issuer and Terms (WhiteBIT help centre)",
+      "source_type": "issuer_doc",
+      "excerpt": "Card 'issued and provided by Wallester AS payment Institution', supervised by Finantsinspektsioon (Estonia), card registration number 11812882; Wallester is 'an official Visa Principal Member'. Terms of use: https://cdn.whitebit.com/card/tos.pdf (PDF not read, undated on the page). WhiteBIT contracting entity not named.",
+      "accessed_at": "2026-12-01T05:45:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-whitebit-nova-cashback",
+      "url": "https://help.whitebit.com/hc/en-gb/articles/35509494697757",
+      "title": "Nóva Card Cashback: Categories and MCC List (WhiteBIT help centre)",
+      "source_type": "official_terms",
+      "excerpt": "Max 25 EUR/month, min withdrawal 5 USDC, 3 active categories, changes once every 7 days; 'The amount of cashback % can change dynamically, so you should always check its values in the application'; MCC lists per category (taxi, subscriptions, groceries, food, pets, medicine, gaming, entertainment, auto, computers, beauty, clothing); MCC 6012 'up to 3% fee'; none in restricted territories.",
+      "accessed_at": "2026-12-01T05:45:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-whitebit-nova-what-is",
+      "url": "https://help.whitebit.com/hc/en-gb/articles/35388702150301-What-is-the-WhiteBIT-N%C3%B3va-debit-card",
+      "title": "What is the WhiteBIT Nóva debit card? (WhiteBIT help centre)",
+      "source_type": "help_center",
+      "excerpt": "'WhiteBIT Visa debit card' that 'allows spending crypto to pay for any daily purchases'; same 31-country list; 'Cashback on purchases across 15+ categories'; virtual or physical; no card-to-card transfers.",
+      "accessed_at": "2026-12-01T05:45:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-whitebit-nova-debit-card",
+      "url": "https://help.whitebit.com/hc/en-gb/articles/23273438576925-Nova-debit-card",
+      "title": "Nova debit card (WhiteBIT help centre, long-form article)",
+      "source_type": "help_center",
+      "excerpt": "'Only registered WhiteBIT users who have successfully completed Level 3 (Advanced/WhiteBIT Nova) identity verification (or Level 2 for users from EU countries) can apply'; 'Applying for a card is free of charge'; delivery DHL 20 / DHL Express 40 / standard mail 12 EUR; same fee table as the fees article; balance top-up crypto 0%, bank 0.1%; invite-friends 1 USDC, cap 50.",
+      "accessed_at": "2026-12-01T05:45:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-whitebit-nova-limits",
+      "url": "https://help.whitebit.com/hc/en-gb/articles/27153436263453-WhiteBIT-N%C3%B3va-limits",
+      "title": "WhiteBIT Nóva limits (WhiteBIT help centre)",
+      "source_type": "help_center",
+      "excerpt": "Daily spend 10,000 EUR, monthly 25,000 EUR; user-set online daily limit 0–10,000 EUR; ATM 1,000 EUR/day and 3,000 EUR/month equivalent (physical only); resets 00:00:01 UTC daily / 1st of month; cancelled transactions not counted, refunds counted; max cashback 25 EUR/month, min withdrawal 5 USDC.",
+      "accessed_at": "2026-12-01T05:45:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    }
+  ],
+  "links": {
+    "official_url": "https://whitebit.com/",
+    "affiliate": {
+      "program_id": "whitebit-affiliate",
+      "status": "identified",
+      "url": null
+    }
+  },
+  "freshness": {
+    "last_content_verified_at": "2026-12-01T05:45:00Z",
+    "last_auto_check_at": null
+  },
+  "changelog": [
+    {
+      "date": "2026-12-01T05:55:00Z",
+      "field": "*",
+      "reason": "Initial record from 8 official WhiteBIT help-centre articles read by the unattended research run (fees/limits/restricted MCCs, Quick FAQ, settings and security, issuer and terms, cashback categories and MCC list, what is the Nóva card, Nova debit card long-form article, Nóva limits) plus the affiliate-programme articles (→ data/affiliate/whitebit-affiliate.json) — single read; second independent read ≥ 24 h later required before publication. Visa debit card issued by Wallester AS (Estonia) spending directly from the exchange balance in EUR; 31 eligible countries (EU-27 + NO, IS, LI + UA); Level 3 KYC (Level 2 for EU users); free to apply, delivery 12/20/40 EUR; transaction fee up to 1%; ATM 3 EUR (EEA) / 3 EUR + 2.2% (non-EEA); limits 10k/25k EUR; cashback capped at 25 EUR/month with NO published rate — not modelled as a reward (the validator requires a percent and none is published; described in editorial only). UNKNOWN: cashback rate per category, FX markup (only 'up to 1%' transaction fee), Apple/Google Pay provisioning of the card, fees for Apple/Google Pay top-up and 'Convert to Spending', WhiteBIT contracting entity, terms-of-use date (PDF at cdn.whitebit.com/card/tos.pdf not read), end date of the 3% reissuance bonus (Ukrainian PoA, from 2026-03-23/24). CONTRADICTIONS recorded: inactivity fee 0 EUR vs 5 EUR reactivation fee; cashback minimum in USDC vs balance in BTC/WBT; category MCC lists differ between the cashback article and the long-form article; reissuance start 'March 23' (settings) vs 'March 24' (long-form). The X-article hint of 'up to 10% BTC cashback' is NOT confirmed by any official page.",
+      "evidence": [
+        "ev-whitebit-nova-fees",
+        "ev-whitebit-nova-issuer",
+        "ev-whitebit-nova-debit-card"
+      ],
+      "actor": "claude"
+    }
+  ],
+  "editorial": {
+    "summary": "Visa debit card from the WhiteBIT exchange, issued by Wallester AS (Estonia), for residents of the EU/EEA and Ukraine: free to apply, no monthly fee, spends crypto straight from the exchange balance in EUR with a transaction fee of up to 1%. Category cashback exists but its rate is only shown in the app and is capped at 25 EUR per month.",
+    "good_for": [
+      "WhiteBIT users in the EEA or Ukraine who want to spend exchange balances (USDC, BTC, ETH, WBT…) without a monthly fee",
+      "Small category-based cashback on everyday spending (groceries, food, transport, subscriptions)"
+    ],
+    "not_for": [
+      "Anyone outside the 31 listed countries (non-EEA applicants go on a waiting list)",
+      "Heavy cashback seekers: the cap is 25 EUR per month and the rate is not published",
+      "Frequent ATM users: 3 EUR per withdrawal in the EEA, 3 EUR + 2.2% elsewhere, physical card only"
+    ],
+    "watch_outs": [
+      "Category cashback exists (up to 3 user-chosen MCC categories, cap 25 EUR/month, min withdrawal 5 USDC, paid in BTC or WBT) but its percentage 'can change dynamically' and is only visible in the app — no rate is published, so no cashback is modelled and the calculator credits none.",
+      "'Transaction fees — up to 1%': the exact rate and any FX markup on non-EUR payments are not published; we model 1% and FX as unknown.",
+      "A card unused for 3 months is closed automatically; reactivation costs 5 EUR although the fee table shows a 0 EUR inactivity fee.",
+      "Level 3 identity verification (Level 2 for EU users) with proof of address is required before applying.",
+      "Third-party claims of 'up to 10% cashback' are not supported by the official pages read."
+    ]
+  }
+}
