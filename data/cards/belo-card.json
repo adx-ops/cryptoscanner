@@ -1,0 +1,400 @@
+{
+  "schema_version": "1.0.0",
+  "id": "belo-card",
+  "slug": "belo-card",
+  "name": "belo Mastercard Prepaid Card",
+  "brand": "belo",
+  "provider_id": "belo",
+  "issuer": {
+    "name": "Paxsys S.A. (Argentina; payment-service provider, 'not authorized to operate as a financial institution' by the BCRA); processor named as data recipient: Pomelo Fintech Services S.A.S.",
+    "status": "verified",
+    "evidence": [
+      "ev-belo-mc-special-terms",
+      "ev-belo-mc-reported"
+    ]
+  },
+  "network": "mastercard",
+  "category": "prepaid",
+  "record_status": "validated",
+  "product_status": "active",
+  "is_demo": false,
+  "form_factors": [
+    "virtual",
+    "physical"
+  ],
+  "custody": "custodial",
+  "funding": {
+    "mechanism": "spend_from_balance",
+    "conversion": "at_spend",
+    "supported_assets_note": "The card draws on the belo account balance: 'use your pesos (Argentine) or cryptocurrencies in any store' after you 'Enable your payment currencies' in the app; 'Consumptions with the Prepaid Card are paid in Argentine Pesos' and when paid with crypto or foreign currency 'the Developer will make the exchange between the corresponding currencies on behalf of the User' at 'the official exchange rate of the Banco de la Nación Argentina ... plus additional costs' (Special Terms). Which crypto assets can be enabled as payment currencies is not listed on the pages read. Peso balances 'do not constitute deposits in a financial institution'.",
+    "evidence": [
+      "ev-belo-mc-product",
+      "ev-belo-mc-special-terms",
+      "ev-belo-mc-where"
+    ]
+  },
+  "variants": [
+    {
+      "id": "belo-card-ar",
+      "region_label": "Argentina",
+      "currency": "ARS",
+      "eligibility": {
+        "residence_allowed": [
+          "AR"
+        ],
+        "residence_excluded": [],
+        "default_for_unlisted": "ineligible",
+        "nationality_restrictions_note": "'Currently, only people with an identity document issued in Argentina, and a delivery address within the country, can request it' (product page); 'At the moment, cards are only enabled for Argentine users' (request page); 'If you created your belo account with an Argentine DNI' (Argentina feature page). Age: the Special Terms (2025-01-06) admit 'Any User over 13 years of age' as cardholder — recorded as published, not checked against the general terms. belo accounts can be opened by residents of 11 countries (AR, BO, BR, CL, CO, EC, PA, PY, PE, UY, VE), but the Mastercard is Argentina-only.",
+        "delivery_countries": [
+          "AR"
+        ],
+        "usage_note": "Usable 'Everywhere in the world, in any physical or virtual business that accepts Mastercard®'; purchases abroad are 'settled in pesos, so the price is quoted at the official dollar rate and adjusted to the taxes in effect at the time of the transaction'. Cash withdrawals: 'Under no circumstances may withdrawals be made outside the Republic of Argentina' (Special Terms). The 'List of Restricted Jurisdictions and Activities' (17 countries) belongs to the separate 'Belo Spend Card Terms' (the Visa 'belo Lux' global card, not modelled here) and bars card use for 'Purchase or exchange of cryptocurrencies' among other activities.",
+        "evidence": [
+          "ev-belo-mc-product",
+          "ev-belo-mc-request",
+          "ev-belo-mc-special-terms",
+          "ev-belo-countries",
+          "ev-belo-from-argentina",
+          "ev-belo-restricted"
+        ],
+        "status": "verified"
+      },
+      "kyc": {
+        "initial_verification": "required",
+        "editorial_level": "standard",
+        "requirements": [
+          "id_document",
+          "other"
+        ],
+        "stages_note": "Account opening requires identity verification: 'you will need to provide documentation that verifies your identity. This could be a passport, driver's license or national ID card' (countries page); the card additionally requires an identity document issued in Argentina (DNI). Virtual card: 'automatically enabled on your account... No previous requirements needed' once the account exists; physical card unlocked after one month of virtual-card use or 'more than 10 successful purchases with the virtual card'. Special Terms allow rejection or cancellation for 'inconsistencies in the data, documentation and/or information provided'. Selfie and proof of address are not mentioned on the pages read.",
+        "evidence": [
+          "ev-belo-countries",
+          "ev-belo-mc-request",
+          "ev-belo-mc-product",
+          "ev-belo-mc-special-terms"
+        ],
+        "status": "verified"
+      },
+      "tiers": [
+        {
+          "id": "standard",
+          "name": "belo Mastercard",
+          "access": {
+            "type": "free",
+            "note": "'The belo Mastercard is obtained completely free of charge from the app' (product page); 'No issuance or maintenance fees'. Requirement: 'Have funds in your belo account.'",
+            "status": "verified",
+            "evidence": [
+              "ev-belo-mc-product",
+              "ev-belo-mc-fees"
+            ]
+          },
+          "fees": [
+            {
+              "type": "issuance",
+              "kind": "none",
+              "conditions": "Fee page: 'Issuance cost: $ 0'; product page: 'No issuance or maintenance fees'. Special Terms: reissuance after cancellation 'shall be subject to the applicable Fees' (no amount); 'Cost for physical card replacement: 2,50 USDT' (fee page).",
+              "status": "verified",
+              "evidence": [
+                "ev-belo-mc-fees",
+                "ev-belo-mc-product",
+                "ev-belo-mc-special-terms"
+              ]
+            },
+            {
+              "type": "delivery",
+              "kind": "none",
+              "conditions": "Fee page: 'Shipping cost: $ 0' (undated help article). The dated Special Terms (2025-01-06) state 'Charges may apply for delivery of the Prepaid Card, which will be informed in the Application' without an amount — see contradiction note on ev-belo-mc-special-terms.",
+              "status": "contradictory",
+              "evidence": [
+                "ev-belo-mc-fees",
+                "ev-belo-mc-special-terms"
+              ]
+            },
+            {
+              "type": "subscription",
+              "kind": "none",
+              "period": "month",
+              "conditions": "'Maintenance cost: $ 0' (fee page); 'No issuance or maintenance fees' (product page). Special Terms: the card may be cancelled 'in case it is not used by the Card Holder for a period of 3 (three) months, without requiring prior notice'.",
+              "status": "verified",
+              "evidence": [
+                "ev-belo-mc-fees",
+                "ev-belo-mc-product"
+              ]
+            },
+            {
+              "type": "conversion",
+              "kind": "unknown",
+              "conditions": "Crypto balances are converted to pesos at the time of purchase at 'the official exchange rate of the Banco de la Nación Argentina ... plus additional costs' (Special Terms); the product page promises 'a much more competitive conversion rate' without a number. No spread or percentage is published → unknown.",
+              "status": "unknown",
+              "evidence": [
+                "ev-belo-mc-special-terms",
+                "ev-belo-mc-product"
+              ]
+            },
+            {
+              "type": "fx",
+              "kind": "unknown",
+              "conditions": "International purchases are settled in pesos 'at the official dollar rate and adjusted to the taxes in effect at the time of the transaction'. The fee page publishes only minimums: 'Minimum cost associated with international transactions: 0,30 USDT' and '0,40 USDT' for selected merchants (digital items, gaming platforms); the percentage above the minimum is not printed, and the Special Terms add 'additional costs' and possible 'taxes, deductions or withholdings' → unknown. The product page's 'you will no longer need to pay those international purchase fees' is marketing wording, not modelled.",
+              "status": "unknown",
+              "evidence": [
+                "ev-belo-mc-fees",
+                "ev-belo-mc-where",
+                "ev-belo-mc-special-terms"
+              ]
+            },
+            {
+              "type": "atm_withdrawal",
+              "kind": "percent",
+              "percent": 3,
+              "min": {
+                "amount": 0.5,
+                "currency": "USD"
+              },
+              "period": "per_transaction",
+              "conditions": "'ATM withdrawal fees: 3% o 0,50 USDT (mínimo)' (fee page; minimum quoted in USDT, recorded 1:1 in USD). Cash 'from any ATM in Argentina' only; 'Under no circumstances may withdrawals be made outside the Republic of Argentina' (Special Terms, which also say withdrawals 'may be subject to charges ... informed in the Application'). ATM operator fees not addressed.",
+              "status": "verified",
+              "evidence": [
+                "ev-belo-mc-fees",
+                "ev-belo-mc-product",
+                "ev-belo-mc-special-terms"
+              ]
+            },
+            {
+              "type": "topup",
+              "kind": "unknown",
+              "status": "unknown"
+            },
+            {
+              "type": "inactivity",
+              "kind": "unknown",
+              "conditions": "No inactivity fee is listed; instead the Special Terms allow cancellation of the card after 3 months without use.",
+              "status": "unknown",
+              "evidence": [
+                "ev-belo-mc-special-terms"
+              ]
+            }
+          ],
+          "rewards": [],
+          "limits": [
+            {
+              "type": "spend",
+              "note": "Amounts not published: 'We recommend raising your belo Mastercard® limits from the \"My Cards\" section to avoid reaching the predetermined maximum amount' (product page); 'daily use limits for operations determined by the Developer or by the associated service networks' (Special Terms).",
+              "status": "unknown",
+              "evidence": [
+                "ev-belo-mc-product",
+                "ev-belo-mc-special-terms"
+              ]
+            },
+            {
+              "type": "other",
+              "note": "'You'll be able to create up to 3 virtual cards per calendar year.' (fee page)",
+              "status": "verified",
+              "evidence": [
+                "ev-belo-mc-fees"
+              ]
+            }
+          ],
+          "mobile_wallets": [
+            "google_pay"
+          ],
+          "mobile_wallets_status": "verified"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-belo-mc-fees",
+      "url": "https://help.belo.app/en/articles/5844884-does-the-belo-mastercard-have-any-cost",
+      "title": "Does the belo Mastercard® have any cost? | Belo Help Center (undated)",
+      "source_type": "pricing_page",
+      "excerpt": "'The prepaid card has no issuance or maintenance costs.' Issuance cost '$ 0'; Shipping cost '$ 0'; Maintenance cost '$ 0'; 'Minimum cost associated with international transactions' '0,30 USDT'; selected merchants (digital items, gaming) '0,40 USDT'; 'ATM withdrawal fees' '3% o 0,50 USDT (mínimo)'; 'Cost for physical card replacement' '2,50 USDT'; 'up to 3 virtual cards per calendar year'.",
+      "accessed_at": "2026-12-02T05:47:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "AR"
+        ],
+        "note": "Amounts quoted in USDT on an ARS-settled card; recorded 1:1 in USD."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-belo-mc-special-terms",
+      "url": "https://help.belo.app/en/articles/8834047-special-conditions-prepaid-mastercard-prepaid-card",
+      "title": "Special Terms and Conditions - Prepaid Mastercard® Prepaid Card | Belo Help Center (dated January 6, 2025; 'Updated this week' on 2026-12-02)",
+      "source_type": "official_terms",
+      "excerpt": "'The issuer of the prepaid card is Paxsys S.A., which only offers payment services'; Pomelo Fintech Services S.A.S. named as data recipient; 'Any User over 13 years of age' may be a holder; 'Consumptions with the Prepaid Card are paid in Argentine Pesos'; conversion at the BNA official rate 'plus additional costs'; 'Charges may apply for delivery'; withdrawals 'may be subject to charges'.",
+      "accessed_at": "2026-12-02T05:52:00Z",
+      "effective_from": "2025-01-06",
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "AR"
+        ],
+        "currency": "ARS"
+      },
+      "verification": "contradictory",
+      "contradiction_note": "The dated terms say delivery 'Charges may apply' and ATM withdrawals 'may be subject to charges' with no amounts, deferring to a fee schedule 'on the Platform'; the undated help-centre fee article prints shipping '$ 0' and ATM '3% o 0,50 USDT (mínimo)'. The terms admit holders 'over 13 years of age'; no other page states an age. The developer's legal entity is not named in the terms."
+    },
+    {
+      "id": "ev-belo-mc-product",
+      "url": "https://help.belo.app/en/articles/5650348-the-belo-mastercard",
+      "title": "The belo Mastercard® | Belo Help Center ('Updated over 2 months ago' on 2026-12-02)",
+      "source_type": "help_center",
+      "excerpt": "'A prepaid belo Mastercard® to use your cryptocurrencies in any physical or virtual business'; 'withdraw cash 24/7 from any ATM in Argentina'; 'only people with an identity document issued in Argentina, and a delivery address within the country, can request it'; virtual and physical; 'Both can be connected to Google Pay'; 'No issuance or maintenance fees'.",
+      "accessed_at": "2026-12-02T05:52:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "AR"
+        ]
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-belo-mc-request",
+      "url": "https://help.belo.app/en/articles/5983150-how-do-i-request-my-belo-mastercard",
+      "title": "How do I request my belo Mastercard®? | Belo Help Center ('Updated over 2 months ago' on 2026-12-02)",
+      "source_type": "eligibility_page",
+      "excerpt": "'At the moment, cards are only enabled for Argentine users.' Virtual card 'automatically enabled on your account... No previous requirements needed'; physical card after one month of virtual use or 'more than 10 successful purchases with the virtual card'; delivery address may differ from the ID address; physical card must be activated in the app.",
+      "accessed_at": "2026-12-02T05:50:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "AR"
+        ]
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-belo-mc-where",
+      "url": "https://help.belo.app/en/articles/5650367-where-can-i-use-my-belo-mastercard",
+      "title": "Where can I use my belo Mastercard®? | Belo Help Center ('Updated over 2 months ago' on 2026-12-02)",
+      "source_type": "help_center",
+      "excerpt": "'Everywhere in the world, in any physical or virtual business that accepts Mastercard®.' 'Payments are settled in pesos, so the price is quoted at the official dollar rate and adjusted to the taxes in effect at the time of the transaction'.",
+      "accessed_at": "2026-12-02T05:50:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-belo-mc-reported",
+      "url": "https://help.belo.app/en/articles/5993039-are-my-card-expenditures-reported",
+      "title": "Are my card expenditures reported? | Belo Help Center ('Updated over 6 months ago' on 2026-12-02)",
+      "source_type": "help_center",
+      "excerpt": "'All expenses made with your belo Mastercard® are traceable by regulatory agencies'; 'you are using a prepaid card issued within the jurisdiction of Argentina'; 'The payment reconciliation is done in Argentine pesos'.",
+      "accessed_at": "2026-12-02T05:50:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-belo-countries",
+      "url": "https://help.belo.app/en/articles/5705628-what-can-i-do-with-belo-in-my-country",
+      "title": "What can I do with belo in my country? | Belo Help Center ('Updated over 2 months ago' on 2026-12-02)",
+      "source_type": "eligibility_page",
+      "excerpt": "Account countries: Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Panama, Paraguay, Peru, Uruguay, Venezuela. 'You can currently create your belo personal account as long as your residence matches one of the enabled countries.' ID: 'a passport, driver's license or national ID card'. The per-country feature table lost its headers in the fetch; card availability per country unreadable.",
+      "accessed_at": "2026-12-02T05:52:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "Feature-by-country table unreadable by the fetcher (needs browser read)."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-belo-from-argentina",
+      "url": "https://help.belo.app/en/articles/5076464-what-can-you-do-with-belo-from-argentina",
+      "title": "What can you do with belo from Argentina? | Belo Help Center (undated)",
+      "source_type": "help_center",
+      "excerpt": "'If you created your belo account with an Argentine DNI, these are all the features available to you today' — includes 'With your Mastercard® prepaid card (physical or virtual).' Deposits in pesos (CBU/CVU/alias), crypto, dollars (credited in USDT/USDC), EUR; QR payments in Argentina, Pix in Brazil.",
+      "accessed_at": "2026-12-02T05:50:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "AR"
+        ]
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-belo-restricted",
+      "url": "https://help.belo.app/en/articles/12873331-list-of-restricted-jurisdictions-and-activities",
+      "title": "List of Restricted Jurisdictions and Activities | Belo Help Center ('Last Updated: March 10th 2026')",
+      "source_type": "eligibility_page",
+      "excerpt": "Refers to the 'Belo Spend Card Terms' (the Visa global card). 'Restricted Jurisdictions ... whose residents may not register for or operate a Card': Belarus, China (Mainland), Cuba, India, Iran, Iraq, Israel, Myanmar, Nepal, Nicaragua, North Korea, Russia, Syria, Turkey, Ukraine, Venezuela, Vietnam. Card may not be used for 'Purchase or exchange of cryptocurrencies', gambling, firearms, etc.",
+      "accessed_at": "2026-12-02T05:50:00Z",
+      "effective_from": "2026-03-10",
+      "expires_at": null,
+      "scope": {
+        "note": "Applies to the Belo Spend Card Terms (Visa 'belo Lux' global card), not expressly to the Argentine Mastercard."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-belo-lux",
+      "url": "https://help.belo.app/en/articles/13687748-how-does-the-global-card-belo-lux-work",
+      "title": "How does the global card belo Lux work? | Belo Help Center (October 5, 2026)",
+      "source_type": "help_center",
+      "excerpt": "Separate product: 'The belo global card is a VISA® card issued abroad'; 'Our card is issued in Puerto Rico and has no issuance or maintenance fees'; international 'Fee: 1% of the purchase amount'; requires 'A verified belo account' and 'A balance greater than 25 USD₮'; 'issued digitally', Apple Pay / Google Pay; prepaid. Links to the 'Belo Spend Card Terms' (13753299), unreadable (client error).",
+      "accessed_at": "2026-12-02T05:47:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "Not modelled in this record (different network and issuer); listed as candidate belo-lux-global-card."
+      },
+      "verification": "verified"
+    }
+  ],
+  "links": {
+    "official_url": "https://www.belo.app/",
+    "affiliate": {
+      "program_id": null,
+      "status": "none",
+      "url": null
+    }
+  },
+  "freshness": {
+    "last_content_verified_at": "2026-12-02T05:52:00Z",
+    "last_auto_check_at": null
+  },
+  "changelog": [
+    {
+      "date": "2026-12-02T06:05:00Z",
+      "field": "*",
+      "reason": "Initial record from 10 official belo help-centre articles read by the unattended research run (help.belo.app: Mastercard cost article, Special Terms and Conditions of the Prepaid Mastercard dated 2025-01-06, The belo Mastercard, How do I request my belo Mastercard, Where can I use it, Are my card expenditures reported, What can I do with belo in my country, What can you do with belo from Argentina, List of Restricted Jurisdictions and Activities 2026-03-10, How does the global card belo Lux work) — single read; second independent read ≥ 24 h later required before publication. Argentine prepaid Mastercard issued by Paxsys S.A., settled in ARS, virtual (immediate) and physical (after one month or 10 purchases), Argentina-only (Argentine ID + delivery address), Google Pay; issuance, shipping and maintenance $0; ATM 3% (min 0.50 USDT) in Argentina only; international purchases at the official dollar rate plus taxes, minimum 0.30/0.40 USDT; replacement 2.50 USDT; 3 virtual cards per year. UNKNOWN: FX percentage, conversion spread, top-up fee, spend/ATM limits, belo's legal entity, which crypto assets can be enabled for payment, Apple Pay. CONTRADICTIONS recorded: delivery '$ 0' (help) vs 'Charges may apply' (terms); ATM fee stated (help) vs 'may be subject to charges' (terms); age 'over 13' in the terms. Not read: Belo Spend Card Terms (13753299, client error — Visa 'belo Lux' card), Belo Business Spend Card Terms (14667790), the 16-article Mastercard collection index, the general Terms of Service, the per-country feature table (unreadable), countries eligible for card top-ups (list unreadable). No referral or affiliate programme found on the pages read or in search.",
+      "evidence": [
+        "ev-belo-mc-fees",
+        "ev-belo-mc-special-terms",
+        "ev-belo-mc-product"
+      ],
+      "actor": "claude"
+    }
+  ],
+  "editorial": {
+    "summary": "Argentina-only prepaid Mastercard from the belo wallet, issued by Paxsys S.A. and settled in pesos: free to issue, ship and keep, virtual card instantly and physical after a month of use, Google Pay, cash at Argentine ATMs for 3% (min 0.50 USDT). Crypto or peso balances are converted at the time of purchase at the Banco Nación official rate 'plus additional costs' that belo does not quantify; international purchases carry the taxes in force plus a 0.30 USDT minimum fee.",
+    "good_for": [
+      "Argentine residents who hold pesos or crypto in belo and want a free virtual/physical Mastercard with Google Pay",
+      "Occasional cash needs inside Argentina (3% ATM fee, minimum 0.50 USDT)"
+    ],
+    "not_for": [
+      "Anyone outside Argentina — the card requires an Argentine identity document and delivery address",
+      "Frequent foreign spending: settled in pesos at the official rate plus taxes, with an unpublished conversion markup",
+      "Cashback seekers: no rewards programme on the official pages"
+    ],
+    "watch_outs": [
+      "No percentage is published for international purchases or crypto conversion — only minimum fees (0.30 / 0.40 USDT) and 'additional costs' in the terms; both are modelled as unknown, not free.",
+      "The dated Special Terms say delivery and ATM withdrawals 'may be subject to charges' while the help-centre fee article prints $0 shipping and a 3% ATM fee.",
+      "The Special Terms admit cardholders 'over 13 years of age'.",
+      "Unused cards can be cancelled after three months without notice.",
+      "A separate Visa 'belo Lux' global card (issued in Puerto Rico, 1% international fee, >25 USDT balance) exists; its terms could not be read and it is not covered by this record."
+    ]
+  }
+}

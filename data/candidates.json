@@ -1,6 +1,6 @@
 {
-  "_note": "Discovery list maintained by agents/discovery-run.md. Never evidence. priority = cross_listing_count×2 + 3 (official publisher affiliate programme known) + 1 (referral programme known) + 1 (no-KYC-initial claim AND operator named) − 5 (operator undisclosed); validated/published = 0. Sponsored entries on directories count as one source, like any other. regions_hint = regions as a directory describes them (not the provider's statement); the research run replaces it with `regions` from the official eligibility page. Discovery 2026-11-09: cross_listing_count increments only for a new source domain, not a new page of a known directory. Discovery 2026-11-23: priority recomputed for every entry with the header formula (+3 only when affiliate_hint names a publisher programme; +1 for referral/ambassador); +2 region bonus not applied (every region in src/lib/regions.ts already has a published card). Discovery 2026-11-26: one X article (Gronko_mania, 50 cards) counted as one source like any directory; 10 new entries, 42 existing entries cross-listed. Discovery 2026-11-30: MX/AR/VN rotation; a provider's own blog listing its own card is not a cross-listing; priority recomputed for touched entries only (three blocked entries zeroed by research runs — agora, bitpay, 1inch — left as set). Research 2026-11-30: pionex-card and ripio-card validated (priority zeroed).",
-  "updated": "2026-12-01",
+  "_note": "Discovery list maintained by agents/discovery-run.md. Never evidence. priority = cross_listing_count×2 + 3 (official publisher affiliate programme known) + 1 (referral programme known) + 1 (no-KYC-initial claim AND operator named) − 5 (operator undisclosed); validated/published = 0. Sponsored entries on directories count as one source, like any other. regions_hint = regions as a directory describes them (not the provider's statement); the research run replaces it with `regions` from the official eligibility page. Discovery 2026-11-09: cross_listing_count increments only for a new source domain, not a new page of a known directory. Discovery 2026-11-23: priority recomputed for every entry with the header formula (+3 only when affiliate_hint names a publisher programme; +1 for referral/ambassador); +2 region bonus not applied (every region in src/lib/regions.ts already has a published card). Discovery 2026-11-26: one X article (Gronko_mania, 50 cards) counted as one source like any directory; 10 new entries, 42 existing entries cross-listed. Discovery 2026-11-30: MX/AR/VN rotation; a provider's own blog listing its own card is not a cross-listing; priority recomputed for touched entries only (three blocked entries zeroed by research runs — agora, bitpay, 1inch — left as set). Research 2026-11-30: pionex-card and ripio-card validated (priority zeroed). Research 2026-12-02: fuse-card and belo-card validated (priority zeroed); belo-lux-global-card added from an official belo page (priority 2 set by the research run); rizon-card needs_browser_read cleared (official help centre now in search).",
+  "updated": "2026-12-02",
   "entries": [
     {
       "provider": "Wirex",
@@ -390,8 +390,10 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-10-28",
-      "priority": 2
+      "last_seen": "2026-12-02",
+      "priority": 2,
+      "needs_browser_read": true,
+      "note": "2026-12-02: research attempt — trastra.com/fees read (763 characters): only SEPA limits (10 000 € daily / 30 000 € monthly withdrawal, SEPA out 0.1% min 1 €) and 'Buy crypto with any other card 7% + miner's fee (min. 5 €)' render; no card issuance, monthly, FX or ATM row, no links — the card fee section is absent or client-rendered. The official blog ('11 Reasons TRASTRA is the Best Crypto Debit Card', undated) quotes 9 € card order, 15 € annual service, non-EU ATM 2.25 € + 3%, 8,000 €/day — marketing, undated, not evidence; no issuer named. Not blocked: read the full fee page, terms and countries in a browser session; check that the card is still orderable."
     },
     {
       "provider": "Holyheld",
@@ -1679,10 +1681,10 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "priority": 4,
-      "needs_browser_read": true,
-      "note": "2026-11-18: research attempt — web search returns only directories (cryptocards.so, coininterestrate, opencryptocards), reviews (bitdegree, medium, G2), press (appdevelopermagazine), partner pages (rain.xyz case study 'Rizon taps Rain to launch stablecoin-backed cards', partners.circle.com) and an App Store listing; no official Rizon domain surfaced, so the fetcher cannot reach the operator's pages (provenance). Not blocked: identify the official site (operator, issuer via Rain, fees, countries, KYC, terms) in a browser session. | 2026-11-19: skipped by the research run (needs_browser_read set 2026-11-18; no new search).",
+      "needs_browser_read": false,
+      "note": "2026-11-18: research attempt — web search returns only directories (cryptocards.so, coininterestrate, opencryptocards), reviews (bitdegree, medium, G2), press (appdevelopermagazine), partner pages (rain.xyz case study 'Rizon taps Rain to launch stablecoin-backed cards', partners.circle.com) and an App Store listing; no official Rizon domain surfaced, so the fetcher cannot reach the operator's pages (provenance). Not blocked: identify the official site (operator, issuer via Rain, fees, countries, KYC, terms) in a browser session. | 2026-11-19: skipped by the research run (needs_browser_read set 2026-11-18; no new search). | 2026-12-02: an official Rizon help centre surfaced in search (intercom.help/rizon: 'Rizon Global Inc spend card terms' article 11822548 and 'Rizon US spend card terms' article 11670378), so the fetcher can now reach it via a site: search — needs_browser_read cleared; next research run should start there (operator Rizon Global Inc, cards via Rain).",
       "regions_hint": [
         "AR (directory)"
       ]
@@ -2224,14 +2226,19 @@
       "cross_listing_count": 1,
       "no_kyc_claim": false,
       "affiliate_hint": "unknown",
-      "status": "identified",
+      "status": "validated",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
-      "priority": 2,
+      "last_seen": "2026-12-02",
+      "priority": 0,
       "regions_hint": [
         "LATAM"
       ],
-      "discovery_note": "Argentina first"
+      "discovery_note": "Argentina first",
+      "operator_named": true,
+      "regions": [
+        "AR"
+      ],
+      "note": "2026-12-02: validated by the research run → data/cards/belo-card.json (Argentine prepaid Mastercard, issuer Paxsys S.A., help.belo.app). The separate Visa 'belo Lux' global card is a new candidate (belo-lux-global-card). No referral/affiliate programme found."
     },
     {
       "provider": "Lemon Cash",
@@ -3406,12 +3413,14 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-02",
       "priority": 4,
       "regions_hint": [
         "NG (directory)"
       ],
-      "discovery_note": "cryptocards.so routes every provider link through /go/<slug> and discloses commissions (affiliate route exists, programme unknown). Third-party hint (X article 2026-11-21, not evidence): virtual cards for eligible European users; ~$10 issuance, ~0.5% stablecoin funding fee."
+      "discovery_note": "cryptocards.so routes every provider link through /go/<slug> and discloses commissions (affiliate route exists, programme unknown). Third-party hint (X article 2026-11-21, not evidence): virtual cards for eligible European users; ~$10 issuance, ~0.5% stablecoin funding fee.",
+      "needs_browser_read": true,
+      "note": "2026-12-02: research attempt — web search ('Trustee Plus crypto card virtual Visa fees official trustee', 'site:trusteeglobal.eu card', '\"trusteeglobal.eu\" Trustee Plus card fees limits KYC help', 'Trustee Plus Wallet & Card official help centre') returns only app-store listings, Trustpilot, directories (polymart, cryptocardhub, cryptocards.so), press (forklog) and reviews; no page of trusteeglobal.eu is indexed, so the fetcher cannot reach the operator's pages (provenance). Not blocked: locate the official fee/terms/KYC pages in a browser session."
     },
     {
       "provider": "Bitnob",
@@ -3892,17 +3901,38 @@
       ],
       "cross_listing_count": 2,
       "no_kyc_claim": false,
-      "operator_named": null,
+      "operator_named": true,
       "affiliate_hint": "unknown",
-      "status": "identified",
+      "status": "validated",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30",
-      "priority": 4,
+      "last_seen": "2026-12-02",
+      "priority": 0,
       "regions_hint": [
         "unknown",
         "AR (directory)"
       ],
-      "discovery_note": "Third-party hint (X article 2026-11-21, not evidence): Solana smart wallet with a virtual Visa for eligible USDC spending; advertised zero top-up and transaction fees; Apple Pay; no physical card, no ATM; regional issuance."
+      "discovery_note": "Third-party hint (X article 2026-11-21, not evidence): Solana smart wallet with a virtual Visa for eligible USDC spending; advertised zero top-up and transaction fees; Apple Pay; no physical card, no ATM; regional issuance.",
+      "regions": [
+        "US (except NY, AK)",
+        "AR",
+        "BO",
+        "BR",
+        "CO",
+        "CR",
+        "DO",
+        "EC",
+        "SV",
+        "GH",
+        "GT",
+        "HN",
+        "MX",
+        "PA",
+        "NG",
+        "PY",
+        "PE",
+        "UY"
+      ],
+      "note": "2026-12-02: validated by the research run → data/cards/fuse-card.json (fusewallet.com support pages, Fuse terms, bridge.xyz Lead Bank cardholder agreement). Personal referral only (5 USDC × 5) → data/affiliate/fuse-referral.json."
     },
     {
       "provider": "Anodos Finance",
@@ -4106,6 +4136,27 @@
         "MX (directory)"
       ],
       "rejected_reason": "Rejected 2026-11-30 (discovery, unverified): bleap.finance blog (a competitor) states the Bitso Card was discontinued on 2025-05-26. Not read on an official Bitso page — a research run must confirm; reopen if bitso.com shows an open card."
+    },
+    {
+      "provider": "belo",
+      "product": "belo Lux global card (Visa)",
+      "slug": "belo-lux-global-card",
+      "seen_in": [
+        "help.belo.app/en/articles/13687748-how-does-the-global-card-belo-lux-work 2026-12-02 (official page, found while validating belo-card)"
+      ],
+      "cross_listing_count": 0,
+      "no_kyc_claim": false,
+      "operator_named": true,
+      "affiliate_hint": "unknown",
+      "status": "identified",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "priority": 2,
+      "regions_hint": [
+        "unknown (card 'issued in Puerto Rico'; belo accounts for residents of AR, BO, BR, CL, CO, EC, PA, PY, PE, UY, VE)"
+      ],
+      "needs_browser_read": true,
+      "discovery_note": "Second belo product, distinct from the Argentine Mastercard (data/cards/belo-card.json): 'a VISA® card issued abroad', 'issued in Puerto Rico', prepaid, digital only, Apple/Google Pay, 'no issuance or maintenance fees', international 'Fee: 1% of the purchase amount', requires a verified belo account and a balance above 25 USDT (article dated 2026-10-05). The governing 'Belo Spend Card Terms' (help.belo.app article 13753299) return a client error to the fetcher; the 'List of Restricted Jurisdictions and Activities' (article 12873331, 2026-03-10, 17 countries) applies to it. priority 2 set by the research run (official pages known, same provider as a validated record). Needs a browser read of the Spend Card Terms (issuer, fees, countries, KYC)."
     }
   ]
 }
