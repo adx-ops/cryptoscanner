@@ -1,5 +1,5 @@
 {
-  "_note": "Research list (brief §4). Presence here certifies nothing. status: identified | reading | validated | published | blocked | rejected. Updated 2026-12-01.",
+  "_note": "Research list (brief §4). Presence here certifies nothing. status: identified | reading | validated | published | blocked | rejected. Updated 2026-12-02.",
   "target": {
     "min": 15,
     "max": 50
@@ -473,10 +473,26 @@
       "record": "data/cards/whitebit-nova-card.json",
       "needs_browser_read": false,
       "note": "Validated 2026-12-01 (single read, fetcher) from 8 help.whitebit.com articles (fees/limits/restricted MCCs 35509838215197, Quick FAQ, settings and security, issuer and terms, cashback categories and MCC list, what is the Nóva card, Nova debit card long-form 23273438576925, Nóva limits) + 3 affiliate articles. Issuer Wallester AS (Estonia, Finantsinspektsioon, card reg. 11812882), Visa; 31 countries (EU-27 + NO, IS, LI + UA), non-EEA waiting list; KYC Level 3 (Level 2 for EU users) + proof of address + phone; free to apply, delivery 12/20/40 EUR, monthly 0, transaction fee up to 1%, ATM 3 EUR EEA / 3 EUR + 2.2% non-EEA (physical only), balance top-up crypto 0% / bank 0.1%; limits 10k/25k EUR spend, 1k/3k ATM; cashback capped 25 EUR/month, 3 user-chosen MCC categories, rate NOT published ('can change dynamically'), payout BTC or WBT, min 5 USDC; 5 EUR reactivation after 3 months' inactivity vs 'inactivity fee 0 EUR' (contradiction recorded); 3% reissuance bonus for Ukrainian PoA holders from 2026-03-23 (end date not stated — not modelled). Unknown: cashback rate, FX markup, Apple/Google Pay provisioning, WhiteBIT contracting entity, terms PDF (cdn.whitebit.com/card/tos.pdf not read). Third-party 'up to 10% cashback' not confirmed. Affiliate: data/affiliate/whitebit-affiliate.json (terms_verified; trading-fee share 45%–60% by invited volume, approval + professional-level KYC for EU users, card not a paid action; US/UK/CA residents cannot be referred). Second read required before publication."
+    },
+    {
+      "provider": "Fuse",
+      "product": "Fuse Card (virtual Visa prepaid, USD, Solana smart wallet)",
+      "status": "validated",
+      "record": "data/cards/fuse-card.json",
+      "needs_browser_read": false,
+      "note": "Validated 2026-12-02 (single read, fetcher) from fusewallet.com/support/fuse-visa-card, /support/fuse-plus, /support/what-is-fuse, fusewallet.com/legal/terms-of-service and the Lead Bank Prepaid Visa Cardholder Agreement at bridge.xyz/card-agreements/fuse-card (first ~40k of ~49k characters verbatim; the fee table itself only summarised — not relied on). Issuer Lead Bank (Missouri), program manager Bridge Ventures LLC, platform provider Squads Labs (three legal-name variants); virtual-only Visa prepaid, USD, funded with USDC from a Card Account; US (except NY, AK) + AR, BO, BR, CO, CR, DO, EC, SV, GH, GT, HN, MX, PA, NG, PY, PE, UY; 18+; KYC via Bridge before use; no top-up, purchase or international fee stated; $2,000 daily / per-transaction limit; no ATM; Apple Pay. Unknown: monthly/annual fee (Fuse Plus membership price not published; agreement rows unreadable), inactivity fee, top-up limit, Google Pay, dates. Contradictions: USDC transfer (support) vs merchant-triggered stablecoin sale and fiat-only card (agreement); 'no fees' vs 'Fees may apply'. Affiliate: personal referral only (5 USDC per referred card activation, max 5) → data/affiliate/fuse-referral.json (identified); no publisher programme. Not read: squads.xyz terms, Bridge legal pages, Lead Bank terms, fuse-security page. Second read required before publication (the agreement's fee table needs a browser read)."
+    },
+    {
+      "provider": "belo",
+      "product": "belo Mastercard Prepaid Card (Argentina, ARS)",
+      "status": "validated",
+      "record": "data/cards/belo-card.json",
+      "needs_browser_read": true,
+      "note": "Validated 2026-12-02 (single read, fetcher) from 10 help.belo.app articles (Mastercard cost 5844884, Special Terms and Conditions Prepaid Mastercard 8834047 dated 2025-01-06, The belo Mastercard 5650348, How do I request 5983150, Where can I use 5650367, Are my card expenditures reported 5993039, What can I do with belo in my country 5705628, What can you do from Argentina 5076464, Restricted Jurisdictions 12873331 of 2026-03-10, belo Lux 13687748). Issuer Paxsys S.A. (payment-service provider, Argentina), processor Pomelo named as data recipient; Mastercard prepaid, ARS settlement at the BNA official rate; Argentina-only (Argentine ID + delivery address); virtual immediate, physical after a month or 10 purchases; Google Pay; issuance/shipping/maintenance $0; ATM 3% (min 0.50 USDT) in Argentina only; international minimum 0.30/0.40 USDT, percentage not published; replacement 2.50 USDT; 3 virtual cards/year; terms admit holders 'over 13'. Unknown: FX percentage, conversion spread, top-up fee, limits, belo's legal entity, payable crypto assets, Apple Pay. Contradictions: delivery $0 (help) vs 'Charges may apply' (terms); ATM fee (help) vs 'may be subject to charges' (terms). needs_browser_read: Belo Spend Card Terms 13753299 (client error; governs the separate Visa 'belo Lux' card, now candidate belo-lux-global-card), per-country feature table 5705628 (headers lost), card top-up countries 8716034 (list missing), Mastercard collection 3176295 (16 articles, titles unknown). No referral or affiliate programme found on the pages read or in search (links.affiliate.status none). Second read required before publication."
     }
   ],
   "no_kyc_track": {
-    "_note": "Cards marketed as no-KYC / low-KYC. Nothing here is verified until it has a record. Inclusion rule (David, 2026-11-09 — replaces the 'issuer or operator named' condition): a card enters the catalogue when (1) the operator's own official pages publish its fees and state when identity verification is or is not required (thresholds/limits), (2) the product is active and orderable, and (3) the operator's own terms do not restrict it to one territory while forbidding solicitation elsewhere. An undisclosed issuer or operator is allowed and is shown as 'not disclosed' on the card page. Third-party claims never count. Never describe how to avoid checks. Research 2026-12-01 and 2026-11-30: no no-KYC candidate taken — every remaining 'identified' entry (WaldenPay, Bing, OffGrid, Trocador, Laso, Goblin, Pinto Pay, Sovrae) carries needs_browser_read; the fetcher-only run cannot progress the track until a browser session reads them.",
+    "_note": "Cards marketed as no-KYC / low-KYC. Nothing here is verified until it has a record. Inclusion rule (David, 2026-11-09 — replaces the 'issuer or operator named' condition): a card enters the catalogue when (1) the operator's own official pages publish its fees and state when identity verification is or is not required (thresholds/limits), (2) the product is active and orderable, and (3) the operator's own terms do not restrict it to one territory while forbidding solicitation elsewhere. An undisclosed issuer or operator is allowed and is shown as 'not disclosed' on the card page. Third-party claims never count. Never describe how to avoid checks. Research 2026-12-01 and 2026-11-30: no no-KYC candidate taken — every remaining 'identified' entry (WaldenPay, Bing, OffGrid, Trocador, Laso, Goblin, Pinto Pay, Sovrae) carries needs_browser_read; the fetcher-only run cannot progress the track until a browser session reads them. Research 2026-12-02: no no-KYC candidate taken — every remaining 'identified' entry still carries needs_browser_read.",
     "candidates": [
       {
         "product": "WaldenPay Virtual Card",
@@ -604,5 +620,5 @@
       }
     ]
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }

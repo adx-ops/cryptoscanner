@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "is_demo": false,
+  "id": "fuse-referral",
+  "provider_id": "fuse",
+  "program_name": "Fuse Card Referral Program (Fuse wallet and card terms of service, section 6)",
+  "legal_entity": "Squads Inc. (party to the Fuse terms); the support pages say 'Squads Labs Inc.' and the Lead Bank cardholder agreement 'Selimor Investments Ltd d/b/a Squads Labs' (BVI).",
+  "program_url": "https://fusewallet.com/legal/terms-of-service",
+  "type": "personal_referral",
+  "allowed_channels": [
+    "unknown"
+  ],
+  "application_conditions": "No application: 'a promotional referral program exclusively for fuse card users'. 'Eligible users can generate a personal referral code and invite up to five (5) new users.' Only existing Fuse Card holders (KYC-verified) can refer; no publisher, website or business track is provided for.",
+  "our_status": "identified",
+  "paid_action": "Invitee 'passes Know Your Customer (KYC) verification' and 'successfully creates and activates their fuse card' → '5 USDC reward, automatically loaded onto their respective fuse cards' for both the referrer and the referred user, 'distributed onchain after activation'.",
+  "validation_conditions": "Referral excluded 'If you refer a user who is not domiciled in a country where fuse card is available'. 'Maximum of five (5) referrals per user.' 'Fuse reserves the right to determine a user's eligibility ... and modify or discontinue the program at any time.' 'Once the program concludes, the referral feature will be removed from the app's user interface.'",
+  "commission": {
+    "model_note": "Fixed 5 USDC per successful referral, capped at five referrals per user (maximum 25 USDC in total). No recurring share.",
+    "amount": 5,
+    "currency": "USDC",
+    "tiers_note": "No tiers; hard cap of 5 referrals per user.",
+    "status": "verified"
+  },
+  "attribution": {
+    "mechanism": "referral_code",
+    "window_days": "unknown",
+    "status": "verified"
+  },
+  "revenue_share": {
+    "included_products": "None — one-off reward on card activation only.",
+    "duration_note": "Programme undated; may be discontinued at any time.",
+    "exclusions": "Invitees domiciled outside the Fuse Card countries; referrals beyond five per user."
+  },
+  "payout": {
+    "threshold": "None stated",
+    "method": "USDC loaded onto the referrer's Fuse Card",
+    "frequency": "After the invitee's card activation ('distributed onchain after activation')",
+    "holdbacks_note": "Eligibility determined by Fuse; programme may be modified or discontinued at any time."
+  },
+  "reporting": {
+    "dashboard": false,
+    "export": false,
+    "api": false,
+    "postback": false,
+    "status": "unknown"
+  },
+  "rules_note": "In-app personal referral programme for card users; no publisher/affiliate programme, no mention of websites, paid ads or brand bidding. Nobody contacted, no application made, no code generated.",
+  "allowed_countries_note": "Invitee must be 'domiciled in a country where fuse card is available' (US except NY/AK, 15 Latin American countries, Ghana, Nigeria per the support page).",
+  "evidence": [
+    {
+      "url": "https://fusewallet.com/legal/terms-of-service",
+      "title": "Fuse wallet and card terms of service | Fuse (undated; noindex) — section 6 'Fuse Card Referral Program'",
+      "accessed_at": "2026-12-02T05:42:00Z",
+      "excerpt": "'Fuse offers a promotional referral program exclusively for fuse card users.' 'invite up to five (5) new users'; invitee must pass KYC and 'successfully creates and activates their fuse card'; '5 USDC reward, automatically loaded onto their respective fuse cards'; 'Maximum of five (5) referrals per user'; Fuse may 'modify or discontinue the program at any time'."
+    }
+  ],
+  "verification": "verified",
+  "notes": "2026-12-02: personal referral only (5 USDC × max 5), economically irrelevant for a publisher; no affiliate, partner or ambassador page found on fusewallet.com (support, Fuse Plus, What is Fuse, terms) or in search. The card can be listed without monetisation. Decision for David: none needed unless Fuse publishes a publisher programme."
+}
