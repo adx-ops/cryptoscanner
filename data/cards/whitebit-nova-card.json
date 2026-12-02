@@ -376,6 +376,17 @@
         "ev-whitebit-nova-debit-card"
       ],
       "actor": "claude"
+    },
+    {
+      "date": "2026-12-02T06:33:00Z",
+      "field": "evidence",
+      "reason": "Second read attempted on 2026-12-02 (24 h 48 min after the first read) by the unattended second-read run: help.whitebit.com refused every automated fetch (client error on all 6 URLs tried, across different paths — section index 12348043717533, 35388702150301, 35510220399773, 37251766213277, 38452309219229, 38453058545949), so none of the 8 stored evidence pages could be re-read. Unreadable, not unchanged: no value compared, no value changed, record stays validated. Signals from the search-engine index only (titles, not read, not evidence): the help centre now distinguishes a 'Nóva EUR Card' (the stored article 35388702150301 is now titled 'What is the WhiteBIT Nóva EUR debit card?') from a new 'Nóva USD Card' (Quick FAQ 38484838095773, Issuer and Terms 38453058545949, Eligibility and KYC 38457771242013, 'What is the Nóva USD debit card?' 38452309219229), plus a new 'Nóva EUR Card Eligibility and KYC Requirements' article 35510220399773 and a 'WhiteBIT Nova Card migration' article 37251766213277. The migration article may concern product status, issuer or fees of this (EUR) card and must be read in a browser session before any publication.",
+      "evidence": [
+        "ev-whitebit-nova-fees",
+        "ev-whitebit-nova-issuer",
+        "ev-whitebit-nova-debit-card"
+      ],
+      "actor": "second-read-run"
     }
   ],
   "editorial": {

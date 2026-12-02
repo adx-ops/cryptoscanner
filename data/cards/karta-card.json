@@ -214,7 +214,7 @@
       "title": "Are there any fees for spending? | Karta Personal Help Center ('Updated this week' on 2026-12-01)",
       "source_type": "pricing_page",
       "excerpt": "'No monthly fees. No annual fees. No inactivity fees.' Table: Virtual Card Issuance '5 USDT instead of 30'; Virtual Card Reissuance 15 USDT; Plastic Card Issuance 99 USDT; Metal 299; Card payments 1.5%; ATM withdrawal (successful) $1 + 2.5%; ATM withdrawal (declined) $1. 'Visa applies an additional 1% international transaction fee' for non-USD payments. No top-up fee stated.",
-      "accessed_at": "2026-12-01T05:31:00Z",
+      "accessed_at": "2026-12-02T06:33:00Z",
       "effective_from": null,
       "expires_at": null,
       "scope": {
@@ -242,7 +242,7 @@
       "title": "Managing Your Card | Karta Personal Help Center",
       "source_type": "help_center",
       "excerpt": "Issuing country 'Puerto Rico (USA)'; issuing bank 'Third National Bank'; main currency USD; 'Currency conversion fees will be applied automatically' (no amount); 3D Secure via one-time code; billing address taken from the KYC process; card shown as 'Visa Virtual'.",
-      "accessed_at": "2026-12-01T05:36:00Z",
+      "accessed_at": "2026-12-02T06:33:00Z",
       "effective_from": null,
       "expires_at": null,
       "scope": {},
@@ -266,7 +266,7 @@
       "title": "Who Can Get a Karta Personal Card? | Karta Personal Help Center (updated 2025-10-20)",
       "source_type": "eligibility_page",
       "excerpt": "'available to citizens and residents of most countries, with the exception of those listed in our unsupported countries list' — the list itself is not on this page ('contact our Support Team').",
-      "accessed_at": "2026-12-01T05:34:00Z",
+      "accessed_at": "2026-12-02T06:33:00Z",
       "effective_from": null,
       "expires_at": null,
       "scope": {},
@@ -278,7 +278,7 @@
       "title": "Countries Where the Card Doesn't Work | Karta Personal Help Center (updated 2025-11-04)",
       "source_type": "eligibility_page",
       "excerpt": "'countries where Karta cards cannot be used, even if they were successfully issued elsewhere': Syria, Iran, Cuba, North Korea (DPRK), Russia, Ukraine, Venezuela — all payments and ATM withdrawals 'automatically declined'.",
-      "accessed_at": "2026-12-01T05:40:00Z",
+      "accessed_at": "2026-12-02T06:33:00Z",
       "effective_from": null,
       "expires_at": null,
       "scope": {},
@@ -302,7 +302,7 @@
       "title": "Which Documents Are Accepted for Identity Verification? | Karta Personal Help Center (updated 2025-09-24)",
       "source_type": "help_center",
       "excerpt": "Accepted: Passport, ID card, Driver's license, Residence permit; refers to the verification provider's (Sumsub) supported-documents list. Selfie / proof of address not mentioned.",
-      "accessed_at": "2026-12-01T05:34:00Z",
+      "accessed_at": "2026-12-02T06:33:00Z",
       "effective_from": null,
       "expires_at": null,
       "scope": {},
@@ -380,6 +380,19 @@
         "ev-karta-unsupported-countries"
       ],
       "actor": "claude"
+    },
+    {
+      "date": "2026-12-02T06:33:00Z",
+      "field": "evidence",
+      "reason": "Partial second read on 2026-12-02 (24 h 53 min after the first read) by the unattended second-read run: 5 of 11 evidence pages re-read, every value on them confirmed, unchanged — fees article (still 'Updated this week': virtual issuance '5 USDT instead of 30', reissuance 15 USDT, plastic 99 USDT, metal 299, card payments 1.5%, ATM successful '$1 + 2.5%', declined $1, 'No monthly fees. No annual fees. No inactivity fees.', Visa 1% international fee); who-can-get (updated 2025-10-20, 'citizens and residents of most countries, with the exception of those listed in our unsupported countries list'); countries where the card doesn't work (updated 2025-11-04: Syria, Iran, Cuba, North Korea, Russia, Ukraine, Venezuela); KYC documents (updated 2025-09-24: passport, ID card, driver's licence, residence permit, Sumsub); managing your card ('Puerto Rico (USA)', 'Third National Bank', USD, 3DS). NOT re-read (fetcher provenance block — the URLs are not returned by web search, so the unattended fetcher cannot open them; a browser session is needed): unsupported-countries list 10473275 (the 35-country exclusion list and the age-18 rule), how-to-get 10552167, what-is 10419626, how-to-use 10540145, is-Karta-a-bank 10460871, referral programme 11961429, and legal.karta.io/b2c-card-terms (issuer wording, 0% interest, FX up to 3% + cross-border up to 3%, late/returned/liquidation fees, cash advances 'not available'). Material values still unconfirmed by a second read: eligibility list, credit terms, terms-based FX fee, issuer wording in the terms → record stays validated, not published. No value changed. NEW official pages found by search and read (not yet modelled — a research run may add them; this run never overwrites a value): 'Are There Any Fees for Using Karta Personal?' 10511616 (updated 2026-09-03) and 'Virtual Account Top-Up Fees and Processing Times' 15272496 (updated 2026-09-11): stablecoin top-ups 'Free' on Polygon, Base, Optimism, BSC, Arbitrum, Solana, Ethereum, 5.90 USDT on TRC-20; bank top-ups ACH 0.30% + 2.50 USDT, SWIFT 0.30% + 37.50 USDT, US domestic wire 0.30% + 30.00 USDT, SEPA 1.00% + 2.00 USDT, PIX 1.00% + 0.50 USDT (temporarily unavailable), COP 1.00% + 0.50 USDT, SPEI 1.00%; 'All currency conversions are processed using a mid-market exchange rate'; outbound crypto withdrawal 0.1% service fee + network fee (0.9–4.9 USDT); metal card printed as '299 USDT' on 10511616. These would resolve the topup fee currently recorded as unknown.",
+      "evidence": [
+        "ev-karta-fees",
+        "ev-karta-who-can-get",
+        "ev-karta-countries-no-use",
+        "ev-karta-kyc-documents",
+        "ev-karta-managing-card"
+      ],
+      "actor": "second-read-run"
     }
   ],
   "editorial": {
