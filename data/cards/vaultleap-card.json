@@ -1,0 +1,349 @@
+{
+  "schema_version": "1.0.0",
+  "id": "vaultleap-card",
+  "slug": "vaultleap-card",
+  "name": "VaultLeap Visa Card",
+  "brand": "VaultLeap",
+  "provider_id": "vaultleap",
+  "issuer": {
+    "name": "Lead Bank (USA), 'pursuant to licensing by Visa U.S.A. Inc.'; program manager Bridge Ventures LLC; platform provider VaultLeap (Klydo Inc., San Francisco)",
+    "status": "verified",
+    "evidence": [
+      "ev-vaultleap-card-help",
+      "ev-vaultleap-pricing"
+    ]
+  },
+  "network": "visa",
+  "category": "prepaid",
+  "record_status": "validated",
+  "product_status": "active",
+  "is_demo": false,
+  "form_factors": [
+    "virtual"
+  ],
+  "custody": "hybrid",
+  "funding": {
+    "mechanism": "prefund_crypto",
+    "conversion": "at_spend",
+    "supported_assets_note": "'From your Dashboard → Card → Add Funds, move USDC from your VaultLeap balance to your Bridge-powered card wallet' (card help page); 'Your VaultLeap Card must be topped up manually from your dashboard. Because your VaultLeap wallet is self-custodial, fun…' (truncated by the fetcher). The account itself settles incoming USD/EUR/MXN payments in USDC ('VaultLeap instantly settles your funds in USDC'). Chains are not named on the pages read. Custody modelled as hybrid: the wallet is described as self-custodial ('Your funds are stablecoins in a wallet you hold the keys to', official blog) while the card help page says 'Funds are held and settled by Lead Bank and regulated partners. Funds are not FDIC insured.' and every page's footer says 'VaultLeap does not hold or have custody of customer funds.' The Lead Bank cardholder agreement ('See Cardholder Agreement') was not found by search and not read.",
+    "evidence": [
+      "ev-vaultleap-card-help",
+      "ev-vaultleap-card-how-it-works",
+      "ev-vaultleap-global-account",
+      "ev-vaultleap-blog-custody"
+    ]
+  },
+  "variants": [
+    {
+      "id": "vaultleap-card-us-latam-africa",
+      "region_label": "United States, 15 Latin American countries and Ghana",
+      "currency": "USD",
+      "eligibility": {
+        "residence_allowed": [
+          "US",
+          "AR",
+          "CO",
+          "MX",
+          "BR",
+          "PE",
+          "BO",
+          "GT",
+          "DO",
+          "EC",
+          "CR",
+          "SV",
+          "HN",
+          "PA",
+          "PY",
+          "UY",
+          "GH"
+        ],
+        "residence_excluded": [],
+        "default_for_unlisted": "ineligible",
+        "nationality_restrictions_note": "'Must be 18 or older to apply.' The pricing FAQ says eligibility for the account 'is based on your registered entity, not your physical location. If you have a US LLC or US bank account, you can apply.' — whether this extends to the card is not stated. Nationality is not addressed.",
+        "usage_note": "Official help-centre article 'What regions are supported?' (undated): 'Available now' — United States; Latin America (15 countries): Argentina, Colombia, Mexico, Brazil, Peru, Bolivia, Guatemala, Dominican Republic, Ecuador, Costa Rica, El Salvador, Honduras, Panama, Paraguay, Uruguay; Africa: Ghana; 'Coming soon: Asia-Pacific and additional LATAM regions.' (ISO mapping ours). The pricing page summarises it as 'United States, select Latin American countries, and select African regions' with 'Additional countries launching through 2026'; the official blog (2026-07-30) says 'eligible customers in 27 supported countries; eligibility is confirmed during signup' — 17 vs 27, see contradiction_note. No US state exclusions are published. Unlisted countries modelled as ineligible because the provider publishes an explicit positive list. Card usable 'Anywhere Visa® is accepted — online, in-store, or abroad.'",
+        "evidence": [
+          "ev-vaultleap-card-regions",
+          "ev-vaultleap-pricing",
+          "ev-vaultleap-blog-custody"
+        ],
+        "status": "contradictory"
+      },
+      "kyc": {
+        "initial_verification": "required",
+        "editorial_level": "unknown",
+        "requirements": [],
+        "stages_note": "'Request your VaultLeap Card from your dashboard once your account is verified.' (how-it-works page); 'VaultLeap operates under strict AML and KYC standards to ensure safe and compliant money movement.' (site-wide). Documents required are not listed on the pages read; the Lead Bank cardholder agreement was not read.",
+        "evidence": [
+          "ev-vaultleap-card-how-it-works",
+          "ev-vaultleap-card-help"
+        ],
+        "status": "verified"
+      },
+      "tiers": [
+        {
+          "id": "standard",
+          "name": "VaultLeap Card (all account tiers)",
+          "access": {
+            "type": "free",
+            "note": "Pricing page: 'Monthly & card fees $0 — No charge to have the account or use your card'; Standard tier 'Default tier — no requirements', 'No credit card required'. The account's Pro tier ('$14.99/mo or earn with $1K+/mo card spend') and Zero tier ('Spend $4K+/mo on your VaultLeap Visa® Card', 'Requires VaultLeap Visa® Card') change the account's transfer fees (0.75% → 0.45% → 0%), not the card's fees: 'FX conversions are subject to a ~0.5% partner pass-through fee on all tiers.' One tier is therefore modelled.",
+            "status": "verified",
+            "evidence": [
+              "ev-vaultleap-pricing",
+              "ev-vaultleap-card-help"
+            ]
+          },
+          "fees": [
+            {
+              "type": "issuance",
+              "kind": "none",
+              "conditions": "Pricing page heading 'Monthly & card fees $0 — No charge to have the account or use your card'. No separate issuance line exists and the cardholder agreement ('Fees may apply. See Cardholder Agreement and vaultleap.com for more details.') was not read → status hypothesis.",
+              "evidence": [
+                "ev-vaultleap-pricing",
+                "ev-vaultleap-card-help"
+              ],
+              "status": "hypothesis"
+            },
+            {
+              "type": "subscription",
+              "kind": "none",
+              "conditions": "'Monthly & card fees $0'; 'VaultLeap does not charge monthly or international transaction fees for card usage.' (pricing page disclosures). The optional Pro subscription ($14.99/mo) buys lower account transfer fees and point multipliers, not card access.",
+              "evidence": [
+                "ev-vaultleap-pricing"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "topup",
+              "kind": "unknown",
+              "conditions": "Funding = moving USDC from the VaultLeap balance to the Bridge-powered card wallet; no fee is stated for that step on the pages read (the 0.75–0.45% 'transfer fee' concerns wire/ACH/SEPA/SPEI money entering or leaving the account, not the card). Network/gas costs not addressed.",
+              "evidence": [
+                "ev-vaultleap-card-help",
+                "ev-vaultleap-pricing"
+              ],
+              "status": "unknown"
+            },
+            {
+              "type": "conversion",
+              "kind": "unknown",
+              "conditions": "USDC→USD at spend; no spread or conversion fee published on the pages read.",
+              "status": "unknown"
+            },
+            {
+              "type": "fx",
+              "kind": "percent",
+              "percent": 0.5,
+              "period": "per_transaction",
+              "conditions": "'FX conversions are subject to a ~0.5% partner pass-through fee on all tiers. No VaultLeap markup. No additional hidden costs.' (site-wide, pricing page 'FX conversion fee'). The figure is approximate ('~0.5%') and is a partner's fee, which the pricing page distinguishes from VaultLeap's own: 'VaultLeap does not charge monthly or international transaction fees for card usage.' Card help page: 'Visa network rate applies for international purchases.'",
+              "evidence": [
+                "ev-vaultleap-pricing",
+                "ev-vaultleap-card-help"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "atm_withdrawal",
+              "kind": "unknown",
+              "conditions": "ATM access and fees are not mentioned on any page read; the 'Limits & Fees' help article exists as a title only (body not rendered to the fetcher).",
+              "status": "unknown"
+            },
+            {
+              "type": "inactivity",
+              "kind": "unknown",
+              "conditions": "Not mentioned on any page read.",
+              "status": "unknown"
+            }
+          ],
+          "rewards": [
+            {
+              "type": "non_monetary",
+              "payout": {
+                "kind": "points",
+                "code": "VaultLeap tier points"
+              },
+              "requires": "none",
+              "conditions": "'When you activate your VaultLeap Visa® Card, you receive a one-time bonus of 5,000 points.' Points have 'No cash value — points just determine your tier' (pricing page); '10 points = $1 of eligible volume', rolling 30-day window (points page). The tier lowers the account's transfer fees (Pro from 10,000 pts, Zero from 40,000 pts), not the card's fees. No cashback on card spend is published.",
+              "description": "5,000 tier points on card activation (no cash value); card spend earns tier points that reduce account transfer fees.",
+              "evidence": [
+                "ev-vaultleap-pricing",
+                "ev-vaultleap-points-rewards"
+              ],
+              "status": "verified"
+            }
+          ],
+          "limits": [
+            {
+              "type": "spend",
+              "note": "'VaultLeap does not impose fixed limits on how much money you can move. However, certain transactions may be reviewed by…' (global-account page, truncated) — refers to the account; card limits not published ('Limits & Fees' article body not rendered).",
+              "evidence": [
+                "ev-vaultleap-global-account"
+              ],
+              "status": "unknown"
+            }
+          ],
+          "mobile_wallets_status": "unknown"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-vaultleap-pricing",
+      "url": "https://vaultleap.com/pricing",
+      "title": "VaultLeap Pricing (official pricing page; undated, footer '© 2023 – 2026 Klydo Inc.')",
+      "source_type": "pricing_page",
+      "excerpt": "'Monthly & card fees $0 — No charge to have the account or use your card'; 'FX conversion fee ~0.5% partner pass-through on all tiers. No VaultLeap markup.'; 'VaultLeap does not charge monthly or international transaction fees for card usage.'; tiers Standard / Pro ('$14.99/mo or earn with $1K+/mo card spend') / Zero ('Spend $4K+/mo'); 'one-time bonus of 5,000 points' on card activation.",
+      "accessed_at": "2026-12-07T05:55:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "currency": "USD",
+        "note": "Issuer block: 'The VaultLeap Visa® Debit Card is issued by Lead Bank, pursuant to a license from Visa U.S.A. Inc.'; 'Must be 18 or older to apply.' No ATM, top-up, issuance or physical-card line."
+      },
+      "verification": "verified",
+      "contradiction_note": "Zero tier headline '0% transfer fee on incoming transfers' vs bullets '0% transfer fee up to $40k/mo', '0.55% thereafter' (account fees, not modelled). Pricing says the tier 'is based on how much you spend on your VaultLeap card each month' while the points page says points come from 'eligible volume'."
+    },
+    {
+      "id": "ev-vaultleap-card-regions",
+      "url": "https://vaultleap.com/help-center/vaultleap-card-help-support/card-regions-supported",
+      "title": "What regions are supported? | VaultLeap Help Center (official; undated; fetcher served a stored copy of 2026-10-20)",
+      "source_type": "eligibility_page",
+      "excerpt": "'Available now': United States; Latin America (15 countries): Argentina, Colombia, Mexico, Brazil, Peru, Bolivia, Guatemala, Dominican Republic, Ecuador, Costa Rica, El Salvador, Honduras, Panama, Paraguay, Uruguay; Africa: Ghana. 'Coming soon: Asia-Pacific and additional LATAM regions.' No exclusions, states or provinces named.",
+      "accessed_at": "2026-12-07T06:00:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "US",
+          "AR",
+          "CO",
+          "MX",
+          "BR",
+          "PE",
+          "BO",
+          "GT",
+          "DO",
+          "EC",
+          "CR",
+          "SV",
+          "HN",
+          "PA",
+          "PY",
+          "UY",
+          "GH"
+        ]
+      },
+      "verification": "contradictory",
+      "contradiction_note": "17 countries here vs 'eligible customers in 27 supported countries' on the official blog of 2026-07-30 (modified 2026-08-05). The help-centre list is modelled; the blog figure is recorded for the second read."
+    },
+    {
+      "id": "ev-vaultleap-card-help",
+      "url": "https://vaultleap.com/help-center/vaultleap-card-help-support",
+      "title": "VaultLeap Card — Help & Support | VaultLeap Help Center (official category page; undated; stored copy of 2026-10-01; article bodies not rendered)",
+      "source_type": "help_center",
+      "excerpt": "'The Prepaid Debit Visa Card (the \"Card\") is issued by Lead Bank pursuant to licensing by Visa U.S.A. Inc.'; 'Bridge Ventures LLC … is the Program Manager'; 'VaultLeap … is the Platform Provider'; 'move USDC from your VaultLeap balance to your Bridge-powered card wallet'; 'Funds are held and settled by Lead Bank and regulated partners. Funds are not FDIC insured.'.",
+      "accessed_at": "2026-12-07T05:55:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "Index page: article titles and one-line summaries only ('Limits & Fees', 'What regions are supported?', freeze/replace, disputes). Footer entity 'VaultLeap (Klydo Inc.)', 447 Sutter St, San Francisco."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-vaultleap-card-how-it-works",
+      "url": "https://vaultleap.com/help-center/vaultleap-card-how-it-works",
+      "title": "VaultLeap Card — How it works | VaultLeap Help Center (official; undated; stored copy of 2026-10-09; summaries only)",
+      "source_type": "help_center",
+      "excerpt": "'Request your VaultLeap Card from your dashboard once your account is verified.'; 'Your VaultLeap Card must be topped up manually from your dashboard. Because your VaultLeap wallet is self-custodial, fun…' (truncated); 'Use your VaultLeap Card for online, in-store, or international purchases.'; '~0.5% partner pass-through fee on all tiers'; 'Must be 18 or older to apply.'",
+      "accessed_at": "2026-12-07T05:55:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-vaultleap-points-rewards",
+      "url": "https://vaultleap.com/help-center/points-rewards",
+      "title": "Points & Rewards | VaultLeap Help Center (official; undated; summaries only)",
+      "source_type": "help_center",
+      "excerpt": "'10 points = $1 of eligible volume'; 'Tier Points measure your eligible volume over the last 30 days.'; 'Points unlock lower virtual account fees. They determine your Rewards Tier, which controls your pricing.'; 'Your tier determines only your virtual account fees'; 'Pro Tier Subscription (Skip Points)'; 'Are points cash or rewards? No.'",
+      "accessed_at": "2026-12-07T05:55:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-vaultleap-global-account",
+      "url": "https://vaultleap.com/help-center/global-account-features",
+      "title": "Global Account Features | VaultLeap Help Center (official; undated; stored copy of 2026-10-19; summaries only)",
+      "source_type": "help_center",
+      "excerpt": "'VaultLeap gives you real US and EU account details that work just like local bank accounts.'; 'When you get paid in USD or EUR, VaultLeap instantly settles your funds in USDC'; 'VaultLeap does not impose fixed limits on how much money you can move. However, certain transactions may be reviewed by…'; 'VaultLeap does not hold or have custody of customer funds.'",
+      "accessed_at": "2026-12-07T05:55:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-vaultleap-blog-custody",
+      "url": "https://vaultleap.com/blog/wise-vs-revolut-vs-vaultleap-card",
+      "title": "Wise Card vs Revolut Card vs VaultLeap: Who Actually Holds Your Money? (official VaultLeap blog; published 2026-07-30, modified 2026-08-05) — marketing, used only for the custody wording and the country count",
+      "source_type": "help_center",
+      "excerpt": "'The card program is currently available to eligible customers in 27 supported countries; eligibility is confirmed during signup.'; 'Who holds your money: You — self-custodial wallet'; 'the balance IS stablecoins, in your custody'; 'Your funds are stablecoins in a wallet you hold the keys to'; 'Just-in-time from your own wallet — no top-ups'; 'No minimums. No monthly charges.'",
+      "accessed_at": "2026-12-07T06:00:00Z",
+      "effective_from": "2026-07-30",
+      "expires_at": null,
+      "scope": {
+        "note": "Blog post comparing competitors; not a fee schedule. No fee figures for the card."
+      },
+      "verification": "hypothesis",
+      "contradiction_note": "'27 supported countries' vs the 17 listed on the help-centre regions article; 'no top-ups' vs 'must be topped up manually from your dashboard' (how-it-works page); 'self-custodial' vs 'Funds are held and settled by Lead Bank' (card help page)."
+    }
+  ],
+  "links": {
+    "official_url": "https://vaultleap.com/",
+    "affiliate": {
+      "program_id": "vaultleap-referral",
+      "status": "identified",
+      "url": null
+    }
+  },
+  "freshness": {
+    "last_content_verified_at": "2026-12-07T06:00:00Z",
+    "last_auto_check_at": null
+  },
+  "changelog": [
+    {
+      "date": "2026-12-07T06:05:00Z",
+      "field": "*",
+      "reason": "Initial record from 7 official vaultleap.com pages (pricing, help-centre card category, how-it-works, regions article, points & rewards, global account features, one official blog post) read by the unattended research run — single read; second independent read ≥ 24 h later required before publication. Visa prepaid card issued by Lead Bank with Bridge Ventures LLC as program manager (same stack as the Fuse Card), platform VaultLeap (Klydo Inc.); funded by moving USDC from the VaultLeap balance to a Bridge-powered card wallet; US + 15 Latin American countries + Ghana; 18+; KYC before the card can be requested; '$0' monthly & card fees; FX '~0.5% partner pass-through' on all tiers; 5,000 tier points on activation (no cash value); no cashback. UNKNOWN: ATM availability/fee, top-up fee, conversion spread, inactivity, physical card (FORM FACTOR NOT STATED on the pages read — modelled as virtual because the card is requested from the dashboard and funded from a card wallet; a physical card is not excluded: 'I lost my card' and 'replace my card' articles exist), KYC documents, spend limits, Apple/Google Pay, chains, cardholder agreement (not found by search). CONTRADICTIONS: 17 vs 27 countries; self-custodial wallet vs funds held by Lead Bank; 'no top-ups' (blog) vs manual top-up (help). Referral programme page (vaultleap.com/help-center/referral-program) returned a client error to the fetcher → data/affiliate/vaultleap-referral.json identified, content unread, needs_browser_read. Not read: 'Limits & Fees' article body, freeze/replace, lost-card, dispute articles, security-control, getting-started, stablecoins, private-keys pages, the help-centre root, the Lead Bank cardholder agreement.",
+      "evidence": [
+        "ev-vaultleap-pricing",
+        "ev-vaultleap-card-regions",
+        "ev-vaultleap-card-help"
+      ],
+      "actor": "claude"
+    }
+  ],
+  "editorial": {
+    "summary": "Visa prepaid card attached to VaultLeap's USDC-settled global account (US/EU/MXN account details for freelancers and businesses), issued by Lead Bank with Bridge as program manager: you move USDC from your balance to a card wallet and spend it in USD anywhere Visa is accepted. No monthly or card fee is charged by VaultLeap; foreign-currency purchases carry a ~0.5% partner pass-through fee. Available in the US, 15 Latin American countries and Ghana after KYC; no cashback (card spend earns tier points that lower the account's transfer fees). ATM access, top-up cost and the physical/virtual form are not published.",
+    "good_for": [
+      "Freelancers and businesses in Latin America, Ghana or the US who already get paid into a VaultLeap USDC account and want to spend it on a Visa card without a monthly fee",
+      "Users who value a low, flat foreign-exchange cost (~0.5% pass-through) over cashback"
+    ],
+    "not_for": [
+      "Residents of Europe, Asia, Canada or any country outside the 17 listed — not available yet",
+      "Cashback seekers: the card pays none; activation only grants 5,000 tier points with no cash value",
+      "Anyone needing ATM withdrawals or a confirmed physical card: neither is documented on the pages read"
+    ],
+    "watch_outs": [
+      "The card's form factor (virtual or physical) is not stated on any page read; modelled as virtual pending a browser read of the card help articles.",
+      "Fee transparency stops at the headline: 'Fees may apply. See Cardholder Agreement' — the Lead Bank cardholder agreement could not be found and the 'Limits & Fees' article body did not render.",
+      "Custody is described both as self-custodial (your keys) and as 'held and settled by Lead Bank' once funds are in the card wallet.",
+      "Country count differs between the help centre (17) and the official blog (27).",
+      "The Pro ($14.99/mo) and Zero tiers change account transfer fees, not card fees; the '0% transfer fee' claims apply to the account."
+    ]
+  }
+}

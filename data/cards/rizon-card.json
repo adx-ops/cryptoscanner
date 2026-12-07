@@ -1,0 +1,851 @@
+{
+  "schema_version": "1.0.0",
+  "id": "rizon-card",
+  "slug": "rizon-card",
+  "name": "Rizon Visa Platinum Card",
+  "brand": "Rizon",
+  "provider_id": "rizon",
+  "issuer": {
+    "name": "Third National (both the Rizon Global, Inc. and the Rizon US spend card terms: 'The issuer for this card program is Third National'); operator Rizon Global, Inc. (Global terms; governing law Puerto Rico) — the US terms exist in two copies naming the operator 'Rizon Global, Inc.' and 'Rizon Technologies, UAB'",
+    "status": "verified",
+    "evidence": [
+      "ev-rizon-global-terms",
+      "ev-rizon-us-terms",
+      "ev-rizon-us-terms-uab"
+    ]
+  },
+  "network": "visa",
+  "category": "crypto_backed_credit",
+  "record_status": "validated",
+  "product_status": "active",
+  "is_demo": false,
+  "form_factors": [
+    "virtual",
+    "physical"
+  ],
+  "custody": "self_custodial",
+  "funding": {
+    "mechanism": "credit_line",
+    "conversion": "at_spend",
+    "supported_assets_note": "Purchases are charged to a 0%-APR card account secured by digital-asset collateral: 'The Collateral will be in the form of a Digital Asset' (Global terms) 'held in your custody within one or more smart contracts on the Supported Blockchains' (US terms); the user must post collateral 'that has Market Value in United States Dollars (\"USD\") equal to each dollar that is charged' (Global terms), market value 'using the net redemption value provided by a centralized stablecoin issuer'. Supported blockchains in the terms: Polygon, Optimism, Arbitrum 'and other blockchain networks'; the features page says 'Add funds easily with stablecoins across multiple supported networks. (Arbitrum, Solana, Base, Polygon, Optimism, BSC.)'. No specific stablecoin (USDC/USDT) is named on the pages read. Custody modelled as self-custodial from the US terms' 'held in your custody within one or more smart contracts'.",
+    "evidence": [
+      "ev-rizon-global-terms",
+      "ev-rizon-us-terms",
+      "ev-rizon-features"
+    ]
+  },
+  "credit_terms": {
+    "apr_percent": 0,
+    "ltv_percent": 100,
+    "ltv_min_percent": "unknown",
+    "liquidation_risk": "Global terms: 'Annual Percentage Rate (APR) for Purchases 0%', 'Your Rizon Spend Card is currently Zero 0% interest on all purchases'; US terms: 'APR for Purchases 0.00%', 'There is no interest chargeable to this Credit Card'. Collateral equal to each USD charged (Global terms) → LTV modelled at 100% for stablecoin collateral; per-asset LTVs for non-stable assets are not published. A 'Liquidation Event' exists (market value 'is determined at the time of a Liquidation Event'); section 7.1 lists a '(a) Liquidation fee' without an amount and 'a returned payment fee of $00.00' (placeholder). Triggers and timing of liquidation were not readable on the pages fetched. Fees may change 'upon 30 days' notice'.",
+    "evidence": [
+      "ev-rizon-global-terms",
+      "ev-rizon-us-terms"
+    ]
+  },
+  "variants": [
+    {
+      "id": "rizon-card-international",
+      "region_label": "International (43 supported nationalities outside the United States)",
+      "currency": "USD",
+      "eligibility": {
+        "residence_allowed": [
+          "AG",
+          "AR",
+          "AU",
+          "BS",
+          "BB",
+          "BD",
+          "BZ",
+          "BR",
+          "KY",
+          "CO",
+          "CR",
+          "DM",
+          "DO",
+          "EC",
+          "EG",
+          "SV",
+          "GH",
+          "GD",
+          "GT",
+          "GY",
+          "HN",
+          "JP",
+          "MY",
+          "MX",
+          "MA",
+          "NZ",
+          "PK",
+          "PA",
+          "PY",
+          "PE",
+          "PH",
+          "KN",
+          "LC",
+          "VC",
+          "SN",
+          "SG",
+          "SR",
+          "TH",
+          "TC",
+          "UG",
+          "AE",
+          "UY",
+          "ZM"
+        ],
+        "residence_excluded": [
+          "US"
+        ],
+        "default_for_unlisted": "ineligible",
+        "nationality_restrictions_note": "The official list is a NATIONALITY list, not a residence list: 'Rizon's availability is based on your citizenship, meaning your eligibility depends on your passport - not just your country of residence' and 'even if you live in a supported country, you may not be able to complete the required identity verification (KYC) if your nationality is not supported'. The countries above are the 44 nationalities published on 'Is Rizon available for me?' (2026-07-18) minus the United States, which has its own card terms (see the US variant); ISO mapping ours. US citizens are excluded from this programme: 'You attest that you are not a United States citizen, and that you are signing up for a card that is intended for those outside of the United States' (Global terms). Age: not stated on the card pages (the affiliate programme requires 18+). No EEA/UK nationality is listed.",
+        "delivery_countries": [
+          "AG",
+          "AR",
+          "AU",
+          "BS",
+          "BB",
+          "BD",
+          "BZ",
+          "BO",
+          "BR",
+          "KY",
+          "CO",
+          "CR",
+          "CI",
+          "DO",
+          "DM",
+          "EC",
+          "EG",
+          "SV",
+          "GH",
+          "GD",
+          "GT",
+          "GY",
+          "HN",
+          "JP",
+          "KE",
+          "MY",
+          "MX",
+          "MA",
+          "NZ",
+          "PK",
+          "PA",
+          "PY",
+          "PE",
+          "PH",
+          "KN",
+          "LC",
+          "VC",
+          "SN",
+          "SG",
+          "ZA",
+          "SR",
+          "TH",
+          "TT",
+          "TC",
+          "UG",
+          "AE",
+          "UY",
+          "ZM"
+        ],
+        "usage_note": "Virtual card: any supported nationality. Physical card: 'Physical cards will be available in the following countries and regions:' — 49 countries (2026-08-08 article), modelled as delivery_countries (minus the US). Five of them (Bolivia, Côte d'Ivoire, Kenya, South Africa, Trinidad and Tobago) are NOT in the nationality list — a person there is only eligible if they hold a listed passport. Card usable 'anywhere Visa is accepted'. Unlisted nationalities modelled as ineligible because the provider publishes an explicit positive list. Sanctions wording in the terms ('not a person who is blocked or sanctioned by the United States Government').",
+        "evidence": [
+          "ev-rizon-availability",
+          "ev-rizon-physical-card",
+          "ev-rizon-global-terms",
+          "ev-rizon-international"
+        ],
+        "status": "verified"
+      },
+      "kyc": {
+        "initial_verification": "required",
+        "editorial_level": "standard",
+        "requirements": [
+          "id_document"
+        ],
+        "stages_note": "Identity verification is required before use and is tied to the passport: 'you may not be able to complete the required identity verification (KYC) if your nationality is not supported' (availability article). The Global terms contain no KYC procedure beyond a truthfulness warranty; the US terms say 'FEDERAL LAW REQUIRES US TO OBTAIN, VERIFY, AND RECORD INFORMATION THAT IDENTIFIES EACH PERSON WHO OPENS AN ACCOUNT' and 'We may require that you provide additional documents'. Documents beyond the passport (selfie, proof of address) are not listed on the pages read.",
+        "evidence": [
+          "ev-rizon-availability",
+          "ev-rizon-global-terms"
+        ],
+        "status": "verified"
+      },
+      "tiers": [
+        {
+          "id": "standard",
+          "name": "Standard plan (Emerald subscription modelled as a conditional reward — price not published)",
+          "access": {
+            "type": "free",
+            "note": "'Opening an account with Rizon is completely free - no hidden fees, no commitments.' The card itself costs $10 (virtual) or $49.99 (physical) — see issuance fee. A paid 'Emerald' plan exists ('subscribing helps you save money over time', 'Gold and Emerald' 1- and 3-month subscriptions in the affiliate programme) but no monthly or annual price is published on any page read; its benefits (2.5% cashback, free cards, FX 1.02%, ATM $0.10, 50% off transaction fees) are therefore recorded as conditions, not as a separate tier.",
+            "status": "verified",
+            "evidence": [
+              "ev-rizon-fees-faq",
+              "ev-rizon-affiliate"
+            ]
+          },
+          "fees": [
+            {
+              "type": "issuance",
+              "kind": "fixed",
+              "amount": {
+                "amount": 10,
+                "currency": "USD"
+              },
+              "conditions": "Virtual Visa Platinum card: '$10' on the Standard plan (fee FAQ, 2026-10-23), 'Virtual Card Issuance Fee: $10 per card issued' (Global terms, 2026-06-27), '$10 per virtual card issued' (US terms). Physical Visa Platinum card: '$49.99' (fee FAQ) — the Global terms table still reads 'Physical Card Issuance Fee: N/A' (see contradiction_note). Emerald plan: both cards 'Free'. RizPoints rulebook: Standard tier '1 virtual card at 90% off' (undated).",
+              "evidence": [
+                "ev-rizon-fees-faq",
+                "ev-rizon-global-terms",
+                "ev-rizon-rulebook"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "delivery",
+              "kind": "unknown",
+              "conditions": "No shipping fee for the physical card is published on the physical-card article or the fee FAQ.",
+              "status": "unknown"
+            },
+            {
+              "type": "subscription",
+              "kind": "none",
+              "conditions": "Standard plan: no monthly or annual fee stated ('Opening an account with Rizon is completely free'; Global terms list no periodic fee; US terms 'Annual Fees: None'). The Global terms reserve 'periodic fees' among possible fees ('Fees we assess may include ... periodic fees') and may change fees on 30 days' notice. The optional Emerald plan's price is not published.",
+              "evidence": [
+                "ev-rizon-fees-faq",
+                "ev-rizon-global-terms",
+                "ev-rizon-us-terms"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "topup",
+              "kind": "unknown",
+              "conditions": "Collateral is posted in stablecoins from the user's own wallet; the fee FAQ shows a 'Pay-in Fees Discount: -45%' for Emerald, which implies a pay-in fee exists on the Standard plan, but no amount is published on the pages read. Network fees not addressed.",
+              "evidence": [
+                "ev-rizon-fees-faq"
+              ],
+              "status": "unknown"
+            },
+            {
+              "type": "conversion",
+              "kind": "unknown",
+              "conditions": "Collateral is valued 'using the net redemption value provided by a centralized stablecoin issuer'; no conversion fee or spread for the stablecoin→USD charge is published. The fee FAQ's 'Trading Fee 1.7%' (Emerald 0.85%) concerns the app's trading feature, not card spending, and is not modelled.",
+              "evidence": [
+                "ev-rizon-global-terms",
+                "ev-rizon-fees-faq"
+              ],
+              "status": "unknown"
+            },
+            {
+              "type": "fx",
+              "kind": "fixed_plus_percent",
+              "percent": 1.7,
+              "amount": {
+                "amount": 0.3,
+                "currency": "USD"
+              },
+              "period": "per_transaction",
+              "conditions": "Governing value = the dated, dedicated fee table of the Rizon Global, Inc. spend card terms (effective 2026-06-27): 'Foreign Exchange Fee (non USD): 1.7% + $0.3', 'Cross Border Fee: 0%'. Section 7.2 of the same document says 'Foreign Transaction Fees of 1.5% +$0.3' and the fee FAQ (2026-10-23) says 'FX Fees 1.70% + $0.10' for the Standard plan — see contradiction_note. Emerald plan: '1.02% (40% off)' (fixed component not stated). RizPoints rulebook mentions 'Fee-free FX' allowances ($250/mo … Unlimited) per spend tier, table ambiguous.",
+              "evidence": [
+                "ev-rizon-global-terms",
+                "ev-rizon-fees-faq",
+                "ev-rizon-rulebook"
+              ],
+              "status": "contradictory"
+            },
+            {
+              "type": "atm_withdrawal",
+              "kind": "fixed_plus_percent",
+              "percent": 0.65,
+              "amount": {
+                "amount": 1,
+                "currency": "USD"
+              },
+              "period": "per_transaction",
+              "conditions": "Physical card only: 'The ATM withdrawal fee is $1 + 0.65% of the withdrawn amount' (physical-card article, 2026-08-08) and 'ATM withdrawal fees $1 + 0.65%' Standard / '$0.10' Emerald (fee FAQ). 'up to 3 ATM withdrawals within a 24-hour period', 'maximum withdrawal amount of $250 USD per withdrawal'. The Global terms say 'Cash advances and balance transfers are not available under these Card Terms' (2026-06-27) — older than the physical-card article; see contradiction_note. ATM operator surcharges not addressed.",
+              "evidence": [
+                "ev-rizon-physical-card",
+                "ev-rizon-fees-faq",
+                "ev-rizon-global-terms"
+              ],
+              "status": "contradictory"
+            },
+            {
+              "type": "other",
+              "kind": "fixed",
+              "amount": {
+                "amount": 0.5,
+                "currency": "USD"
+              },
+              "period": "per_transaction",
+              "free_allowance": {
+                "count": 4,
+                "period": "month"
+              },
+              "conditions": "'Small Trx Fee (4 trx free per month*)': '$0.50' Standard / '$0.25 (50% off)' Emerald. Footnote: '4 free transactions per month for charges of $1 or under. Charges above $1 aren't affected, the count resets monthly.' Applies only to card charges of $1 or less.",
+              "evidence": [
+                "ev-rizon-fees-faq"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "inactivity",
+              "kind": "unknown",
+              "conditions": "Not mentioned on any page read.",
+              "status": "unknown"
+            }
+          ],
+          "rewards": [
+            {
+              "type": "base",
+              "percent": 0,
+              "payout": {
+                "kind": "points",
+                "code": "RizPoints"
+              },
+              "requires": "none",
+              "conditions": "Standard plan: 'Cashback 0%', 'RizPoints Rate 1 RP / $10 spent' (fee FAQ, 2026-10-23); rulebook: 'Every user starts in Standard tier', '1 RP per $10'. RizPoints 'can cover part of the cost of eligible offers in the Rewards section' (gift cards, services); no cash value or conversion rate is stated in words (the rulebook's referral row pairs 5 RP with '$50', which is not relied on). Cashback excluded categories per MCC: 'financial services, cash equivalents, and other restricted merchant types', 'gambling, crypto purchase, etc.'.",
+              "description": "No cashback on the Standard plan; 1 RizPoint per $10 spent, redeemable against offers in the app.",
+              "evidence": [
+                "ev-rizon-fees-faq",
+                "ev-rizon-rulebook",
+                "ev-rizon-what-are-rizpoints",
+                "ev-rizon-cashback-transactions"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "conditional_max",
+              "percent": 2.5,
+              "payout": {
+                "kind": "other"
+              },
+              "requires": "subscription",
+              "conditions": "Emerald plan: 'Cashback 2.5%', 'RizPoints Rate 1 RP / $2 spent' (fee FAQ, 2026-10-23). The subscription price is not published on the pages read. Payout asset of the cashback not stated ('Rewards are credited directly to your Rizon balance' is said of referral rewards only). The undated RizPoints rulebook describes a different, spend-based ladder — Silver ($50 cumulative spend) 1%, Gold ($5,000) 2%, Emerald ($10,000) 3%, Diamond ($50,000) 5% — that contradicts the dated plan table; the dated table is modelled (see contradiction_note). Excluded MCC categories apply.",
+              "description": "2.5% cashback with the paid Emerald plan (price unpublished).",
+              "evidence": [
+                "ev-rizon-fees-faq",
+                "ev-rizon-rulebook"
+              ],
+              "status": "contradictory"
+            }
+          ],
+          "limits": [
+            {
+              "type": "atm_withdrawal",
+              "amount": {
+                "amount": 250,
+                "currency": "USD"
+              },
+              "period": "per_transaction",
+              "note": "'$250 USD per withdrawal', 'up to 3 ATM withdrawals within a 24-hour period' (physical-card article); 'ATM withdrawal limit $250 per transaction' (fee FAQ).",
+              "evidence": [
+                "ev-rizon-physical-card",
+                "ev-rizon-fees-faq"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "spend",
+              "note": "'Your spending limit is generally set by Rizon Global, Inc. ... as well as the amount of collateral in your linked wallet'; the issuer 'may additionally set spending limits ... at its sole discretion'. No figure published.",
+              "evidence": [
+                "ev-rizon-global-terms"
+              ],
+              "status": "unknown"
+            }
+          ],
+          "mobile_wallets_status": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "rizon-card-us",
+      "region_label": "United States",
+      "currency": "USD",
+      "eligibility": {
+        "residence_allowed": [
+          "US"
+        ],
+        "residence_excluded": [],
+        "default_for_unlisted": "ineligible",
+        "nationality_restrictions_note": "'United States' is on the official nationality list (eligibility 'depends on your passport'). A separate 'Rizon US spend card terms' document (cardholder agreement last updated 2025-06-26) governs; it names no eligible or excluded states for the virtual card. Age not stated on the card pages.",
+        "delivery_countries": [
+          "US"
+        ],
+        "usage_note": "Physical card 'United States (selected states only)': Alabama, Alaska, Arkansas, California, Colorado, Connecticut, Florida, Hawaii, Illinois, Indiana, Iowa, Kansas, Kentucky, Maine, Massachusetts, Michigan, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, New York, North Carolina, Oklahoma, Pennsylvania, South Carolina, Texas, Utah, Virginia, West Virginia, Wyoming (31 states, physical-card article 2026-08-08). Residents of other states: virtual card status not stated → to be confirmed. The US terms' AML paragraph refers to EIN and 'principal owners' (business-account wording) although the product is a consumer card.",
+        "evidence": [
+          "ev-rizon-availability",
+          "ev-rizon-physical-card",
+          "ev-rizon-us-terms"
+        ],
+        "status": "verified"
+      },
+      "kyc": {
+        "initial_verification": "required",
+        "editorial_level": "standard",
+        "requirements": [
+          "id_document"
+        ],
+        "stages_note": "'FEDERAL LAW REQUIRES US TO OBTAIN, VERIFY, AND RECORD INFORMATION THAT IDENTIFIES EACH PERSON WHO OPENS AN ACCOUNT'; 'We may require that you provide additional documents ... so that we can verify this information'; 'We may restrict or close your Account, if we are unable to verify your information' (US terms). Passport-based KYC per the availability article.",
+        "evidence": [
+          "ev-rizon-us-terms",
+          "ev-rizon-availability"
+        ],
+        "status": "verified"
+      },
+      "tiers": [
+        {
+          "id": "standard",
+          "name": "Standard plan (Emerald subscription modelled as a conditional reward — price not published)",
+          "access": {
+            "type": "free",
+            "note": "Same plan structure as the international variant: account free, card priced per issuance; optional Emerald plan with unpublished price.",
+            "status": "verified",
+            "evidence": [
+              "ev-rizon-fees-faq",
+              "ev-rizon-us-terms"
+            ]
+          },
+          "fees": [
+            {
+              "type": "issuance",
+              "kind": "fixed",
+              "amount": {
+                "amount": 10,
+                "currency": "USD"
+              },
+              "conditions": "'Virtual card issuance fees: $10 per virtual card issued' (US terms table); '$10' Standard / 'Free' Emerald (fee FAQ). Physical: '$49.99' Standard / 'Free' Emerald (fee FAQ) while the US terms table reads 'Physical card issuance fees: N/A' (see contradiction_note).",
+              "evidence": [
+                "ev-rizon-us-terms",
+                "ev-rizon-fees-faq"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "delivery",
+              "kind": "unknown",
+              "conditions": "No shipping fee published.",
+              "status": "unknown"
+            },
+            {
+              "type": "subscription",
+              "kind": "none",
+              "conditions": "'Annual Fees: None' (US terms table). The text of the same document says 'We may charge you this Fee for making the Account available and issuing Cards to you' without an amount. Optional Emerald plan price not published.",
+              "evidence": [
+                "ev-rizon-us-terms",
+                "ev-rizon-fees-faq"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "topup",
+              "kind": "unknown",
+              "conditions": "Collateral posted from the user's own wallet; 'Pay-in Fees Discount -45%' on Emerald implies a pay-in fee whose amount is not published.",
+              "evidence": [
+                "ev-rizon-fees-faq"
+              ],
+              "status": "unknown"
+            },
+            {
+              "type": "conversion",
+              "kind": "unknown",
+              "conditions": "No conversion fee or spread for the stablecoin collateral published.",
+              "status": "unknown"
+            },
+            {
+              "type": "fx",
+              "kind": "fixed_plus_percent",
+              "percent": 1.7,
+              "amount": {
+                "amount": 0.1,
+                "currency": "USD"
+              },
+              "period": "per_transaction",
+              "conditions": "'International Transaction: 1.7% + $0.1 of each transaction in U.S. dollars.' (US terms table, agreement last updated 2025-06-26) and 'FX Fees 1.70% + $0.10' Standard (fee FAQ, 2026-10-23) — the two agree. Emerald: '1.02% (40% off)'. The US terms text also says 'We may charge you this Fee each time you make a transaction in a foreign currency' without an amount.",
+              "evidence": [
+                "ev-rizon-us-terms",
+                "ev-rizon-fees-faq"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "atm_withdrawal",
+              "kind": "fixed_plus_percent",
+              "percent": 0.65,
+              "amount": {
+                "amount": 1,
+                "currency": "USD"
+              },
+              "period": "per_transaction",
+              "conditions": "Physical card only: '$1 + 0.65%' (fee FAQ and physical-card article); US terms: 'Cash Advance: None' in the fee table, 'We will treat any allowed ATM transactions as Cash Advances', 'With a PIN, you may, if enabled by us, use your Card to obtain cash from certain automated teller machines'. 3 withdrawals per 24 h, $250 each.",
+              "evidence": [
+                "ev-rizon-fees-faq",
+                "ev-rizon-physical-card",
+                "ev-rizon-us-terms"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "other",
+              "kind": "fixed",
+              "amount": {
+                "amount": 0.5,
+                "currency": "USD"
+              },
+              "period": "per_transaction",
+              "free_allowance": {
+                "count": 4,
+                "period": "month"
+              },
+              "conditions": "'Small Trx Fee' $0.50 on charges of $1 or under, 4 free per month (fee FAQ). The US terms add a 'Copying Fee' of '$10.00 for each copy of a transaction document or a Statement you request'.",
+              "evidence": [
+                "ev-rizon-fees-faq",
+                "ev-rizon-us-terms"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "inactivity",
+              "kind": "unknown",
+              "conditions": "Not mentioned on any page read.",
+              "status": "unknown"
+            }
+          ],
+          "rewards": [
+            {
+              "type": "base",
+              "percent": 0,
+              "payout": {
+                "kind": "points",
+                "code": "RizPoints"
+              },
+              "requires": "none",
+              "conditions": "Standard plan: 'Cashback 0%', '1 RP / $10 spent' (fee FAQ). MCC exclusions apply. The US terms themselves mention no rewards.",
+              "description": "No cashback on the Standard plan; 1 RizPoint per $10 spent.",
+              "evidence": [
+                "ev-rizon-fees-faq",
+                "ev-rizon-rulebook"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "conditional_max",
+              "percent": 2.5,
+              "payout": {
+                "kind": "other"
+              },
+              "requires": "subscription",
+              "conditions": "Emerald plan: 'Cashback 2.5%' (fee FAQ, 2026-10-23); price and payout asset not published; contradicted by the undated spend-tier ladder of the RizPoints rulebook (1–5%).",
+              "description": "2.5% cashback with the paid Emerald plan (price unpublished).",
+              "evidence": [
+                "ev-rizon-fees-faq",
+                "ev-rizon-rulebook"
+              ],
+              "status": "contradictory"
+            }
+          ],
+          "limits": [
+            {
+              "type": "atm_withdrawal",
+              "amount": {
+                "amount": 250,
+                "currency": "USD"
+              },
+              "period": "per_transaction",
+              "note": "'$250 USD per withdrawal', max 3 per 24 hours.",
+              "evidence": [
+                "ev-rizon-physical-card"
+              ],
+              "status": "verified"
+            },
+            {
+              "type": "spend",
+              "note": "'reserves the right to set a daily or monthly spending limit at their sole discretion'; 'The credit limit will be determined, in part, by the amount of available Collateral'. No figure published.",
+              "evidence": [
+                "ev-rizon-us-terms"
+              ],
+              "status": "unknown"
+            }
+          ],
+          "mobile_wallets_status": "unknown"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-rizon-global-terms",
+      "url": "https://intercom.help/rizon/en/articles/11822548-rizon-global-inc-spend-card-terms",
+      "title": "Rizon Global, Inc. SPEND CARD TERMS | Rizon (official help centre; 'Effective as of 2026-06-27')",
+      "source_type": "official_terms",
+      "excerpt": "'The issuer for this card program is Third National'; issued 'under license from Visa'; fee table accurate as of 2026-06-27: 'Foreign Exchange Fee (non USD): 1.7% + $0.3', 'Cross Border Fee: 0%', 'Virtual Card Issuance Fee: $10 per card issued', 'Physical Card Issuance Fee: N/A', APR 0%; §7.2 '1.5% +$0.3'; 'not a United States citizen'; collateral 'in the form of a Digital Asset'.",
+      "accessed_at": "2026-12-07T05:20:00Z",
+      "effective_from": "2026-06-27",
+      "expires_at": null,
+      "scope": {
+        "currency": "USD",
+        "note": "Governs the non-US programme. ~35–40k characters readable; sections 1–16 and arbitration clause."
+      },
+      "verification": "contradictory",
+      "contradiction_note": "Within the document: FX 1.7% + $0.3 (fee table) vs 1.5% + $0.3 (section 7.2); 'returned payment fee of $00.00' placeholder; '(a) Liquidation fee' without amount. Against the help centre: FX 1.70% + $0.10 (fee FAQ 2026-10-23); physical card 'N/A' here vs $49.99 and a 49-country physical-card list (2026-08-08); 'Cash advances ... are not available' here vs ATM withdrawals with fees and limits on the physical-card article and fee FAQ. The dated, dedicated terms are modelled for the international FX fee; the dated help-centre articles for the physical card and ATM, which post-date the terms."
+    },
+    {
+      "id": "ev-rizon-us-terms",
+      "url": "https://intercom.help/rizon/en/articles/11822498-rizon-us-spend-card-terms",
+      "title": "Rizon US spend card terms | Rizon (official help centre; article dated 2026-07-10; cardholder agreement 'Last Updated: 2025-06-26'; operator named Rizon Global, Inc.)",
+      "source_type": "official_terms",
+      "excerpt": "'The term \"Issuer\" refers to Third National.' Fee table: 'Annual Fees: None'; '$10 per virtual card issued'; 'Physical card issuance fees: N/A'; 'Cash Advance: None'; 'International Transaction: 1.7% + $0.1 of each transaction in U.S. dollars.'; 'APR for Purchases: 0.00%'. Collateral 'held in your custody within one or more smart contracts on the Supported Blockchains'.",
+      "accessed_at": "2026-12-07T05:25:00Z",
+      "effective_from": "2025-06-26",
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "US"
+        ],
+        "currency": "USD",
+        "note": "~67k characters; only the first ~40k read verbatim by the fetcher — the governing-law and arbitration sections and any state list in the remainder were returned as a summary only and are not relied on."
+      },
+      "verification": "verified",
+      "contradiction_note": "Fee table 'Annual Fees: None' vs text 'We may charge you this Fee for making the Account available and issuing Cards to you' (no amount). 'Physical card issuance fees: N/A' vs $49.99 on the fee FAQ. The AML paragraph uses business-account wording (EIN, principal owners)."
+    },
+    {
+      "id": "ev-rizon-us-terms-uab",
+      "url": "https://intercom.help/rizon/en/articles/11670378-rizon-us-spend-card-terms",
+      "title": "Rizon US spend card terms | Rizon (second copy of the same article; operator named 'Rizon Technologies, UAB'; article dated 2026-07-10; agreement 'Last Updated: 2025-06-26')",
+      "source_type": "official_terms",
+      "excerpt": "Identical fee table, dates, KYC and collateral text to article 11822498 in the verbatim portions; the only difference is the operator's name: 'Rizon Technologies, UAB' instead of 'Rizon Global, Inc.' (breadcrumb 'Legal documents' instead of 'Legal documents Rizon Global, Inc.').",
+      "accessed_at": "2026-12-07T05:25:00Z",
+      "effective_from": "2025-06-26",
+      "expires_at": null,
+      "scope": {
+        "countries": [
+          "US"
+        ],
+        "currency": "USD"
+      },
+      "verification": "contradictory",
+      "contradiction_note": "Two live copies of the US terms name different operating entities (Rizon Global, Inc. — Puerto Rico law per the Global terms — vs Rizon Technologies, UAB, a Lithuanian legal form). Which entity contracts with US cardholders today is not established; needs David / a browser read of the app's in-force agreement."
+    },
+    {
+      "id": "ev-rizon-fees-faq",
+      "url": "https://intercom.help/rizon/en/articles/13441035-are-there-any-fees-for-using-rizon",
+      "title": "Are there any fees for using Rizon? | Rizon (official help centre; dated 2026-10-23; 'Full Plan Comparison' Standard / Emerald)",
+      "source_type": "pricing_page",
+      "excerpt": "'Opening an account with Rizon is completely free'. Table Standard | Emerald: Cashback 0% | 2.5%; RizPoints 1 RP / $10 | 1 RP / $2; FX Fees 1.70% + $0.10 | 1.02% (40% off); Small Trx Fee (4 free/month) $0.50 | $0.25; Physical Visa Platinum Card $49.99 | Free; Virtual $10 | Free; ATM withdrawal fees $1 + 0.65% | $0.10; ATM limit $250 per transaction; Pay-in/Pay-out Fees Discount – | -45%.",
+      "accessed_at": "2026-12-07T05:30:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "currency": "USD",
+        "note": "No Emerald subscription price, no countries, no KYC, no funding asset on this page."
+      },
+      "verification": "verified",
+      "contradiction_note": "FX for the Standard plan 1.70% + $0.10 vs 1.7% + $0.3 / 1.5% + $0.3 in the Global terms (agrees with the US terms). Plan names Standard/Emerald with 0%/2.5% cashback vs the undated RizPoints rulebook's spend-based tiers Standard/Silver/Gold/Emerald/Diamond with 0/1/2/3/5% cashback."
+    },
+    {
+      "id": "ev-rizon-availability",
+      "url": "https://intercom.help/rizon/en/articles/13517852-is-rizon-available-for-me",
+      "title": "Is Rizon available for me? | Rizon (official help centre; dated 2026-07-18)",
+      "source_type": "eligibility_page",
+      "excerpt": "'Rizon's availability is based on your citizenship, meaning your eligibility depends on your passport - not just your country of residence.' 'you may not be able to complete the required identity verification (KYC) if your nationality is not supported.' 'Below is the full list of nationalities that Rizon currently support' — 44 nationalities (incl. United States; no EEA/UK).",
+      "accessed_at": "2026-12-07T05:30:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "Nationality (passport) list, not a residence list."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-rizon-international",
+      "url": "https://intercom.help/rizon/en/articles/13441368-can-i-use-my-rizon-card-internationally",
+      "title": "Can I use my Rizon Card internationally? | Rizon (official help centre; dated 2026-01-20)",
+      "source_type": "help_center",
+      "excerpt": "'Yes - Rizon Visa Platinum card works anywhere Visa is accepted.' No fees, countries or KYC on this page.",
+      "accessed_at": "2026-12-07T05:30:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-rizon-physical-card",
+      "url": "https://intercom.help/rizon/en/articles/14896266-rizon-visa-platinum-physical-card",
+      "title": "Rizon Visa Platinum Physical Card | Rizon (official help centre; dated 2026-08-08; 'Written by Alise')",
+      "source_type": "help_center",
+      "excerpt": "'Physical cards will be available in the following countries and regions:' — 49 countries (incl. Bolivia, Côte d'Ivoire, Kenya, South Africa, Trinidad and Tobago) and 'United States (selected states only):' 31 states. 'up to 3 ATM withdrawals within a 24-hour period, with a maximum withdrawal amount of $250 USD per withdrawal.' 'The ATM withdrawal fee is $1 + 0.65% of the withdrawn amount.'",
+      "accessed_at": "2026-12-07T05:35:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "currency": "USD",
+        "note": "No card price, shipping fee, replacement fee or issuer on this page."
+      },
+      "verification": "verified",
+      "contradiction_note": "Physical card and ATM withdrawals exist here (2026-08-08) while the Global terms (2026-06-27) list 'Physical Card Issuance Fee: N/A' and 'Cash advances ... are not available'. Country list (49) is wider than the nationality list (44 incl. US)."
+    },
+    {
+      "id": "ev-rizon-collection-incentives",
+      "url": "https://intercom.help/rizon/en/collections/18027391-rizpoints-referrals-subscriptions",
+      "title": "Rizpoints, Referrals & Subscriptions | Rizon (official help-centre collection, 8 articles)",
+      "source_type": "help_center",
+      "excerpt": "Lists: How do I refer a friend?; What are RizPoints?; How do I earn RizPoints?; Can I redeem RizPoints right now?; MCC Exclusions | No Cashback on These Categories; How do I cancel a third-party subscription?; Affiliate Program; Promotional Terms and Conditions. Index page only — no figures.",
+      "accessed_at": "2026-12-07T05:35:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-rizon-referral-transactions",
+      "url": "https://intercom.help/rizon/en/articles/13441965-what-transactions-count-toward-referral-rewards",
+      "title": "What transactions count toward referral rewards? | Rizon (official help centre; undated)",
+      "source_type": "help_center",
+      "excerpt": "'Only real card purchases made with the Rizon card count toward the referral program.' Counted: groceries, shopping, subscriptions, everyday card payments. Not counted: transfers to other accounts or wallets; topping up other financial apps (PayPal, Revolut, Skrill, Zen, crypto exchanges); ATM withdrawals or cash equivalents; split payments or artificial activity; refunded transactions.",
+      "accessed_at": "2026-12-07T05:35:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-rizon-features",
+      "url": "https://intercom.help/rizon/en/articles/13441047-what-features-does-rizon-offer",
+      "title": "What features does Rizon offer? | Rizon (official help centre; dated 2026-10-26)",
+      "source_type": "help_center",
+      "excerpt": "'Add funds easily with stablecoins across multiple supported networks. (Arbitrum, Solana, Base, Polygon, Optimism, BSC.)'; 'Get a Premium Visa Card'; 'a USD account that works in 122 countries'; 'Transfer money abroad instantly and up to 86% cheaper than traditional services'; 'Your account is protected by Face ID, passkeys, and biometrics.' No fees, issuer, KYC or Apple/Google Pay.",
+      "accessed_at": "2026-12-07T05:35:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-rizon-affiliate",
+      "url": "https://intercom.help/rizon/en/articles/15213594-affiliate-program",
+      "title": "Affiliate Program | Rizon (official help centre; dated 2026-06-01, 'Last updated: 1 June 2026')",
+      "source_type": "affiliate_program",
+      "excerpt": "'Our affiliate program lets you earn commissions by inviting friends to use our platform.' Level 1: virtual card issuance 20%, physical 15%, subscriptions (Gold and Emerald, 1- and 3-month) initial 25% / recurring 15%, card transactions 0.01%; Level 3 Elite (30 activations): 25% / 20% / 30% / 20% / 0.02%. 'Minimum payout threshold: $50.00'; 'Settlement Time: 30 days'; cookies 30 days; 18+.",
+      "accessed_at": "2026-12-07T05:40:00Z",
+      "effective_from": "2026-06-01",
+      "expires_at": null,
+      "scope": {
+        "note": "Names paid 'Gold and Emerald' subscriptions — the only official mention that Emerald is a paid plan; price absent."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "ev-rizon-referral-how",
+      "url": "https://intercom.help/rizon/en/articles/12181261-rizon-referral-program-how-it-works",
+      "title": "Rizon Referral Program - How It Works | Rizon (official help centre; undated, 'Updated over a month ago')",
+      "source_type": "help_center",
+      "excerpt": "'You can earn up to 20 RizPoints for each successful referral.' Standard 5 RP (cap 10), Silver 6 (30), Gold 10 (50), Emerald 15 (100), Diamond 20 (unlimited). 'your friend must make at least 7 transactions, totaling $100 or more, using their Rizon card.' '1 transaction per day rule'. 'Rewards are credited instantly after your friend completes the required transactions.'",
+      "accessed_at": "2026-12-07T05:40:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-rizon-referral-rewards",
+      "url": "https://intercom.help/rizon/en/articles/13441952-what-rewards-can-i-earn-for-referrals",
+      "title": "What rewards can I earn for referrals? | Rizon (official help centre; undated, 'Written by Simon')",
+      "source_type": "help_center",
+      "excerpt": "'You can earn up to 20 RizPoints (RP) per successful referral, depending on your tier.' 'Rewards are credited directly to your Rizon balance once all referral requirements are met.'",
+      "accessed_at": "2026-12-07T05:40:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-rizon-cashback-transactions",
+      "url": "https://intercom.help/rizon/en/articles/13441340-what-transactions-count-toward-the-cashback-reward",
+      "title": "What transactions count toward the cashback reward? | Rizon (official help centre; dated 2026-01-22)",
+      "source_type": "help_center",
+      "excerpt": "Cashback applies to 'eligible card purchases' with the Rizon card; exclusions 'are based on Merchant Category Codes (MCCs) and typically include categories such as financial services, cash equivalents, and other restricted merchant types' (full list in the 'MCC Exclusions' article, not read). No rate or cap on this page.",
+      "accessed_at": "2026-12-07T05:40:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    },
+    {
+      "id": "ev-rizon-rulebook",
+      "url": "https://intercom.help/rizon/en/articles/12135766-rizpoints-rulebook",
+      "title": "RIZPOINTS Rulebook | Rizon (official help centre; undated, 'Updated over 3 months ago')",
+      "source_type": "help_center",
+      "excerpt": "'Every user starts in Standard tier.' Spend tiers: Silver ($50) 1% cashback, Gold ($5,000) 2%, Emerald ($10,000) 3%, Diamond ($50,000) 5%; RP per $ spent 1/$10, 1/$10, 1/$8, 1/$5, 1/$1; virtual cards Standard '1 at 90% off' … Emerald '3 free'; 'Cashback % applies to all eligible spend, excluding restricted categories (gambling, crypto purchase, etc.)'. ATM/FX allowance rows misaligned.",
+      "accessed_at": "2026-12-07T05:40:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {
+        "note": "The same article id is also served under the slug 'rizon-plans-rizpoints', which returned a client error to the fetcher."
+      },
+      "verification": "contradictory",
+      "contradiction_note": "Describes Emerald as a spend-unlocked tier with 3% cashback, while the dated fee FAQ (2026-10-23) and the affiliate article (2026-06-01) describe Emerald as a paid subscription plan with 2.5% cashback. The dated plan table is modelled; this undated rulebook is recorded for the second read."
+    },
+    {
+      "id": "ev-rizon-what-are-rizpoints",
+      "url": "https://intercom.help/rizon/en/articles/13441925-what-are-rizpoints",
+      "title": "What are RizPoints? | Rizon (official help centre; dated 2026-06-17)",
+      "source_type": "help_center",
+      "excerpt": "RizPoints can cover part of the cost of eligible offers in the Rewards section (gift cards, services): 'The amount you can offset depends on the specific offer and your available RizPoints balance.' No cash value or conversion rate stated.",
+      "accessed_at": "2026-12-07T05:40:00Z",
+      "effective_from": null,
+      "expires_at": null,
+      "scope": {},
+      "verification": "verified"
+    }
+  ],
+  "links": {
+    "official_url": "https://intercom.help/rizon",
+    "affiliate": {
+      "program_id": "rizon-affiliate",
+      "status": "identified",
+      "url": null
+    }
+  },
+  "freshness": {
+    "last_content_verified_at": "2026-12-07T05:40:00Z",
+    "last_auto_check_at": null
+  },
+  "changelog": [
+    {
+      "date": "2026-12-07T05:50:00Z",
+      "field": "*",
+      "reason": "Initial record from 15 official help-centre pages (intercom.help/rizon) read by the unattended research run — single read; second independent read ≥ 24 h later required before publication. Visa Platinum card (virtual $10 / physical $49.99) issued by Third National on a 0%-APR, stablecoin-collateralised card account (collateral in the user's own smart-contract wallet; Polygon/Optimism/Arbitrum in the terms, Arbitrum/Solana/Base/Polygon/Optimism/BSC on the features page). Two programmes: Rizon Global, Inc. (non-US citizens, Puerto Rico law, terms effective 2026-06-27) and Rizon US (agreement 2025-06-26). Eligibility by NATIONALITY (44 passports incl. US; no EEA/UK); physical card in 49 countries and 31 US states; KYC required (passport). Standard plan: FX 1.7% + $0.30 (Global terms table; FAQ says + $0.10; §7.2 says 1.5%) / 1.7% + $0.10 (US), ATM $1 + 0.65% ($250 per withdrawal, 3 per day), small-transaction fee $0.50 (4 free/month, charges ≤ $1), 0% cashback, 1 RizPoint per $10. Emerald plan (paid, PRICE NOT PUBLISHED): 2.5% cashback, cards free, FX 1.02%, ATM $0.10 — modelled as a conditional_max reward, not a tier. UNKNOWN: Emerald price, pay-in (top-up) fee, conversion spread, shipping, inactivity, replacement, spend limits, Apple/Google Pay, cashback payout asset, liquidation triggers, age, marketing domain (official_url = official help centre; getrizon.com appears only as a support e-mail domain, not read). CONTRADICTIONS: FX fee (three values), physical card 'N/A' vs $49.99, 'cash advances not available' vs ATM withdrawals, Emerald as paid plan (2.5%) vs spend tier (3%) in the undated rulebook, US operator Rizon Global, Inc. vs Rizon Technologies, UAB. Affiliate programme (publisher-style, 20–25% on card issuance, 25–30% on subscriptions, $50 threshold) → data/affiliate/rizon-affiliate.json. Not read: MCC exclusions, promotional terms, 'how do I refer a friend', redeem RizPoints, virtual bank accounts, rejected-account article, the remainder of the US terms beyond ~40k characters.",
+      "evidence": [
+        "ev-rizon-global-terms",
+        "ev-rizon-us-terms",
+        "ev-rizon-fees-faq",
+        "ev-rizon-availability",
+        "ev-rizon-physical-card"
+      ],
+      "actor": "claude"
+    }
+  ],
+  "editorial": {
+    "summary": "Visa Platinum card issued by Third National for the Rizon app: purchases are charged to a 0%-interest card account backed one-for-one by stablecoin collateral that stays in your own smart-contract wallet. Eligibility is by passport (44 nationalities across Latin America, the Caribbean, Africa, Asia-Pacific, the UAE and the US — no EEA/UK), with a physical card in 49 countries. Virtual card $10, physical $49.99; FX 1.7% plus a fixed fee ($0.10–$0.30 depending on the document), ATM $1 + 0.65%; no cashback unless you pay for the Emerald plan (2.5%, price not published).",
+    "good_for": [
+      "Holders of a listed Latin American, Caribbean, African, Asian or UAE passport who want a USD Visa funded with stablecoins they keep in their own wallet",
+      "Users who want a physical card with ATM access in one of the 49 listed countries",
+      "Affiliates: an official programme with published commission rates exists"
+    ],
+    "not_for": [
+      "EEA, UK or other nationalities not on the passport list — ineligible regardless of residence",
+      "Anyone expecting cashback without a paid plan: the Standard plan pays 0% (points only)",
+      "Frequent foreign-currency spenders: 1.7% + fixed fee per transaction on the Standard plan",
+      "Users of non-stablecoin collateral: only stablecoins are described as funding assets"
+    ],
+    "watch_outs": [
+      "Three different FX fee values across official pages (1.7% + $0.30, 1.5% + $0.30, 1.70% + $0.10); the dated terms table is modelled for the international programme.",
+      "The Emerald plan's price is not published anywhere on the help centre; its benefits (2.5% cashback, free cards, lower fees) cannot be valued.",
+      "The undated RizPoints rulebook describes a spend-based ladder (1–5% cashback) that contradicts the dated plan table (0% / 2.5%).",
+      "The terms say physical cards and cash advances are not available, while newer help articles list a $49.99 physical card with ATM withdrawals.",
+      "A 'Liquidation fee' is listed without an amount; the card is a collateralised credit product, not a prepaid balance.",
+      "Two copies of the US terms name different operating entities (Rizon Global, Inc. / Rizon Technologies, UAB)."
+    ]
+  }
+}

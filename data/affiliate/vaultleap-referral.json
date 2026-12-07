@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "is_demo": false,
+  "id": "vaultleap-referral",
+  "provider_id": "vaultleap",
+  "program_name": "VaultLeap Referral Program (official help-centre page exists; content not yet read)",
+  "legal_entity": "VaultLeap (Klydo Inc.), 447 Sutter St, Suite 405, PMB 1066, San Francisco, CA 94108, USA (site footer).",
+  "program_url": "https://vaultleap.com/help-center/referral-program",
+  "type": "unknown",
+  "allowed_channels": [
+    "unknown"
+  ],
+  "application_conditions": "Unknown — the page https://vaultleap.com/help-center/referral-program is listed in the official help centre (search result 'VaultLeap Logo' under site:vaultleap.com help-center) but returned a client error to the fetcher on 2026-12-07; nothing about rewards, eligibility or channels could be read.",
+  "our_status": "identified",
+  "paid_action": "Unknown.",
+  "validation_conditions": "Unknown.",
+  "commission": {
+    "model_note": "Unknown — no figure read from an official page.",
+    "status": "unknown"
+  },
+  "attribution": {
+    "mechanism": "unknown",
+    "window_days": "unknown",
+    "status": "unknown"
+  },
+  "payout": {
+    "threshold": "Unknown",
+    "method": "Unknown",
+    "frequency": "Unknown",
+    "holdbacks_note": "Unknown"
+  },
+  "reporting": {
+    "dashboard": false,
+    "export": false,
+    "api": false,
+    "postback": false,
+    "status": "unknown"
+  },
+  "rules_note": "Nothing read. No publisher/affiliate page (other than this referral article) surfaced in search on vaultleap.com; the pricing page, card help pages and blog post read on 2026-12-07 mention no affiliate programme. Nobody contacted, no application made.",
+  "allowed_countries_note": "Unknown.",
+  "evidence": [
+    {
+      "url": "https://vaultleap.com/help-center/referral-program",
+      "title": "VaultLeap Help Center — Referral Program (official; URL only, page returned a client error to the fetcher)",
+      "accessed_at": "2026-12-07T05:55:00Z",
+      "excerpt": "Page not readable by the fetcher (client_error, no content). Existence established from the site: search listing only. needs_browser_read."
+    }
+  ],
+  "verification": "unknown",
+  "notes": "2026-12-07: placeholder created because an official referral page exists; every field unknown until a browser session reads it. Decision for David: none yet — read the page first (needs_browser_read)."
+}
