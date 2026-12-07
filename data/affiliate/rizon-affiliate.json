@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "is_demo": false,
+  "id": "rizon-affiliate",
+  "provider_id": "rizon",
+  "program_name": "Rizon Affiliate Program (official help-centre article, last updated 1 June 2026)",
+  "legal_entity": "Not named on the affiliate article. Card terms name Rizon Global, Inc. (Puerto Rico law) and, in one copy of the US terms, Rizon Technologies, UAB.",
+  "program_url": "https://intercom.help/rizon/en/articles/15213594-affiliate-program",
+  "type": "hybrid",
+  "allowed_channels": [
+    "unknown"
+  ],
+  "application_conditions": "No application for the base levels: the programme 'lets you earn commissions by inviting friends to use our platform'; a unique referral link is taken from the account dashboard. Conditions: 'You must be 18 years of age or older to participate', 'You must have an active, verified account on the platform', one account per person; employees, contractors and immediate family excluded. Level 1 'Starter' is 'Automatically granted when you join the affiliate program'; Level 2 'Pro' after 10 referred users activate a Virtual Card; Level 3 'Elite' after 30. 'VIP-Exclusive' (Level 2 or above, by selection) is requested via a 'Request to join' button in the affiliate dashboard (answer within 14 business days) and adds a fixed monthly amount set in a separate VIP Agreement (amount not published). The article addresses app users ('inviting friends'); websites, creators or publishers are not mentioned.",
+  "our_status": "identified",
+  "paid_action": "Commission as a percentage of the transaction value ('All rates listed are of the transaction value'): Level 1 — virtual card issuance 20%, physical card purchase 15%, Gold/Emerald subscription (1- and 3-month) initial 25% and recurring 15%, card transactions 0.01% (0.005% if the referred user is a subscriber). Level 2 — 22% / 18% / 28% / 18% / 0.015% (0.01%). Level 3 — 25% / 20% / 30% / 20% / 0.02% (0.01%). VIP: Level 3 rates plus a fixed monthly amount (unpublished).",
+  "validation_conditions": "Qualifying actions must occur within 30 days of the click: activating a Virtual Card, buying a Physical Card, starting a paid Gold or Emerald subscription, renewing, or making a card transaction. 'Referral cookies are valid for 30 days from the date of click'; last-click attribution. 'Initial subscription commissions are only confirmed after the referred user has remained an active subscriber for 30 days.' 'Commissions appear instantly, but become claimable only after settlement.' 'Settlement Time: 30 days.' Payments may be withheld for fraud investigation (up to 30 days).",
+  "commission": {
+    "model_note": "Hybrid: one-off percentages of card prices (virtual $10 → 20–25% = $2.00–$2.50; physical $49.99 → 15–20%) and of subscription payments (initial 25–30%, recurring 15–20%; subscription price not published), plus a per-transaction rate of 0.01–0.02% of card spend (0.005–0.01% for subscribers). No fixed CPA.",
+    "percent": 20,
+    "tiers_note": "Three levels by number of referred users who activate a Virtual Card (0 / 10 / 30) plus an invitation-only VIP level with a fixed monthly amount under a separate agreement.",
+    "status": "verified"
+  },
+  "attribution": {
+    "mechanism": "tracking_link",
+    "window_days": 30,
+    "status": "verified"
+  },
+  "revenue_share": {
+    "included_products": "Card issuance (virtual, physical), Gold/Emerald subscriptions (initial and recurring), card transactions.",
+    "duration_note": "Recurring subscription commission continues on renewals; no end date stated. Transaction commission duration not stated.",
+    "exclusions": "Actions outside the 30-day window; self-referrals; employees/contractors/family; fraud (spam, deceptive advertising, paid ads on the brand name or logo without written permission, fake reviews, unauthorised cash/gift incentives, coordination between affiliates, VPN/proxy manipulation)."
+  },
+  "payout": {
+    "threshold": "'Minimum payout threshold: $50.00'; balances below roll over to the next month.",
+    "method": "'Commissions are paid directly to users Rizon account.'",
+    "frequency": "'Payments are issued within 15 business days' after the 30-day settlement.",
+    "holdbacks_note": "30-day settlement; subscription commissions confirmed only after 30 days of active subscription; fraud holds up to 30 days."
+  },
+  "reporting": {
+    "dashboard": true,
+    "export": false,
+    "api": false,
+    "postback": false,
+    "status": "verified"
+  },
+  "rules_note": "Section 5.1 prohibits spam or unsolicited messages, deceptive advertising, paid ads using the brand name or logo without written permission, fake reviews or testimonials, incentivising referrals with unauthorised cash or gifts, coordinating with other affiliates, and VPN/proxy tracking manipulation. Brand bidding therefore requires written permission. Whether a comparison website qualifies is not stated — the article is written for app users inviting friends. Nobody contacted, no account created, no application made.",
+  "allowed_countries_note": "Not stated on the affiliate article. The affiliate needs a verified Rizon account, which is limited to the 44 supported nationalities (no EEA/UK passport) — an EEA-based publisher may therefore be unable to join.",
+  "internal_score": {
+    "audience_fit": 3,
+    "acceptance_conditions": 2,
+    "evidence_reliability": 4,
+    "tracking_available": 4,
+    "validation_probability_label": "medium",
+    "payout_delay_label": "medium",
+    "net_commission_label": "low"
+  },
+  "evidence": [
+    {
+      "url": "https://intercom.help/rizon/en/articles/15213594-affiliate-program",
+      "title": "Affiliate Program | Rizon (official help centre; dated 2026-06-01, 'Last updated: 1 June 2026')",
+      "accessed_at": "2026-12-07T05:40:00Z",
+      "excerpt": "'Our affiliate program lets you earn commissions by inviting friends to use our platform.' Level 1: virtual card 20%, physical 15%, subscriptions initial 25% / recurring 15%, transactions 0.01%; Level 3 Elite (30 activations): 25% / 20% / 30% / 20% / 0.02%. 'Minimum payout threshold: $50.00.' 'Settlement Time: 30 days.' Cookies 'valid for 30 days from the date of click.' 18+, verified account."
+    },
+    {
+      "url": "https://intercom.help/rizon/en/articles/12181261-rizon-referral-program-how-it-works",
+      "title": "Rizon Referral Program - How It Works | Rizon (official help centre; undated)",
+      "accessed_at": "2026-12-07T05:40:00Z",
+      "excerpt": "Separate in-app referral programme paying RizPoints (5–20 RP per successful referral by user tier, capped per tier) once the friend makes 'at least 7 transactions, totaling $100 or more'. Not merged with the affiliate rates."
+    }
+  ],
+  "verification": "verified",
+  "notes": "2026-12-07: official publisher-style programme with published rates, found on the Rizon help centre (first official affiliate page for this provider). Economics per referred user are small unless subscriptions convert (virtual card $10 × 20% = $2; the Emerald price is unpublished so the 25% initial commission cannot be valued). Decision for David: (1) whether to open a Rizon account to join — the account requires KYC with a supported passport (no EEA/UK nationality listed), which may make the programme inaccessible from the EEA; (2) whether the 'inviting friends' framing covers a comparison website — ask Rizon before relying on it. Two programmes coexist (RizPoints referral vs affiliate commissions); only the affiliate programme is monetisable."
+}
