@@ -221,7 +221,7 @@
       "title": "Fuse Card - Fuse (official support page; undated)",
       "source_type": "help_center",
       "excerpt": "'Fuse Card is a virtual Visa® prepaid card'; 'issued by Lead Bank, pursuant to licensing by Visa U.S.A. Inc.'; 'No top-up fees or card transaction fees'; international 'with no fees'; 'Fees may apply. See Cardholder Agreement'; U.S. 'excluding residents in New York and Alaska' + 17 countries; 'Must be 18 or older'; daily limit '$2,000'; no ATM; Apple Pay.",
-      "accessed_at": "2026-12-02T05:39:00Z",
+      "accessed_at": "2026-12-09T06:25:00Z",
       "effective_from": null,
       "expires_at": null,
       "scope": {
@@ -235,12 +235,12 @@
       "title": "Lead Bank Prepaid Visa Cardholder Agreement — Fuse Card (Bridge; undated, '© 2026 Bridge Ventures LLC')",
       "source_type": "issuer_doc",
       "excerpt": "Issuer 'Lead Bank, a Missouri state-chartered bank'; Program Manager 'Bridge Ventures LLC'; Platform Provider 'Selimor Investments Ltd d/b/a Squads Labs' (BVI). 'We do not charge you a fee when you use your Card to make a purchase'; no loading fee; 'There is no fee for replacing your Card'; per-transaction limit '$2,000.00'; 'The Card only holds Fiat Currency'.",
-      "accessed_at": "2026-12-02T05:41:00Z",
+      "accessed_at": "2026-12-09T06:25:00Z",
       "effective_from": null,
       "expires_at": null,
       "scope": {
         "currency": "USD",
-        "note": "Only the first ~40,000 of ~49,000 characters were readable verbatim by the fetcher; the fee table (monthly, annual, inactivity, international transaction, ATM rows) and the 'Miscellaneous' section were returned only as a summary and are not relied on."
+        "note": "Only the first ~40,000 of ~49,000 characters were readable verbatim by the fetcher; the fee table (monthly, annual, inactivity, international transaction, ATM rows) and the 'Miscellaneous' section were returned only as a summary and are not relied on. 2026-12-09 (second-read run): the whole page (49,414 characters) was read verbatim in two calls. Long-form fee list: Card purchase $0 ('There are no fees to purchase a Card'), Monthly fee $0.00 ('There are no monthly fees'), Cash reload n/a ('There are no fees to add funds to your Card'), ATM withdrawal n/a, International transaction 0% ('A fee of 0% applies to the U.S. dollar amount of each transaction conducted with merchants outside of the U.S.'), Inactivity $0 ('There are no inactivity fees'), Customer service $0; the Annual fee, FX fee and Card deletion rows show no amount in the extracted text (rendering gap). Short form: Monthly Fee $0.00, Per purchase $0.00, Cash reload $0.00, Inactivity fee after 12 months $0. The modelled values were not changed by that read (one verbatim read of the table only)."
       },
       "verification": "contradictory",
       "contradiction_note": "The agreement describes loading 'only ... by initiating a debit transaction with a merchant' via a 'Stablecoin Sale' and says the card holds fiat only, while the support page describes a manual USDC transfer into a 'Card Account' ('ready to use immediately'). The platform provider is named 'Selimor Investments Ltd d/b/a Squads Labs' (agreement), 'Squads Labs Inc.' (support page) and 'Squads Inc.' (Fuse terms). The agreement says 'Fees may apply' and reserves the right to adjust fees; the support page says 'There are no fees associated with using your Fuse Card'."
@@ -263,7 +263,7 @@
       "title": "Fuse Plus - Fuse (official support page; undated)",
       "source_type": "help_center",
       "excerpt": "'Fuse Plus is a premium membership that unlocks free transactions, Fuse Card and Hide My Wallet.' Table: Fuse Card — Free plan 'Not available', Fuse Plus 'Free'; Sponsored Transactions '5 per month' vs 'Free'; Off-Ramps '$1.00 bank fee per off-ramp.' 'Verify your wallet to get Fuse Plus. You can verify your wallet by completing KYC when creating a Virtual Bank Account or Fuse Card.'",
-      "accessed_at": "2026-12-02T05:42:00Z",
+      "accessed_at": "2026-12-09T06:25:00Z",
       "effective_from": null,
       "expires_at": null,
       "scope": {},
@@ -275,7 +275,7 @@
       "title": "What is Fuse - Fuse (official support page; undated)",
       "source_type": "help_center",
       "excerpt": "'Fuse is the first smart wallet on Solana'; 'Fuse is a Solana wallet that only supports SPL tokens'; 'Squads Labs is a financial technology company, not a bank or a digital asset custodian.' Security: biometrics, two-factor authentication, recovery keys, spending limits. No fees, countries or referral programme on this page.",
-      "accessed_at": "2026-12-02T05:42:00Z",
+      "accessed_at": "2026-12-09T06:25:00Z",
       "effective_from": null,
       "expires_at": null,
       "scope": {},
@@ -305,6 +305,18 @@
         "ev-fuse-terms"
       ],
       "actor": "claude"
+    },
+    {
+      "date": "2026-12-09T06:35:00Z",
+      "field": "evidence",
+      "reason": "Partial second read on 2026-12-09 (7 days after the first read) by the unattended second-read run: 4 of 5 evidence pages re-read, every value on them confirmed, unchanged — support page (virtual Visa prepaid 'issued by Lead Bank, pursuant to licensing by Visa U.S.A. Inc.', Program Manager Bridge Ventures, LLC, Platform Provider Squads Labs Inc.; 'No top-up fees or card transaction fees', 'There are no fees associated with using your Fuse Card', outside the U.S. 'with no fees', 'Fees may apply'; same positive list: the U.S. excluding New York and Alaska + the same 17 countries, the older 'U.S. and Argentina' FAQ fragment still present; 'Must be 18 or older to apply'; 'Complete the KYC process via Bridge', 'All applicants must pass KYC verification to use Fuse Card'; 'Only USDC in the Card Account can be spent'; daily limit $2,000 by default, may be increased; 'Fuse Cards cannot be used at ATMs currently'; Apple Pay yes, Google Pay not stated; no date); Fuse Plus page (same table: Fuse Card 'Not available' / 'Free', Sponsored Transactions '5 per month' / 'Free', Off-Ramps '$1.00 bank fee per off-ramp'; no price; 'verify your wallet (KYC) to activate your Fuse Plus membership'); What is Fuse (same sentences); Lead Bank cardholder agreement on bridge.xyz — this time read verbatim in full: issuer 'Lead Bank, a Missouri state-chartered bank', Program Manager 'Bridge Ventures LLC', Platform Provider 'Selimor Investments Ltd d/b/a Squads Labs' (BVI); 'We do not charge you a fee when you use your Card to make a purchase', 'We do not charge a fee to you directly for the loading of funds onto your Card', 'There is no fee for replacing your Card', right to adjust fees; per-transaction limit $2,000.00; 'The Card only holds Fiat Currency and does not hold any Stablecoins', 'Stablecoin Sales', 'Bank does not guarantee the price of any Stablecoin'; KYC data name/address/DOB/government ID number; 'age of majority'; no FDIC insurance, no interest; no effective date. The agreement's fee table, unreadable on 2026-12-02, now reads Monthly fee $0.00, Card purchase $0, Cash reload n/a (no fee), International transaction 0%, Inactivity $0, ATM n/a; Annual fee / FX fee / Card deletion rows show no amount. This confirms the modelled fx 'none' and contradicts no modelled value; the subscription and inactivity fees stay 'unknown' (one verbatim read of the table only; no value overwritten). NOT RE-READ: https://fusewallet.com/legal/terms-of-service (ev-fuse-terms, source of the 5 USDC referral signup bonus and the paymaster sentence) — the page is noindex, never returned by web search, and the unattended fetcher refuses it (provenance). Record kept validated; flagged needs_browser_read until the terms are re-read in a browser session.",
+      "evidence": [
+        "ev-fuse-card-support",
+        "ev-fuse-bridge-cardholder-agreement",
+        "ev-fuse-plus",
+        "ev-fuse-what-is-fuse"
+      ],
+      "actor": "second-read-run"
     }
   ],
   "editorial": {
