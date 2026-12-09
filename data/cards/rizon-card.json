@@ -16,7 +16,7 @@
   },
   "network": "visa",
   "category": "crypto_backed_credit",
-  "record_status": "validated",
+  "record_status": "needs_review",
   "product_status": "active",
   "is_demo": false,
   "form_factors": [
@@ -824,6 +824,21 @@
         "ev-rizon-physical-card"
       ],
       "actor": "claude"
+    },
+    {
+      "date": "2026-12-09T06:35:00Z",
+      "field": "record_status",
+      "from": "validated",
+      "to": "needs_review",
+      "reason": "Second read attempted on 2026-12-09 (2 days after the first read) by the unattended second-read run. (1) NONE of the 16 stored help-centre pages (intercom.help/rizon) could be re-read: the help centre is no longer returned by web search (six queries) and the fetcher refuses the stored URLs for provenance — unreadable, not unchanged; no stored value confirmed or contradicted by those pages. (2) The provider's marketing domain, previously unknown, now surfaces and was read: https://www.getrizon.com/fees-and-limits (undated, © 2026) and https://www.getrizon.com/terms-of-service ('Effective Date: April 30, 2025'). These official pages DIFFER from the modelled values on material fields, so the record is downgraded; no value was overwritten. ISSUER — record: 'Third National' (both spend card terms, help centre); getrizon.com: 'the issuance of payment cards … are provided solely by Signify Holdings Inc. and its subsidiary Nimbus LLC (Rain)' (fees page footer) and 'All regulated financial services, including card issuance, custody, payment processing … are provided exclusively by Nimbus LLC, a Subsidiary of Signify Holdings, Inc.' (terms §5.1). ELIGIBILITY — record: nationality list of 44 passports (help-centre article 'Is Rizon available for me'); getrizon.com: 'intended solely for individuals who are residents and domiciled in the United States or countries within Latin America (LATAM)' (fees page) and the company does not market in 'the European Union (EU) and other regions outside of US and LATAM regions' (terms §2); age 'at least 18 years old' (terms; record: age not stated). FX (international variant) — record: 1.7% + $0.30 (Global terms table); getrizon.com: 'Card spend (non-USD transactions)' '1.7% + $0.1' without Emerald, '1.02 %' with Emerald (matches the US terms / fee FAQ, not the Global terms table). EMERALD PRICE — record: not published; getrizon.com: 'Rizon Emerald' 'From just $5.59/month'. ISSUANCE — record: virtual $10 / physical $49.99; getrizon.com: 'Check app for the price' for virtual, physical, additional and replacement cards. TOP-UP — record: unknown (pay-in fee implied); getrizon.com: 'Deposit' 'Free', 'No limit'. OPERATOR — getrizon.com: 'Rizon Global, Inc., a Delaware C Corporation' (terms; record: governing law Puerto Rico per the Global terms) and 'The products and services referenced on this website are made available by Rizon Technologies, UAB' ('commercial agent', terms §1.12/§5.3) — explains the UAB entity found in one copy of the US terms. Not stated on getrizon.com: ATM fee/limit, small-transaction fee, cashback rates, RizPoints rate. Terms page read verbatim only up to ~39,900 of ~56,500 characters (governing law 'Republic of Lithuania' and a $100 liability cap appear only in the fetcher's summary of the tail — not relied on). Needs David: which issuer and which eligibility rule govern (help centre vs marketing site; possible migration from Third National to Rain / Nimbus LLC), whether to model the Emerald plan as a paid tier at $5.59/month, and a browser session to re-read the 16 help-centre pages and the tail of the terms.",
+      "evidence": [
+        "ev-rizon-global-terms",
+        "ev-rizon-us-terms",
+        "ev-rizon-us-terms-uab",
+        "ev-rizon-fees-faq",
+        "ev-rizon-availability"
+      ],
+      "actor": "second-read-run"
     }
   ],
   "editorial": {
