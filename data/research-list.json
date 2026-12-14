@@ -1,5 +1,5 @@
 {
-  "_note": "Research list (brief §4). Presence here certifies nothing. status: identified | reading | validated | published | blocked | rejected. Updated 2026-12-09.",
+  "_note": "Research list (brief §4). Presence here certifies nothing. status: identified | reading | validated | published | blocked | rejected. Updated 2026-12-14.",
   "target": {
     "min": 15,
     "max": 50
@@ -505,10 +505,17 @@
       "record": "data/cards/vaultleap-card.json",
       "needs_browser_read": true,
       "note": "Validated 2026-12-07 (single read, fetcher) from vaultleap.com/pricing, help-center/vaultleap-card-help-support (index only), help-center/vaultleap-card-how-it-works (index only), help-center/vaultleap-card-help-support/card-regions-supported, help-center/points-rewards, help-center/global-account-features and the official blog post wise-vs-revolut-vs-vaultleap-card (2026-07-30). Issuer Lead Bank, program manager Bridge Ventures LLC, platform VaultLeap (Klydo Inc.); USDC moved from the VaultLeap balance to a Bridge-powered card wallet; US + 15 LATAM countries + Ghana (blog: 27 countries); 18+; KYC before requesting the card; 'Monthly & card fees $0'; FX '~0.5% partner pass-through'; 5,000 tier points on activation (no cash value), no cashback. Unknown: ATM, top-up fee, conversion spread, inactivity, FORM FACTOR (modelled virtual, unconfirmed), KYC documents, limits, Apple/Google Pay, chains, cardholder agreement (not found by search). needs_browser_read: 'Limits & Fees' article body, freeze/replace and lost-card articles (form factor), referral-program page (client error), Lead Bank cardholder agreement. Affiliate: referral page exists but unread → data/affiliate/vaultleap-referral.json (identified, all fields unknown). Second read required before publication."
+    },
+    {
+      "provider": "Slash",
+      "product": "Slash Platinum Card (Visa commercial charge card, USD; Column N.A.)",
+      "status": "blocked",
+      "record": null,
+      "note": "Blocked 2026-12-14 (out of scope — David to confirm): read slash.com home, /legal/disclosures (effective 2025-05-27), /legal/platinum-terms (effective 2023-11-03) and /legal/unsecured-commercial-charge-card-agreement (effective 2026-09-23). Visa charge card issued by Column N.A. (Member FDIC) for 'companies that are legally organized and registered within the United States' only; 'individual consumers ... are not permitted'; 'Personal, family, or household use ... is strictly prohibited'; balance due in full daily from a US business bank account. Crypto is an account on/off-ramp converted to USD by Bridge Building Inc., not a card funding source. Pricing table (charge card agreement): plans $0 / $25 / $50 per month, FX 2% + cross-border 1% (min $0.40), physical card $5 + shipping, metal $40 + shipping, dormant card $0.03/month, late payment 3%, cash advances not available. Affiliate pages exist (slash.com/earn/affiliates, /legal/referral-program-terms) — not read, programme not recorded because the product is out of scope. No record written."
     }
   ],
   "no_kyc_track": {
-    "_note": "Cards marketed as no-KYC / low-KYC. Nothing here is verified until it has a record. Inclusion rule (David, 2026-11-09 — replaces the 'issuer or operator named' condition): a card enters the catalogue when (1) the operator's own official pages publish its fees and state when identity verification is or is not required (thresholds/limits), (2) the product is active and orderable, and (3) the operator's own terms do not restrict it to one territory while forbidding solicitation elsewhere. An undisclosed issuer or operator is allowed and is shown as 'not disclosed' on the card page. Third-party claims never count. Never describe how to avoid checks. Research 2026-12-01 and 2026-11-30: no no-KYC candidate taken — every remaining 'identified' entry (WaldenPay, Bing, OffGrid, Trocador, Laso, Goblin, Pinto Pay, Sovrae) carries needs_browser_read; the fetcher-only run cannot progress the track until a browser session reads them. Research 2026-12-02: no no-KYC candidate taken — every remaining 'identified' entry still carries needs_browser_read. Research 2026-12-07: no no-KYC candidate taken — every remaining 'identified' entry still carries needs_browser_read.",
+    "_note": "Cards marketed as no-KYC / low-KYC. Nothing here is verified until it has a record. Inclusion rule (David, 2026-11-09 — replaces the 'issuer or operator named' condition): a card enters the catalogue when (1) the operator's own official pages publish its fees and state when identity verification is or is not required (thresholds/limits), (2) the product is active and orderable, and (3) the operator's own terms do not restrict it to one territory while forbidding solicitation elsewhere. An undisclosed issuer or operator is allowed and is shown as 'not disclosed' on the card page. Third-party claims never count. Never describe how to avoid checks. Research 2026-12-01 and 2026-11-30: no no-KYC candidate taken — every remaining 'identified' entry (WaldenPay, Bing, OffGrid, Trocador, Laso, Goblin, Pinto Pay, Sovrae) carries needs_browser_read; the fetcher-only run cannot progress the track until a browser session reads them. Research 2026-12-02: no no-KYC candidate taken — every remaining 'identified' entry still carries needs_browser_read. Research 2026-12-07: no no-KYC candidate taken — every remaining 'identified' entry still carries needs_browser_read. Research 2026-12-14: no no-KYC candidate taken — every remaining 'identified' entry still carries needs_browser_read.",
     "candidates": [
       {
         "product": "WaldenPay Virtual Card",
@@ -636,5 +643,5 @@
       }
     ]
   },
-  "updated": "2026-12-09"
+  "updated": "2026-12-14"
 }
