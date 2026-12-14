@@ -1,6 +1,6 @@
 {
-  "_note": "Discovery list maintained by agents/discovery-run.md. Never evidence. priority = cross_listing_count×2 + 3 (official publisher affiliate programme known) + 1 (referral programme known) + 1 (no-KYC-initial claim AND operator named) − 5 (operator undisclosed); validated/published = 0. Sponsored entries on directories count as one source, like any other. regions_hint = regions as a directory describes them (not the provider's statement); the research run replaces it with `regions` from the official eligibility page. Discovery 2026-11-09: cross_listing_count increments only for a new source domain, not a new page of a known directory. Discovery 2026-11-23: priority recomputed for every entry with the header formula (+3 only when affiliate_hint names a publisher programme; +1 for referral/ambassador); +2 region bonus not applied (every region in src/lib/regions.ts already has a published card). Discovery 2026-11-26: one X article (Gronko_mania, 50 cards) counted as one source like any directory; 10 new entries, 42 existing entries cross-listed. Discovery 2026-11-30: MX/AR/VN rotation; a provider's own blog listing its own card is not a cross-listing; priority recomputed for touched entries only (three blocked entries zeroed by research runs — agora, bitpay, 1inch — left as set). Research 2026-11-30: pionex-card and ripio-card validated (priority zeroed). Research 2026-12-02: fuse-card and belo-card validated (priority zeroed); belo-lux-global-card added from an official belo page (priority 2 set by the research run); rizon-card needs_browser_read cleared (official help centre now in search). Research 2026-12-07: rizon-card and vaultleap-card validated (priority zeroed); no-KYC track untouched (every identified entry still needs_browser_read).",
-  "updated": "2026-12-07",
+  "_note": "Discovery list maintained by agents/discovery-run.md. Never evidence. priority = cross_listing_count×2 + 3 (official publisher affiliate programme known) + 1 (referral programme known) + 1 (no-KYC-initial claim AND operator named) − 5 (operator undisclosed); validated/published = 0. Sponsored entries on directories count as one source, like any other. regions_hint = regions as a directory describes them (not the provider's statement); the research run replaces it with `regions` from the official eligibility page. Discovery 2026-11-09: cross_listing_count increments only for a new source domain, not a new page of a known directory. Discovery 2026-11-23: priority recomputed for every entry with the header formula (+3 only when affiliate_hint names a publisher programme; +1 for referral/ambassador); +2 region bonus not applied (every region in src/lib/regions.ts already has a published card). Discovery 2026-11-26: one X article (Gronko_mania, 50 cards) counted as one source like any directory; 10 new entries, 42 existing entries cross-listed. Discovery 2026-11-30: MX/AR/VN rotation; a provider's own blog listing its own card is not a cross-listing; priority recomputed for touched entries only (three blocked entries zeroed by research runs — agora, bitpay, 1inch — left as set). Research 2026-11-30: pionex-card and ripio-card validated (priority zeroed). Research 2026-12-02: fuse-card and belo-card validated (priority zeroed); belo-lux-global-card added from an official belo page (priority 2 set by the research run); rizon-card needs_browser_read cleared (official help centre now in search). Research 2026-12-07: rizon-card and vaultleap-card validated (priority zeroed); no-KYC track untouched (every identified entry still needs_browser_read). Research 2026-12-14: four attempts, no record — slash-platinum-card blocked (US-business-only Visa charge card, consumers prohibited; scope decision for David); karma-card, izipay-virtual-crypto-card and vepay-card set needs_browser_read (official domains not indexed by search; fetcher refuses them on provenance). Top identified entries (Payy, Trustee, Trastra, Holyheld) skipped: needs_browser_read; wirex-one-card skipped: provider already has a record. No-KYC track untouched (every identified entry still needs_browser_read).",
+  "updated": "2026-12-14",
   "entries": [
     {
       "provider": "Wirex",
@@ -728,14 +728,18 @@
       ],
       "cross_listing_count": 1,
       "no_kyc_claim": false,
-      "operator_named": null,
+      "operator_named": true,
       "affiliate_hint": "unknown",
-      "status": "identified",
+      "status": "blocked",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-23",
-      "priority": 2,
+      "last_seen": "2026-12-14",
+      "priority": 0,
       "regions_hint": [
         "NG (directory)"
+      ],
+      "blocked_reason": "Blocked 2026-12-14 (out of scope, David to confirm): official pages read — slash.com home, /legal/disclosures (effective 2025-05-27), /legal/platinum-terms (effective 2023-11-03), /legal/unsecured-commercial-charge-card-agreement (effective 2026-09-23). Slash Platinum Card = Visa commercial CHARGE card issued by Column N.A. (Member FDIC), servicer Slash Financial, Inc.; 'Only companies that are legally organized and registered within the United States are eligible to apply'; 'Sole proprietorships, individual consumers, and persons organized and/or registered outside the United States are not permitted'; 'Personal, family, or household use of the Services is strictly prohibited'. Repayment by daily debit from a US business bank account (USD only); crypto appears only as an account on/off-ramp ('Bridge Building Inc. will convert the cryptocurrency in your account to USD'). Published pricing (for the note only): plans $0 / $25 / $50 per month, FX 2% + cross-border 1% (min $0.40), physical card $5, metal $40, cash advances not available. A US-business-only fiat charge card is not a consumer crypto card → no record.",
+      "regions": [
+        "US (companies registered in the US only; consumers prohibited — official Platinum terms)"
       ]
     },
     {
@@ -752,11 +756,13 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-14",
       "priority": 2,
       "regions_hint": [
         "NG (directory)"
-      ]
+      ],
+      "needs_browser_read": true,
+      "note": "2026-12-14: research attempt — web search ('Karma crypto card virtual Visa Mastercard USDT official site fees', 'Karma Wallet crypto card official website', 'site:karmawallet.io card') returns only directories (cryptocards.so, polymart), the App Store listing (seller ImpactKarma PBC, 'Learn More: karmawallet.io', 'FDIC insured', '50,000+ ATMs nationwide' — US consumer prepaid debit via Marqeta per a 2023 press release) and press releases; no page of karmawallet.io is indexed and the fetcher refuses the domain on provenance (permission request unanswered). Directory claim (not evidence): Visa virtual card on Solana settled in USDC. Operator per App Store: ImpactKarma PBC. Browser session needed to read karmawallet.io (card page, fees, cardholder agreement, issuer)."
     },
     {
       "provider": "Kolo",
@@ -805,11 +811,13 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-14",
       "priority": 2,
       "regions_hint": [
         "NG (directory)"
-      ]
+      ],
+      "needs_browser_read": true,
+      "note": "2026-12-14: research attempt — web search ('IZIPAY virtual crypto card official site fees', 'site:izipay.io OR site:izipay.com OR site:izipay.app', 'site:izipay.me') returns only directories (cryptocards.so, slashdot, alternativeto, peerpush), press-release reviews (bitcoinworld, techbullion) and unrelated namesakes (Peruvian acquirer Izipay); no page of the operator's domain is indexed, so the fetcher cannot reach it (provenance). Directory claims (not evidence): domain izipay.me (slashdot 'Website: izipay.me/', HQ Hong Kong, founded 2024, no legal entity), Visa and Mastercard virtual + metal cards funded in BTC/ETH/USDT/USDC, 'no KYC' for standard use, Telegram support t.me/izipay_sup. Browser session needed to read izipay.me (fees, terms, verification stage, countries, operator). If the official pages confirm a no-KYC claim, route through the no_kyc_track inclusion rule."
     },
     {
       "provider": "Vepay",
@@ -825,11 +833,13 @@
       "affiliate_hint": "unknown",
       "status": "identified",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-14",
       "priority": 2,
       "regions_hint": [
         "NG (directory)"
-      ]
+      ],
+      "needs_browser_read": true,
+      "note": "2026-12-14: research attempt — web search ('Vepay crypto card official site fees virtual card vepay') returns only directories (cryptocards.so) and the App Store listing 'Vepay - Instant payments' (id6747996204; seller Bilta technologies limited, developer name Onyinye Emmanuel; cross-border transfers, bill payments, 'virtual dollar cards'); no official domain is named by any result (cryptocards.so links only its /go/vepay redirect; X handle @vepayhq), so the fetcher cannot reach it (provenance). Directory claims (not evidence): virtual Visa/Mastercard USD card loaded with USDT (TRC-20/ERC-20), 'flat 2% top-up fee', KYC required. Browser session needed to locate the official site from the app/X profile and read fees, terms, issuer and countries."
     },
     {
       "provider": "Prive",
